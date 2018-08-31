@@ -9,5 +9,6 @@
 
 * [[Download and install basic tools]]
 * [[Setup Win32 development environment]]
+* [[Setup development directories]]
 * [[Install TPLs needed by Draco]]
 
