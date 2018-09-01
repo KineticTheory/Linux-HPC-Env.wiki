@@ -27,7 +27,91 @@
 * I usually create a batch file named `setupvendors.bat` for each vendor directory (32-bit and 64-bit).  
 * This setup file should have contents similar to this example:
 
-```
-VENDOR_DIR=i:\work\vendors
-CMAKE_PREFIX_PATH=c:\work\vendors64\gsl-2.4;c:\work\vendors64\Random123-1.09;c:\work\vendors64\lapack-3.8.0
+```batch
+@echo off
+
+rem https://stackoverflow.com/questions/8756804/check-a-string-for-a-substring-in-a-batch-file-windows
+
+rem gfortran from msys2 + mingw64
+if NOT EXIST C:\msys64\mingw64\bin ( goto nofortran )
+set PATH=%PATH%;C:\msys64\mingw64\bin
+set CAFS_Fortran_COMPILER=C:\msys64\mingw64\bin\gfortran.exe
+:nofortran
+
+if EXIST %PROGRAMFILES%\CMake\bin (
+  set PATH=%PATH%;%PROGRAMFILES%\CMake\bin
+)
+
+set "PATH=%PATH%;c:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_64"
+rem set PATH=%PATH%;"c:\Program Files\Microsoft MPI\Bin"
+
+if EXIST c:\work\vendors64\ ( goto setvdir ) else ( goto vdirnf )
+:setvdir
+
+echo.
+echo Setting environment variables...
+echo.
+set VENDOR_DIR=c:\work\vendors64
+set RANDOM123_INC_DIR=%VENDOR_DIR%\Random123-1.08
+set GSL_ROOT_DIR=%VENDOR_DIR%\gsl-2.4
+set QTDIR=C:\Qt\Qt5.11.1\5.11.1\msvc2017_64
+set CMAKE_PREFIX_PATH=%VENDOR_DIR%\lapack-3.8.0;%VENDOR_DIR%\metis-5.1.0;%VENDOR_DIR%\parmetis-4.0.3;%VENDOR_DIR%\superlu-dist-5.4.0;%VENDOR_DIR%\boost-1.68.0
+rem set LAPACK_LIB_DIR=%VENDOR_DIR%\lapack-3.8.0\lib
+rem set LAPACK_INC_DIR=%VENDOR_DIR%\lapack-3.8.0\include
+echo   VENDOR_DIR        = %VENDOR_DIR%
+echo   RANDOM123_INC_DIR = %RANDOM123_INC_DIR%
+echo   GSL_ROOT_DIR      = %GSL_ROOT_DIR%
+echo   CMAKE_PREFIX_PATH = %CMAKE_PREFIX_PATH%
+echo   QTDIR             = %QTDIR%
+
+rem numdiff and doxygen should be here...
+set PATH=%PATH%;%VENDOR_DIR%\bin
+
+if EXIST %PROGRAMFILES%\TortoiseGit\bin (
+set SVN_SSH=%PROGRAMFILES%\TortoiseGit\bin\TortoisePlink.exe
+)
+
+echo. 
+echo Locations of required tools...
+echo. 
+where /q cmake
+if %ERRORLEVEL% == 0 (echo   cmake   : found) else ( goto nocmake )
+where /q mpiexec
+if %ERRORLEVEL% == 0 (echo   mpiexec : found) else ( goto nompi )
+rem where /q python
+rem if %ERRORLEVEL% == 0 (echo python: found) else ( goto nopython )
+where /q numdiff
+if %ERRORLEVEL% == 0 (echo   numdiff : found) else ( goto nonumdiff )
+where /q gfortran
+if %ERRORLEVEL% == 0 (echo   gfortran: found) 
+where /q doxygen
+if %ERRORLEVEL% == 0 (echo   doxygen : found) 
+echo.
+
+
+set CWD=%CD%
+echo cmake -DCMAKE_INSTALL_PREFIX=%CWD%..\t -G "Visual Studio 15 2017 Win64" c:\work\draco
+goto:eof
+
+rem Error messages...
+
+:vdirnf
+echo FATAL ERROR :: VENDOR_DIR=c:\work\vendors64 was not found.
+goto:eof
+
+:nocmake
+echo FATAL ERROR :: cmake was not found in PATH.
+goto:eof
+
+:nopython
+echo FATAL ERROR :: python was not found in PATH.
+goto:eof
+
+:nonumidff
+echo FATAL ERROR :: numdiff was not found in PATH.
+goto:eof
+
+:nompi
+echo FATAL ERROR :: mpiexec was not found in PATH.
+goto:eof
 ```
