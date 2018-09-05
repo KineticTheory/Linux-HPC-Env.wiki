@@ -12,3 +12,6 @@
 * [[Setup development directories]]
 * [[Install TPLs needed by Draco]]
 
+### Notes on using Docker
+
+* [[Docker cookbook recipes]] - I used some of these commands while creating the docker image used by Draco's Travis CI.
