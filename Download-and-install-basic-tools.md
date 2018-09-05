@@ -11,6 +11,7 @@
   - Install mingw64: `pacman -S mingw-w64-x86_64-gcc`
   - Install make: `pacman -S mingw64/mingw-w64-x86_64-make`
   - Search for other packages: `pacman -Ss fortran` ==> mingw-w64-i686-gcc-fortran   
+  - List all packages: `pacman -S -l`
   - Install 32-bit and 64-bit gfortran: 
     - `pacman -S mingw-w64-i686-gcc-fortran`
     - `pacman -S mingw64/mingw-w64-x86_64-gcc-fortran`
@@ -18,11 +19,24 @@
      - `pacman -S mingw-w64-i686-tools`
    - Optional
      - `pacman -S git`
+* If you require a proxy server to access the internet, you may need the following additional settings in MSYS2. You might need to do this before the above `pacman` commands will work properly.
+  * Edit `~/.bash_profile` and add appropriate values for
+    * `HTTPS_PROXY="http://myproxy.domain.com:8080/"`
+    * `HTTP_PROXY="http://myproxy.domain.com:8080/"`
+    * `http_proxy="http://myproxy.domain.com:8080/"`
+  * Edit `~/.wgetrc` and add these two lines
+    * `use_proxy=yes`
+    * `http_proxy=http://myproxy.domain.com:8080/`
+  * Edit `c:/msys2/etc/pacman.conf` and uncomment line 19 (wget)
+  * Close and restart the MSYS2 shell.
 
 ## Visual Studio
 
 * These instructions assume that you will use Visual Studio to provide the C and C++ compilers.
 * Download and install [Visual Studio 2017 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)  
+* Recommended extensions for Visual Studio
+  * "ClangFormat" (allows quick inline formatting updates that meet the Draco style requirements), and 
+  * "Guidelines by Paul Harrington" (visual column 80 indicator)
 
 ## Git
 
@@ -37,7 +51,32 @@
 ## MPI
 
 * Download and install [Microsoft MPI](https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx)
+* There are two installers required: (1) the end-user runtime and (2) the SDK.
 
 ## Python
 
 * Download and install [Python 2.7 for Windows](https://www.python.org/downloads/windows/)
+
+## Numdiff
+
+* Numdiff is only used by the unit test system in Draco.  It is not required to build any libraries or executables.
+
+# Optional tools
+
+* Use the following additional tools.  These are not required by Draco, but might be useful.
+
+## Meld
+
+* File and/or directory side-by-side comparisons
+* http://meldmerge.org/
+
+## Qt
+
+* UI/Windowing framework.
+* There are a couple of Draco applications that require Qt, but these applications are not known to be required by Projects that use Draco.
+* https://www.qt.io/download-qt-installer
+
+## Doxygen
+
+* Most source files use Doxygen formatting for comments.
+* https://sourceforge.net/projects/doxygen/files/snapshots/doxygen-1.8-svn/windows/
