@@ -1,6 +1,25 @@
 # Providing Third Party Libraries
 
-* Draco uses several TPLs.  A couple are required and several are optional:
+* Draco uses several TPLs.  A couple are required and several are optional.  The text below details building and installing these TPLs.
+* I recommend the following directory layout:
+
+```
+c:\work\draco                        # source dir
+       \jayenne                      # source dir
+       \gsl                          # source dir
+       \vendors32\bin                # 32-bit vendors
+                 \gsl-2.4
+                 \Random123-1.09
+       \vendors64\bin                # 64-bit vendors
+                 \gsl-2.4
+                 \Random123-1.09
+       \vs2017_x64\d                 # build directory for Visual Studio 2017 Win64 
+                 \install
+                 \j
+       \vs2017_x64-scalar\d          # build directory for Visual Studio 2017 Win64 (no MPI)
+                 \install
+                 \j
+```
 
 ## Required TPLs
 
@@ -11,6 +30,25 @@
 * These files should be expanded into a directory named `Random123-v.v` under `c:\work\vendors64`
 
 ### Gnu Scientific Library
+
+* I am assuming that you are using the directory layout described above.
+* Clone sources for GSL:
+```
+cd c:\work
+git clone git@github.com:KineticTheory/gsl
+```
+* Build and install the libraries
+```
+cd vs2017_x64/gsl
+cmake -G"Visual Studio 15 2017 Win64" -DGSL_INSTALL_MULTI_CONFIG=ON \
+      -DBUILD_SHARED_LIBS=ON -DMSVC_RUNTIME_DYNAMIC=ON 
+      -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\gsl-2.4 c:\work\gsl
+cmake --build --target install --config Debug -- -m
+cmake --build --target install --config Release -- -m    
+```
+* Repeat for above build commands for 32-bit builds with the following changes:
+  * Use `-DCMAKE_INSTALL_PREFIX=c:\work\vendors32\gsl-2.4`
+  * Use `-G"Visual Studio 15 2017"`
 
 ## Optional TPLs
 
