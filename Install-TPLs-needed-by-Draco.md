@@ -80,7 +80,7 @@ cmake --build --target install --config Release -- -m
   * `cd /d c:\work\vs2017`
   * `mkdir netlib-lapack`
   * `cd netlib-lapack`
-* Run cmake
+* Configure the build directory
 ```
 cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\lapack-3.8.0 \
    <path_to>/lapack-visualstudio-mingw-gfortran
@@ -90,9 +90,35 @@ cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\
 
 ### Metis
 
+* Clone from https://github.com/KineticTheory/metis
+* Start a _ x64 Native Tools Command Prompt for VS 2017_ from the _Start Menu_
+* Create a build directory: 
+  * `cd /d c:\work\vs2017`
+  * `mkdir metis`
+  * `cd metis`
+* Configure the build directory
+```
+cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\metis-5.1.0 \
+   <path_to>/metis
+```
+* Compile and install
+  * `cmake --build . --config Release --target install -j 8`
+
 ### ParMetis
 
-* Download from 
+* Clone from https://github.com/KineticTheory/parmetis
+* Start a _ x64 Native Tools Command Prompt for VS 2017_ from the _Start Menu_
+* Create a build directory: 
+  * `cd /d c:\work\vs2017`
+  * `mkdir parmetis`
+  * `cd parmetis`
+* Configure the build directory
+```
+cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\parmetis-4.3.0 \
+   <path_to>/parmetis
+```
+* Compile and install
+  * `cmake --build . --config Release --target install -j 8`
 
 ## Vendor environment setup file:
 
