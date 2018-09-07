@@ -50,6 +50,19 @@ cmake --build --target install --config Release -- -m
   * Use `-DCMAKE_INSTALL_PREFIX=c:\work\vendors32\gsl-2.4`
   * Use `-G"Visual Studio 15 2017"`
 
+### Numdiff
+
+* We use the already installed _MSYS2 MinGW 32-bit_ terminal to build _numdiff_, so open this terminal from the Start Menu. (Note: at least for me, _numdiff_ fails to compile under a _MSYS2 MinGW 64-bit_ session).
+* Download the _numdiff_ sources: `wget https://bigsearcher.com/mirrors/nongnu/numdiff/numdiff-5.9.0.tar.gz`
+* Expand the sources into a directory: `tar -zxvf numdiff-5.9.0.tar.gz`
+* Create a build directory: `mkdir build && cd $_`
+* Configure the project: `../numdiff-5.9.0/configure --prefix=/c/work/vendors64 --disable-nls --disable-gmp`
+* Build and install: `make -j 8 install`
+* Check that the files are in the right location and work from a Windows command prompt:
+  * Start a windows command prompt: `cmd`
+  * `cd /d c:\work\vendors64\bin`
+  * `numdiff --version`
+
 ## Optional TPLs
 
 ### LAPACK and BLAS
