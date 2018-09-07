@@ -65,11 +65,6 @@
 
 * Use Python-3 as provided by the Visual Studio environment.
 
-## Numdiff
-
-* Numdiff is only used by the unit test system in Draco.  It is not required to build any libraries or executables.
-* http://www.nongnu.org/numdiff/
-
 # Optional tools
 
 * Use the following additional tools.  These are not required by Draco, but might be useful.
