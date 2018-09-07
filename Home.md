@@ -11,6 +11,7 @@
 * [[Setup Win32 development environment]]
 * [[Setup development directories]]
 * [[Install TPLs needed by Draco]]
+* [[Notes on mixing VS and MinGW]]
 
 ### Notes on using Docker
 
