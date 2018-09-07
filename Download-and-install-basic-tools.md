@@ -34,6 +34,14 @@
 
 * These instructions assume that you will use Visual Studio to provide the C and C++ compilers.
 * Download and install [Visual Studio 2017 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)  
+  * I requested the following extra features:
+    * Python development -> Python 3 64-bit (3.6.6)
+    * Python development -> Python 3 32-bit (3.6.6)
+    * Individual components -> Clang/C2
+  * These extra options provide the following tools:
+    * `c:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_64\python.exe`
+    * `c:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_86\python.exe`
+    * `c:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCPackages\clang-format.exe`
 * Recommended extensions for Visual Studio
   * "ClangFormat" (allows quick inline formatting updates that meet the Draco style requirements), and 
   * "Guidelines by Paul Harrington" (visual column 80 indicator)
