@@ -67,6 +67,27 @@ cmake --build --target install --config Release -- -m
 
 ### LAPACK and BLAS
 
+* I have a lightweight project on GitHub that makes building LAPACK for Visual Studio compatibility much easier.
+  * https://github.com/KineticTheory/lapack-visualstudio-mingw-gfortran
+* Requirements:
+  * [Visual Studio](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Download-and-install-basic-tools#visual-studio)
+  * [MSYS2 MinGW 64-bit installed (with gcc, gfortran, and mingw-make)](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Download-and-install-basic-tools#msys2-shell).
+  * [CMake installed](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Download-and-install-basic-tools#cmake)
+* Clone the helper-project using git (git bash, tortoise-git, whatever)
+  * `git clone git@github.com:KineticTheory/lapack-visualstudio-mingw-gfortran`
+* Start a _ x64 Native Tools Command Prompt for VS 2017_ from the _Start Menu_
+* Create a build directory: 
+  * `cd /d c:\work\vs2017`
+  * `mkdir netlib-lapack`
+  * `cd netlib-lapack`
+* Run cmake
+```
+cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\lapack-3.8.0 \
+   <path_to>/lapack-visualstudio-mingw-gfortran
+```
+* Compile and install
+  * `cmake --build . --config Release --target install -j 8`
+
 ### Metis
 
 ### ParMetis
