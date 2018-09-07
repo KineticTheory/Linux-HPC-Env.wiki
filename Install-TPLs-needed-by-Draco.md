@@ -87,6 +87,7 @@ cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\
 ```
 * Compile and install
   * `cmake --build . --config Release --target install -j 8`
+* In the install directory, copy `dll` files from the `bin` directory to the `lib` directory.
 
 ### Metis
 
@@ -103,6 +104,7 @@ cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\
 ```
 * Compile and install
   * `cmake --build . --config Release --target install -j 8`
+* In the install directory, copy `dll` files from the `bin` directory to the `lib` directory.
 
 ### ParMetis
 
