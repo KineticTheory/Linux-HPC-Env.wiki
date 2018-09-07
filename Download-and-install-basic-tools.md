@@ -63,7 +63,7 @@
 
 ## Python
 
-* Download and install [Python 2.7 for Windows](https://www.python.org/downloads/windows/)
+* Use Python-3 as provided by the Visual Studio environment.
 
 ## Numdiff
 
