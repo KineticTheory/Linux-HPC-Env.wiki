@@ -43,8 +43,8 @@ cd vs2017_x64/gsl
 cmake -G"Visual Studio 15 2017 Win64" -DGSL_INSTALL_MULTI_CONFIG=ON \
       -DBUILD_SHARED_LIBS=ON -DMSVC_RUNTIME_DYNAMIC=ON 
       -DCMAKE_INSTALL_PREFIX=c:\work\vendors64\gsl-2.4 c:\work\gsl
-cmake --build --target install --config Debug -- -m
-cmake --build --target install --config Release -- -m    
+cmake --build . --target install --config Debug -- -m
+cmake --build . --target install --config Release -- -m    
 ```
 * Repeat for above build commands for 32-bit builds with the following changes:
   * Use `-DCMAKE_INSTALL_PREFIX=c:\work\vendors32\gsl-2.4`
