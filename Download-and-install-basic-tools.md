@@ -7,9 +7,12 @@
   - After installing, run the msys2 shell  
   - Update the installation: `pacman -Syuu` (repeat as needed)
   - Update the package database: `pacman -Sy pacman`
-  - Install mingw32: `pacman -S mingw-w64-i686-gcc`
-  - Install mingw64: `pacman -S mingw-w64-x86_64-gcc`
-  - Install make: `pacman -S mingw64/mingw-w64-x86_64-make`
+    - Then run `pacman -Syuu` again.
+  - Install 32-bit gcc: `pacman -S mingw-w64-i686-gcc`
+  - Install 64-bit gcc: `pacman -S mingw-w64-x86_64-gcc`
+  - Install make: 
+    - `pacman -S mingw64/mingw-w64-x86_64-make` --> `mingw64-make.exe`
+    - `pacman -S mingw32/mingw-w64-i686-make` --> `mingw32-make.exe`
   - Search for other packages: `pacman -Ss fortran` ==> mingw-w64-i686-gcc-fortran   
   - List all packages: `pacman -S -l`
   - Install 32-bit and 64-bit gfortran: 
