@@ -16,3 +16,9 @@
 ### Notes on using Docker
 
 * [[Docker cookbook recipes]] - I used some of these commands while creating the docker image used by Draco's Travis CI.
+
+### Commonly used Win10 console commands
+
+* [[Permissions, Elevated command prompt]]
+* [[Control Panel, services]]
+* [[Registry Hacks]]
