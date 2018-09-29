@@ -24,3 +24,6 @@
     - Install the new MinGW compatible MS MPI library to a standard location `cp libmsmpi.a /c/Program Files (x86)/Microsoft SDKs/MPI/Lib/x86/.`
     - Clean up temporary files: `rm msmpi.def`* 
 
+## Links
+* Previous - [[Download and install basic tools]]
+* Next - [[Setup development directories]]
