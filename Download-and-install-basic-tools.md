@@ -8,20 +8,18 @@
   - Update the installation: `pacman -Syuu` (repeat as needed)
   - Update the package database: `pacman -Sy pacman`
     - Then run `pacman -Syuu` again.
-  - Install 32-bit gcc: `pacman -S mingw-w64-i686-gcc`
-  - Install 64-bit gcc: `pacman -S mingw-w64-x86_64-gcc`
-  - Install make: 
-    - `pacman -S mingw64/mingw-w64-x86_64-make` --> `mingw64-make.exe`
-    - `pacman -S mingw32/mingw-w64-i686-make` --> `mingw32-make.exe`
-  - Search for other packages: `pacman -Ss fortran` ==> mingw-w64-i686-gcc-fortran   
-  - List all packages: `pacman -S -l`
-  - Install 32-bit and 64-bit gfortran: 
-    - `pacman -S mingw-w64-i686-gcc-fortran`
-    - `pacman -S mingw64/mingw-w64-x86_64-gcc-fortran`
-   - To prepare MS MPI for use with msys/gfortran we will also need `gendef`
-     - `pacman -S mingw-w64-i686-tools`
-   - Optional
-     - `pacman -S git`
+  - For MinGW32 (32-bit/i686)
+    - Install gcc: `pacman -S mingw-w64-i686-gcc`
+    - Install gfortran: `pacman -S mingw-w64-i686-gcc-fortran`
+    - Install make: `pacman -S mingw32/mingw-w64-i686-make` --> `mingw32-make.exe`
+    - Install gendef:  `pacman -S mingw-w64-i686-tools`
+  - For MinGW64 (64-bit/x86_64)
+    - Install gcc: `pacman -S mingw-w64-x86_64-gcc`
+    - Install gfortran: `pacman -S mingw64/mingw-w64-x86_64-gcc-fortran`
+    - Install make: `pacman -S mingw64/mingw-w64-x86_64-make` --> `mingw64-make.exe`
+    - Install gendef:  `pacman -S mingw-w64-x86_64-tools`
+  - Example of searching for other packages: `pacman -Ss fortran` ==> mingw-w64-i686-gcc-fortran   
+    - List all packages: `pacman -S -l`
 * If you require a proxy server to access the internet, you may need the following additional settings in MSYS2. You might need to do this before the above `pacman` commands will work properly.
   * Edit `~/.bash_profile` and add appropriate values for
     * `HTTPS_PROXY="http://myproxy.domain.com:8080/"`
