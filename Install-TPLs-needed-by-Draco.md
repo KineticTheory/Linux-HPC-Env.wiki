@@ -215,3 +215,10 @@ goto:eof
 echo FATAL ERROR :: mpiexec was not found in PATH.
 goto:eof
 ```
+
+
+## Links
+
+* Previous - [[Setup development directories]]
+* Next - [[Notes on mixing VS and MinGW]]
+* [Up - Wiki](https://github.com/KineticTheory/Linux-HPC-Env/wiki)
