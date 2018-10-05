@@ -18,7 +18,7 @@ cd work
 
 * Checkout Draco to this location 
   * You can use TortoiseGit, Git for Windows, or Git-bash-here.
-  * This assums that you have forked the Draco repository](https://github.com/lanl/Draco)
+  * This assums that you have forked the [Draco repository](https://github.com/lanl/Draco)
   * `git clone git@github.com:<github moniker>/Draco.git draco`
 
 ## Build directories
@@ -43,3 +43,8 @@ mkdir vendors64
 mkdir vendors32
 ```
 
+## Links
+
+* Previous - [[Setup Win32 development environment]]
+* Next - [[Install TPLs needed by Draco]]
+* [Up - Wiki](https://github.com/KineticTheory/Linux-HPC-Env/wiki)
