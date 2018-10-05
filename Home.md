@@ -22,3 +22,7 @@
 * [[Permissions, Elevated command prompt]]
 * [[Control Panel, services]]
 * [[Registry Hacks]]
+
+### CMake
+
+* [CMake Cookbook](https://github.com/dev-cafe/cmake-cookbook/tree/master/chapter-01)
