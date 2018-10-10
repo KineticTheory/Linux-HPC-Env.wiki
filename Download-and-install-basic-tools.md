@@ -46,6 +46,7 @@
 * Recommended extensions for Visual Studio
   * "ClangFormat" (allows quick inline formatting updates that meet the Draco style requirements), and 
   * "Guidelines by Paul Harrington" (visual column 80 indicator)
+  * Evaluating: "IncludeToolbox" - https://marketplace.visualstudio.com/items?itemName=Wumpf.IncludeToolbox
 
 ## Git
 
