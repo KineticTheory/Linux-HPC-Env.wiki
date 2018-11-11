@@ -88,7 +88,12 @@
 * https://sourceforge.net/projects/doxygen/files/snapshots/doxygen-1.8-svn/windows/
 * MSCGEN - https://mcternan.me.uk/mscgen/
 * Graphviz - https://graphviz.gitlab.io/download/
+* Might need LaTeX to create inline HTML equations (see below)
 
+## LaTeX
+
+* Needed for building some Draco documentation. Might be needed for creating equations via Doxygen.
+* MiKTeX - https://miktex.org/download
 
 ## Links
 * [Up - Main Wiki](https://github.com/KineticTheory/Linux-HPC-Env/wiki)
