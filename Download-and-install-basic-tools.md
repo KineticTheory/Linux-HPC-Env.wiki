@@ -94,6 +94,7 @@
 
 * Needed for building some Draco documentation. Might be needed for creating equations via Doxygen.
 * MiKTeX - https://miktex.org/download
+* Ghostscript - https://ghostscript.com/download/gsdnld.html
 
 ## Links
 * [Up - Main Wiki](https://github.com/KineticTheory/Linux-HPC-Env/wiki)
