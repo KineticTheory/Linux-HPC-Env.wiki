@@ -88,6 +88,7 @@
 * https://sourceforge.net/projects/doxygen/files/snapshots/doxygen-1.8-svn/windows/
 * MSCGEN - https://mcternan.me.uk/mscgen/
 * Graphviz - https://graphviz.gitlab.io/download/
+* Dia - http://dia-installer.de/
 * Might need LaTeX to create inline HTML equations (see below)
 
 ## LaTeX
