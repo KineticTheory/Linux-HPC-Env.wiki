@@ -49,7 +49,7 @@
   * Evaluating: "IncludeToolbox" - https://marketplace.visualstudio.com/items?itemName=Wumpf.IncludeToolbox
 * You may need to install python modules or upgrade pip.  This worked for me:
   * Open an "elevated" (Admin permissions) "x64 Native Tools Command Prompt for VS 2017" 
-  * `python -m pip install --upgrade pip`
+  * `python -m pip install --upgrade pip[--proxy http://myproxy.domain.gov:8080]`
   * I had issues with UTF-8, but followed [these instructions provide by eryksun (comment section)](https://stackoverflow.com/questions/35510743/error-while-upgrading-pip-unicodedecodeerror-utf-8-codec-cant-decode-byte) to fix it.
   * With the above upgraded, you can use `pip` to install packages or you can use the VS 2017 interface to add 'python environments.  See https://docs.microsoft.com/en-us/visualstudio/python/managing-python-environments-in-visual-studio?view=vs-2017#selecting-and-installing-python-interpreters.
 
