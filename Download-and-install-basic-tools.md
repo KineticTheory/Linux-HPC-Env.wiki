@@ -58,7 +58,7 @@
 
 * Install [TortoiseGit](https://tortoisegit.org/)
 * Install [Git for Windows](https://gitforwindows.org/)
-** Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant
+ * Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant
 
 ## CMake
 
