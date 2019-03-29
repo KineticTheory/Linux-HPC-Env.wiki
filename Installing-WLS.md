@@ -43,7 +43,7 @@ sudo apt-get install -y build-essential gcc gfortran git python unzip
 
 ### Using spack to install packages needed for Draco development
 
-* [[setup ssh-keys]]
+* [setup ssh-keys](https://help.github.com/en/articles/connecting-to-github-with-ssh)
 ```
 git clone git@github.com:spack/spack/ && cd spack/
 export SPACK_ROOT=~/spack/
