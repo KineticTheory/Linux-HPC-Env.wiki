@@ -1,0 +1,59 @@
+### Enabling WLS on enterprise installs of Windows 10.
+
+* You must have Administrator access (R-account)
+* Open a Power Shell _as Administrator_
+  * Windows key, begin typing `power`, right-click on _Power Shell_ and select _Run As Administrator_
+* In the elevated _Power Shell_ run this command:
+  * `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+* Restart the PC.
+* Open the _elevated Power Shell_ again and attempt to run `lxrun /install`
+  * If the above command fails (often it will for locked down enterprise systems), then use a Web Browser to manually download the _bash_ installer from https://docs.microsoft.com/en-us/windows/wsl/install-manual#installing-your-distro
+* Try to start a bash shell by running the 'bash' command.
++ You will be asked to create a user account (moniker, password)
+
+### Basic WLS configuration for corporate firewalls
+
+* To allow `apt get` to function correctly you will need to teach it about any proxy settings used at your site. 
+ I needed to create `/etc/apt/apt.conf` (`sudo vi /etc/apt/apt.conf`) with the following content:
+```
+      Acquire::http::Proxy "http://proxyout.lanl.gov:8080/";
+      Acquire::https::Proxy "http://proxyout.lanl.gov:8080/";
+```
+  * Use appropriate proxy information for you site.
+
+### Installing basic developer software
+
+* Basic fetch and install commands
+
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get autoremove    
+sudo apt-get install -y gnome-terminal meld emacs xterm
+sudo apt install ubuntu-desktop
+sudo apt-get install -y build-essential gcc gfortran git python unzip
+```
+
+### More software setup for firewalled installations
+
+* [Fix proxy issue for Git](https://coderwall.com/p/sitezg/force-git-to-clone-with-https-instead-of-git-urls)
+  * `git config --global url."https://".insteadOf git://`
+
+### Using spack to install packages needed for Draco development
+
+* [[setup ssh-keys]]
+```
+git clone git@github.com:spack/spack/ && cd spack/
+export SPACK_ROOT=~/spack/
+export PATH=$PATH:~/spack/bin
+spack compilers
+Create ~/.spack/modules.yaml from https://github.com/KineticTheory/spack_tools/blob/master/etc_spack/modules.yaml
+spack install lmod
+spack install cmake numdiff ack htop ccache graphviz doxygen dia mscgen git+tcltk
+spack install gcc@8.2.0
+spack install openmpi%gcc@8.2.0    
+spack install gsl%gcc@8.2.0 openmpi%gcc@8.2.0 random123%gcc@8.2.0 netlib-lapack%gcc@8.2.0 superlu-dist^netlib-lapack%gcc@8.2.0 
+spack install draco+lapack+eospack+metis+superlu_dist
+```
