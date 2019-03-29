@@ -5,6 +5,10 @@
 * [[getopt]] - parse command line options
 * [[run with new group credentials]] - use `sg` (switch group)
 
+### New Win10 PC setup notes
+
+* [[Installing WLS]] (Windows Linux Subsystem - bash!)
+
 ### Setting up Visual Studio and tools on Windows to support Draco development
 
 * [[Download and install basic tools]]
