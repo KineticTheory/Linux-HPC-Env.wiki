@@ -57,3 +57,8 @@ spack install openmpi%gcc@8.2.0
 spack install gsl%gcc@8.2.0 openmpi%gcc@8.2.0 random123%gcc@8.2.0 netlib-lapack%gcc@8.2.0 superlu-dist^netlib-lapack%gcc@8.2.0 
 spack install draco+lapack+eospack+metis+superlu_dist
 ```
+
+### More Settings
+
+* To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
+* In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
