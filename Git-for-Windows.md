@@ -1,9 +1,29 @@
 Extra customization for git for Windows.
 
-* [Allow git to work with Meld for merges and diffs](https://stackoverflow.com/questions/34119866/setting-up-and-using-meld-as-your-git-difftool-and-mergetool#34119867)
+* Basic _global_ configuration (`~/.gitconfig`)
 
 ```
-# ~/.gitconfig
+[user]
+  name = "First Last Name"
+  email = moniker@domain.net
+[svn]
+        rmdir = true
+[color]
+        ui = auto
+```
+
+* Use Notepad++ as the git editor
+
+```
+[core]
+        autocrlf = input
+	editor = \"C:\\Program Files\\Notepad++\\notepad++.exe\" -multiInst -notabbar -nosession -noPlugin
+```
+
+* [Allow git to work with Meld for merges and diffs](https://stackoverflow.com/questions/34119866/setting-up-and-using-meld-as-your-git-difftool-and-mergetool#34119867)
+  * Append `~/.gitconfig` with the following configuration:
+
+```
 [diff]
         tool = meld
 [difftool]
@@ -15,3 +35,5 @@ Extra customization for git for Windows.
 [mergetool "meld"]
         cmd = meld "$LOCAL" "$MERGED" "$REMOTE" --outpupt "$MERGED"
 ``` 
+
+*[Git Configuration](https://www.git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
