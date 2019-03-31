@@ -1,0 +1,33 @@
+### General Windows Settings
+
+* Privacy
+  * General: Disable advertising id info.
+  * System
+    * display - 100% size, max monitor resolution
+    * Remote Desktop - turn on.
+  * For Developers - turn on "developer mode"
+  * Run SEP and add exclusions for 
+     * source code build directories
+     * temp locations (`%TEMP%`, `%TMP%`, `%LOCALAPPDATA%/temp`)
+
+### File Explorer
+
+* Make file explorer more useful
+  * Pin the tool bar to the top of the File Explorer window.
+  * Set default options
+    * View->options->View; change the following
+     * Show full path in title bar
+     * Show hidden files
+     * uncheck 'hide extensions'
+     * launch in separate process
+     * expand to open folder
+   * Prevent drive letters from showing twice in File Explorer. 
+      * Delete these registry keys:
+      * `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\DelegateFolders\{F5FB2C77-0E2F-4A16-A381-3E560C68BC83}`     
+      * `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\DelegateFolders\{F5FB2C77-0E2F-4A16-A381-3E560C68BC83}`
+      * Ref: https://www.howtogeek.com/335622/how-to-fix-windows-explorer-showing-drives-twice-in-the-sidebar/
+   * Disable Quick Access 
+     * https://www.howtogeek.com/219936/how-to-disable-quick-access-in-file-explorer-on-windows-10/
+     * File Explorer -> File -> General tab -> Open to "This PC" (and check items under "Privacy")
+   * Set a custom startup folder
+     * https://www.howtogeek.com/howto/17415/set-the-windows-explorer-startup-folder-in-windows-7/
