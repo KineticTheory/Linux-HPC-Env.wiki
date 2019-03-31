@@ -1,0 +1,49 @@
+### Notepad++
+
+* Make Notepad++ the default text editor
+  * Open Notepad++ as an Administrator, Settings->File associations->set em.
+  * Close.
+* Register the need for using proxyout.lanl.gov:
+  * `cd /d c:\Program Fils\Notepad++\updater`
+  * `gup -options`
+  * `proxy server: 192.12.184.19` (ip obtained by running 'tracert proxyout.lanl.gov')
+  * `port: 8080`
+
+### PuTTY/Paegent
+
+* Create a shortcut to putty key loaded with pageant.
+  * `C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\SSH Agent.lnk "C:\Program Files\PuTTY\pageant.exe" C:\Users\107638\Documents\ssh\id_rsa.ppk`
+
+### Auto Hot Key
+
+* Create shortcuts to Autohotkey macros to C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\
+
+### Outlook
+  
+* Fix "red x for pictures"
+  * Options -> Trust Center -> Settings -> Uncheck "don't download pictures..."    
+* Misc fixes
+  * Options -> Mail -> Spelling -> Ignore words/AutoCorrect fixes.
+  * Options -> Mail -> Stationery -> unispace font for plain text messages
+
+### Microsoft Word
+
+* Keyboard shortcut to paste as unformatted text.
+  * Start Word -> Alt-F, t -> select Customize Ribbon -> Customize Keyboard Shortcuts
+  * All Commands -> PasteTextOnly -> Assign new key: Ctrl+Shift+V.
+
+### MikTex
+
+* Download from https://miktex.org/download
+* Settings -> Change -> set proxy server.
+  * Perform update
+  * Start TeXworks
+    * Edit -> Preferences -> Typesetting 
+    * Add `$DRACO/environment/latex` (not sure this works, also set `TEXINPUTS`, `BSTINPUTS`, `BIBINPUTS` in environment variables).
+    * Set Processing tools to "pdfLaTeX+MakeIndex+BibTeX
+  * `BIBINPUTS=c:\work\imcdoc.git\manuals\physics_manual;C:\work\imcdoc.git\bib;C:\work\draco\environment\bibfiles`
+  * `TEXINPUTS=C:\work\imcdoc.git\sty;c:\work\draco\environment\latex`
+  * `BSTINPUTS=C:\work\imcdoc.git\bib;C:\work\draco\environment\bibtex`
+  * (needed to run cmd and then run miktex-texworks.exe from cmd prompt?)
+        
+      
