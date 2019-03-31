@@ -1,3 +1,5 @@
+### General Settings
+
 Extra customization for git for Windows.
 
 * Basic _global_ configuration (`~/.gitconfig`)
@@ -11,6 +13,10 @@ Extra customization for git for Windows.
 [color]
         ui = auto
 ```
+
+* Also, see the official documentation: [Git Configuration](https://www.git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
+
+## Settings for Git on Windows
 
 * Use Notepad++ as the git editor
 
@@ -36,10 +42,30 @@ Extra customization for git for Windows.
         cmd = meld "$LOCAL" "$MERGED" "$REMOTE" --outpupt "$MERGED"
 ``` 
 
-*[Git Configuration](https://www.git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
 
 * Since many of my projects use `clang-format` as a pre-commit hook for git, I needed to ensure that the application could be found from the Bash command shell.
   * Append `%HOMEPATH%\%HOMEPATH%\.bash_profile` (e.g.: `c:\Users\username\.bash_profile`)
     `export PATH=$PATH:"/c/Program Files (x86)/Microsoft Visual Studio/2017/Community/Common7/IDE/VC/vcpackages"`
 * Also change the default behavior of `gitk` by modifying  `%HOMEPATH%\%HOMEPATH%\.bash_profile`
   * `alias gitk='gitk --all'`
+
+### Settings for using Emacs with Git
+
+* Use Emacs Ediff for mergetool by appending `~/.gitconfig`:
+
+```
+[mergetool.ediff]
+    cmd = emacs --eval \"\
+(progn\
+  (defun ediff-write-merge-buffer ()\
+    (let ((file ediff-merge-store-file))\
+      (set-buffer ediff-buffer-C)\
+      (write-region (point-min) (point-max) file)\
+      (message \\\"Merge buffer saved in: %s\\\" file)\
+      (set-buffer-modified-p nil)\
+      (sit-for 1)))\
+  (setq ediff-quit-hook 'kill-emacs\
+        ediff-quit-merge-hook 'ediff-write-merge-buffer)\
+  (ediff-merge-files-with-ancestor \\\"$LOCAL\\\" \\\"$REMOTE\\\"\
+                                   \\\"$BASE\\\" nil \\\"$MERGED\\\"))\"
+```
