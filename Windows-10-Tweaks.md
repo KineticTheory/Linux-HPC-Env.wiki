@@ -31,3 +31,11 @@
      * File Explorer -> File -> General tab -> Open to "This PC" (and check items under "Privacy")
    * Set a custom startup folder
      * https://www.howtogeek.com/howto/17415/set-the-windows-explorer-startup-folder-in-windows-7/
+
+### Misc
+
+* [Disable Aero Shake](https://techstuffer.com/disable-aero-shake-in-windows-10/)
+* Enable numlock on sign-in screen
+  * `Computer\HKEY_USERS\.DEFAULT\Control Panel\Keyboard\InitialKeyboardIndicators=2`
+* [Clean up context menu](https://www.howtogeek.com/howto/windows-vista/how-to-clean-up-your-messy-windows-context-menu/)
+* [Install LLVM](https://releases.llvm.org/download.html)
