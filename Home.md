@@ -9,6 +9,7 @@
 
 * [[Installing WLS]] (Windows Linux Subsystem - bash!)
 * [[Git for Windows]]
+* [[Windows 10 Tweaks]]
 
 ### Setting up Visual Studio and tools on Windows to support Draco development
 
