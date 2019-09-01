@@ -62,3 +62,10 @@ spack install draco+lapack+eospac+metis+superlu_dist
 
 * To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
 * In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
+
+### More useful information
+
+* [Initializing a newly installed distro](https://docs.microsoft.com/en-us/windows/wsl/initialize-distro)
+* [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+* [Manually download Windows Subsystem for Linux distro packages](https://docs.microsoft.com/en-us/windows/wsl/install-manual)
+* [Windows 10 Is Getting a Built-in Linux Kernel](https://www.howtogeek.com/413564/windows-10-is-getting-a-built-in-linux-kernel/)
