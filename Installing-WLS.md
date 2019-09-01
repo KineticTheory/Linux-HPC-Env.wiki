@@ -34,7 +34,7 @@ sudo apt-get autoremove
 sudo apt-get install -y gnome-terminal meld emacs xterm
 sudo apt install ubuntu-desktop
 sudo apt-get install -y build-essential gcc gfortran git python unzip
-sudo apt-get install -y keychain lmod autoconf
+sudo apt-get install -y keychain lmod autoconf autopoint
 ```
 
 ### More software setup for firewalled installations
