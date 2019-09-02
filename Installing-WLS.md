@@ -34,7 +34,7 @@ sudo apt-get autoremove
 sudo apt-get install -y gnome-terminal meld emacs xterm
 sudo apt install ubuntu-desktop
 sudo apt-get install -y build-essential gcc gfortran git python unzip
-sudo apt-get install -y keychain lmod autoconf autopoint
+sudo apt-get install -y keychain autoconf autopoint
 ```
 
 ### More software setup for firewalled installations
@@ -51,8 +51,8 @@ export SPACK_ROOT=~/spack/
 export PATH=$PATH:~/spack/bin
 spack compilers
 Create ~/.spack/modules.yaml from https://github.com/KineticTheory/spack_tools/blob/master/etc_spack/modules.yaml
-Create ~/.spack/packages.yaml to point to already installed tools (autoconf, automake, bzip2, gettext, git, lua, m4, perl, tar).
-spack install cmake numdiff ack htop ccache graphviz doxygen dia mscgen
+Create ~/.spack/packages.yaml to point to already installed tools (autoconf, automake, bzip2, gettext, git, m4, perl, tar).
+spack install lmod cmake numdiff ack htop ccache graphviz doxygen dia mscgen
 spack install openmpi
 spack install gsl random123 openblas superlu-dist^openblas 
 spack install draco+lapack+eospac+metis+superlu_dist
