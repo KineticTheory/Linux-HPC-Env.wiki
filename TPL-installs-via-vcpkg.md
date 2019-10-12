@@ -25,3 +25,4 @@ vcpkg --triplet x64-windows install parmetis
 ### Other required TPLs.
 
 * Random123 is a header only TPL.  Install instructions are [here](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Install-TPLs-needed-by-Draco#random123)
+* Numdiff is more difficult to provide.  See instructions [here](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Install-TPLs-needed-by-Draco#numdiff)
