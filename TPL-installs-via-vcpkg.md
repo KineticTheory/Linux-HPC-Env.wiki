@@ -1,0 +1,23 @@
+## TPL installation via vcpkg
+
+* Ref: https://github.com/Microsoft/vcpkg
+
+### Install vcpkg
+
+* Clone the vcpkg repository and create a working install
+```
+cd /d c:\work
+git clone https://github.com/microsoft/vcpkg.git
+cd vcpkg
+bootstrap-vcpkg.bat
+```
+
+* Install TPLs needed by Draco
+```
+cd /d c:\work\vcpkg
+vcpkg --triplet x64-windows install gsl
+vcpkg --triplet x64-windows install metis
+vcpkg --triplet x64-windows install openblas
+vcpkg --triplet x64-windows install msmpi
+vcpkg --triplet x64-windows install parmetis
+```
