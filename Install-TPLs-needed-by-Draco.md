@@ -1,6 +1,7 @@
 # Providing Third Party Libraries
 
 * Draco uses several TPLs.  A couple are required and several are optional.  The text below details building and installing these TPLs.
+* Optional: alternate [[TPL installs via vcpkg]]
 * I recommend the following directory layout:
 
 ```
