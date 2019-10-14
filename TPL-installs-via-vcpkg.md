@@ -22,6 +22,8 @@ vcpkg --triplet x64-windows install msmpi
 vcpkg --triplet x64-windows install parmetis
 ```
 
+* Optionally, you can also try installing `boost[mpi]` and `qt5`.
+
 ### Other required TPLs.
 
 * Random123 is a header only TPL.  Install instructions are [here](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Install-TPLs-needed-by-Draco#random123)
