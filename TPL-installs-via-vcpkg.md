@@ -22,7 +22,7 @@ vcpkg --triplet x64-windows install msmpi
 vcpkg --triplet x64-windows install parmetis
 ```
 
-* Optionally, you can also try installing `boost[mpi]` and `qt5`.
+* Optionally, you can also try installing `boost[mpi]`, `cuda`, `hdf5`, `hypre`, `intel-mkl`, and `qt5`.
 
 ### Other required TPLs.
 
