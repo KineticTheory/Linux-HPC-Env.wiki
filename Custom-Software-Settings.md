@@ -46,4 +46,19 @@
   * `BSTINPUTS=C:\work\imcdoc.git\bib;C:\work\draco\environment\bibtex`
   * (needed to run cmd and then run miktex-texworks.exe from cmd prompt?)
         
-      
+### Windows Terminal
+
+* Install Chocolatey
+  * Open Powershell in Admin mode
+  * `Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
+  * `choco feature enable -n useFipsCompliantChecksums`
+* Install `microsoft-windows-terminal` via choco
+  * Open Powershell in Admin mode
+  * `choco install microsoft-windows-terminal`
+  * Install location is `c:\Program Files\WindowsApps`.  Might need to fix permissions for this directory.
+    ```console
+    cd c:\Program Files
+    takeown WindowsApps /r /d y
+    icacls WindowsApps /t /grant ${USER}:F
+    ```
+  * Create a shortcut to WindowsTerminal.exe (`c:\Program Files\WindowsApps\Microsoft.WindowsTerminal*\WindowsTerminal.exe`)
