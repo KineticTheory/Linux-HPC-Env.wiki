@@ -9,7 +9,7 @@
   * `proxy server: 192.12.184.19` (ip obtained by running 'tracert proxyout.lanl.gov')
   * `port: 8080`
 
-### PuTTY/Paegent
+### PuTTY/Pageant
 
 * Create a shortcut to putty key loaded with pageant.
   * `C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\SSH Agent.lnk "C:\Program Files\PuTTY\pageant.exe" C:\Users\107638\Documents\ssh\id_rsa.ppk`
