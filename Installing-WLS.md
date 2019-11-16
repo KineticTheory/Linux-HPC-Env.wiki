@@ -10,6 +10,7 @@
   * If the above command fails (often it will for locked down enterprise systems), then use a Web Browser to manually download the _bash_ installer from https://docs.microsoft.com/en-us/windows/wsl/install-manual#installing-your-distro
 * Try to start a bash shell by running the 'bash' command.
 + You will be asked to create a user account (moniker, password)
+* Details for **WLS version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
 
 ### Basic WLS configuration for corporate firewalls
 
@@ -52,16 +53,19 @@ export PATH=$PATH:~/spack/bin
 spack compilers
 Create ~/.spack/modules.yaml from https://github.com/KineticTheory/spack_tools/blob/master/etc_spack/modules.yaml
 Create ~/.spack/packages.yaml to point to already installed tools (autoconf, automake, bzip2, gettext, git, m4, perl, tar).
-spack install lmod cmake numdiff ack htop ccache graphviz doxygen dia mscgen
+spack install lmod cmake numdiff ack htop gsl random123 openblas
 spack install openmpi
-spack install gsl random123 openblas superlu-dist^openblas 
-spack install draco+lapack+eospac+metis+superlu_dist
+spack install parmetis
 ```
 
 ### More Settings
 
 * To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
-* In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
+* WLS version 1
+  * In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
+* WLS version 2
+  * In `.bashrc` or `.bash_profile` set `export DISPLAY=cat /etc/resolv.conf | grep nameserver | awk '{print $2}':0`
+  * Maybe other settings too.  See https://github.com/microsoft/WSL/issues/4106#issuecomment-536616452
 
 ### More useful information
 
