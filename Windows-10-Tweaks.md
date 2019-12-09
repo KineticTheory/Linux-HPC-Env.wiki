@@ -32,6 +32,13 @@
    * Set a custom startup folder
      * https://www.howtogeek.com/howto/17415/set-the-windows-explorer-startup-folder-in-windows-7/
 
+### Default the 'login' screen to use the PIV credentials diaglog
+
+* Ensure that `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\dontdisplaylastusername` is set to 0.
+* In this directory, delete these keys (if they exist)
+** `DontDisplayUserName`
+** `DontDisplayUserName`
+
 ### Misc
 
 * [Disable Aero Shake](https://techstuffer.com/disable-aero-shake-in-windows-10/)
