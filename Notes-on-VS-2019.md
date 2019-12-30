@@ -21,7 +21,7 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
   * CMake will start running automatically (but may fail).
 * Configure CMake settings
   * "Solution Explorer" --> Home --> Right click on `CMakeLists.txt` --> CMake Settings
-  * Set Configuration type = Debug; Toolset = "msvc_x64_x64", toolchain = "vs2019-toolchain.cmake"
+  * Set Configuration type = Debug; Toolset = "msvc_x64_x64", toolchain = "[[sample-vs2019-toolchain.cmake]]"
   * Set Build root = `c:\work\vs2019\${projectDir}\${name}` (sources are at `c:\work\[github-moniker]\Draco`).
   * Set CMake variables as needed.
   * Select "Show advanced settings" and st
