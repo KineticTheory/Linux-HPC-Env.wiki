@@ -25,7 +25,7 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
   * Set Build root = `c:\work\vs2019\${projectDir}\${name}` (sources are at `c:\work\[github-moniker]\Draco`).
   * Set CMake variables as needed.
   * Select "Show advanced settings" and st
-    * "CMake Generator" = "Visual Studio 16 2019 Win64"
-    * "Install directory" = "c:\work\vs2019\install\${name}"
+    * "CMake Generator" = `Visual Studio 16 2019 Win64`
+    * "Install directory" = `c:\work\vs2019\install\${name}`
 
 
