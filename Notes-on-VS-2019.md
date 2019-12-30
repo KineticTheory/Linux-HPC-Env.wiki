@@ -11,4 +11,4 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 
 ## Install TPLs
 
-* Use vcpkg
+*  [[TPL installs via vcpkg]]
