@@ -12,3 +12,20 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 ## Install TPLs
 
 *  [[TPL installs via vcpkg]]
+
+## Workflow
+
+* Start VS 2019
+* (Checkout code)
+* "Open Folder" at git checkout location
+  * CMake will start running automatically (but may fail).
+* Configure CMake settings
+  * "Solution Explorer" --> Home --> Right click on `CMakeLists.txt` --> CMake Settings
+  * Set Configuration type = Debug; Toolset = "msvc_x64_x64", toolchain = "vs2019-toolchain.cmake"
+  * Set Build root = `c:\work\vs2019\${projectDir}\${name}` (sources are at `c:\work\[github-moniker]\Draco`).
+  * Set CMake variables as needed.
+  * Select "Show advanced settings" and st
+    * "CMake Generator" = "Visual Studio 16 2019 Win64"
+    * "Install directory" = "c:\work\vs2019\install\${name}"
+
+
