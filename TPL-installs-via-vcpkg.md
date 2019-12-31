@@ -1,6 +1,8 @@
 ## TPL installation via vcpkg
 
-* Ref: https://github.com/Microsoft/vcpkg
+* Refs
+  * https://github.com/Microsoft/vcpkg
+  * https://docs.microsoft.com/en-us/cpp/build/vcpkg?view=vs-2019
 
 ### Install vcpkg
 
