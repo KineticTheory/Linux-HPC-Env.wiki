@@ -27,9 +27,11 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
   * Set Build root = `c:/work/vs2019-${name}/draco` (sources are at `c:\work\[github-moniker]\Draco`).
   * Set CMake variables as needed.
   * Set [MSBuild command arguments](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild-command-line-reference?view=vs-2019) (e.g.: `msbuild -help` --> `-verbosity:minimal -m:8`)
+  * CTest command args: `-j 8 --output-on-failures`
   * Select "Show advanced settings" and st
     * "CMake Generator" = `Visual Studio 16 2019 Win64`
     * "Install directory" = `c:/work/vs2019-${name}/install`
+    * "CMake exe" = `C:/Program Files/CMake/bin/cmake.exe`
   * SAVE changes!!!
 
 
