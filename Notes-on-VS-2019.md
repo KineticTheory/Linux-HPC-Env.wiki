@@ -19,7 +19,7 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 * (Checkout code)
 * "Open Folder" at git checkout location
   * CMake will start running automatically (but may fail unless settings below are already set).
-* Configure CMake settings
+* [Configure CMake settings](https://docs.microsoft.com/en-us/cpp/build/cmakesettings-reference?view=vs-2019#environment-variables)
   * Open "Solution Explorer" --> Home --> Right click on `CMakeLists.txt` --> CMake Settings
   * Set Configuration type = `Debug`
   * Toolset = `msvc_x64_x64`
