@@ -13,6 +13,11 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 
 * [[TPL installs via vcpkg]]
 * Random123 is available as a vcpkg at [KT's fork of vcpkg](https://github.com/kinetictheory/vcpkg).
+* Some tools should be installed via Windows
+  * CMake
+  * Doxygen (and Graphviz)
+  * Numdiff
+  * gfortran via MinGW-w64.
 
 ## Workflow
 
