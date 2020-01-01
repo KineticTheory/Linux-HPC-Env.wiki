@@ -26,8 +26,8 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
   * [Meld](download-and-install-basic-tools#meld)
   * [Qt](download-and-install-basic-tools#qt)
   * For Git, CMake, Doxygen, gfortran numdiff, meld and qt, ensure these binaries are available via `%PATH%`.
-[[/images/Win10-PATH-draco-tools.png|Sample PATH settings]]
 
+[[/images/Win10-PATH-draco-tools.jpg|Sample PATH settings]]
 
 ## Workflow
 
