@@ -6,7 +6,7 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 
 ## Configure VS2019 to interact with github
 
-* We can out choose an *out-of-tree build*, be setting a build root and an install location as described [below.](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Notes-on-VS-2019#workflow)
+* We can out choose an *out-of-tree build*, be setting a build root and an install location as described [below.](Notes-on-VS-2019#workflow)
 * [Work with forked github repositories and upstream repositories](https://doc.fireflymigration.com/working-with-github-fork-in-visual-studio.html).
 
 ## Install TPLs
