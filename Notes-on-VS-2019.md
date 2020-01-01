@@ -34,5 +34,5 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
     * "CMake exe" = `C:/Program Files/CMake/bin/cmake.exe`
   * SAVE changes!!!
 
-[[wiki/images/vs2019-cmake-setup.png|Sample cmake settings dialog]]
+[[/images/vs2019-cmake-setup.png|Sample cmake settings dialog]]
 
