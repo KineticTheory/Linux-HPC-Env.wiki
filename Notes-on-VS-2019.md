@@ -11,7 +11,8 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 
 ## Install TPLs
 
-*  [[TPL installs via vcpkg]]
+* [[TPL installs via vcpkg]]
+* Random123 is available as a vcpkg at [KT's fork of vcpkg](https://github.com/kinetictheory/vcpkg).
 
 ## Workflow
 
