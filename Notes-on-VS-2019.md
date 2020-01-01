@@ -3,6 +3,10 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 ## Install VS2019
 
 * Download and install the [Community Edition](https://visualstudio.microsoft.com/downloads/).
+* A Visual Studio install provides 
+  * python3 
+  * git
+  * cmake
 
 ## Configure VS2019 to interact with github
 
@@ -13,11 +17,17 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 
 * [[TPL installs via vcpkg]]
 * Random123 is available as a vcpkg at [KT's fork of vcpkg](https://github.com/kinetictheory/vcpkg).
-* Some tools should be installed via Windows
-  * CMake
-  * Doxygen (and Graphviz)
-  * Numdiff
-  * gfortran via MinGW-w64.
+* Some tools should be installed via Windows.
+  * [Git](download-and-install-basic-tools#git)
+  * [CMake](download-and-install-basic-tools#cmake)
+  * For Autodoc: [Doxygen](download-and-install-basic-tools#doxygen) (also [Graphviz](download-and-install-basic-tools#doxygen) and [mscgen](download-and-install-basic-tools#doxygen))
+  * [Numdiff](Install-TPLs-needed-by-Draco#numdiff)
+  * gfortran via [MSYS2](download-and-install-basic-tools#msys2-shell)
+  * [Meld](download-and-install-basic-tools#meld)
+  * [Qt](download-and-install-basic-tools#qt)
+  * For Git, CMake, Doxygen, gfortran numdiff, meld and qt, ensure these binaries are available via `%PATH%`.
+[[/images/Win10-PATH-draco-tools.png|Sample PATH settings]]
+
 
 ## Workflow
 
