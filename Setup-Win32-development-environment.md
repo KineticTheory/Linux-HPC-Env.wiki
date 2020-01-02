@@ -11,7 +11,7 @@
   * Start a MSYS64/MinGW64 shell
     - Ensure that a 64-bit versions of `gendef` and `dlltool` are installed.
     - Navigate to a working directory: `cd $TEMP`
-    - Generate a `msmpi.def` file from `msmpi.dll`:  `gendef /c/windows/system32/msmpi.dll`
+    - Generate a `msmpi.def` file from `msmpi.dll`:  `/c/msys64/mingw32/bin/gendef.exe /c/windows/system32/msmpi.dll`
     - Use the dll and the def file to generate a static library: `dlltool -d msmpi.def -l libmsmpi.a -D msmpi.dll`
     - Install the new MinGW compatible MS MPI library to a standard location `cp libmsmpi.a /c/Program Files (x86)/Microsoft SDKs/MPI/Lib/x64/.`
     - Clean up temporary files: `rm msmpi.def`* 
