@@ -2,7 +2,7 @@
 
 Extra customization for git for Windows.
 
-* Basic _global_ configuration (`~/.gitconfig`)
+* Basic _global_ configuration (`~/.gitconfig` or `c:\Users\<moniker>\.gitconfig`)
 
 ```
 [user]
