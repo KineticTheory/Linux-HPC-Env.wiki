@@ -18,10 +18,11 @@ bootstrap-vcpkg.bat
 ```
 cd /d c:\work\vcpkg
 vcpkg --triplet x64-windows install gsl
-vcpkg --triplet x64-windows install metis
+vcpkg --triplet x64-windows install metis # might need to edit metis.h to avoid redefinition of CPP macros.
 vcpkg --triplet x64-windows install openblas
 vcpkg --triplet x64-windows install msmpi
 vcpkg --triplet x64-windows install parmetis
+vcpkg --triplet x64-windows install random123
 ```
 
 * Optionally, you can also try installing `boost[mpi]`, `cuda`, `hdf5`, `hypre`, `intel-mkl`, and `qt5`.
