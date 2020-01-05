@@ -34,18 +34,27 @@
 ## Visual Studio
 
 * These instructions assume that you will use Visual Studio to provide the C and C++ compilers.
-* Download and install [Visual Studio 2017 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)  
-  * I requested the following extra features:
-    * Python development -> Python 3 64-bit (3.6.6)
-    * Python development -> Python 3 32-bit (3.6.6)
+* Download and install [Visual Studio 2019 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)  
+  * I installed the following workloads:
+    * Python development
+    * Game development with C++
+    * Linux development with C++
+  * I requested the following extra features (individual components menu):
+    * MSBuild
+    * Python 3 64-bit (3.7.5)
+    * C++ AddressSanitizer (Experiemental)
+    * C++ profiling tools
+    * GitHub Extension for Visual Studio
     * Individual components -> Clang/C2
   * These extra options provide the following tools:
     * `c:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_64\python.exe`
     * `c:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_86\python.exe`
-    * `c:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCPackages\clang-format.exe`
+    * `c:\Program Files (x86)\Microsoft Visual Studio\2017\Preview\VC\Tools\Llvm\bin\clang-format.exe`
 * Recommended extensions for Visual Studio
   * "ClangFormat" (allows quick inline formatting updates that meet the Draco style requirements), and 
-  * "Guidelines by Paul Harrington" (visual column 80 indicator)
+  * "Editor Guidelines by Paul Harrington" (visual column 80 indicator)
+  * Visual Studio Spell Checker
+  * GitHub Extension for Visual Studio
   * Evaluating: "IncludeToolbox" - https://marketplace.visualstudio.com/items?itemName=Wumpf.IncludeToolbox
 * You may need to install python modules or upgrade pip.  This worked for me:
   * Open an "elevated" (Admin permissions) "x64 Native Tools Command Prompt for VS 2017" 
@@ -56,14 +65,16 @@
 
 ## Git
 
+* Just use the one that ships with VS2019, or
 * Install [TortoiseGit](https://tortoisegit.org/)
 * Install [Git for Windows](https://gitforwindows.org/)
   * Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant
 
 ## CMake
 
-* CMake is required to configure the project.  CMake will generate the Visual Studio Solution files.
+* Use the version that ships with VS2019, or
 * Install [CMake 3.11+](https://cmake.org/download)
+  * You can tell VS2019 to use this installed (newer?) version of cmake.
 
 ## MPI
 
