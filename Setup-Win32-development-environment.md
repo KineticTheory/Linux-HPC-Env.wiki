@@ -22,6 +22,7 @@
     - Generate a `msmpi.def` file from `msmpi.dll`:  `/c/msys64/mingw32/bin/gendef.exe /c/windows/system32/msmpi.dll`
     - Use the dll and the def file to generate a static library: `dlltool -d msmpi.def -l libmsmpi.a -D msmpi.dll`
     - Install the new MinGW compatible MS MPI library to a standard location `cp libmsmpi.a /c/Program Files (x86)/Microsoft SDKs/MPI/Lib/x64/.`
+    - If msmpi is provided by vcpkg, also copy `libmsmpi.a` to `C:\work\kinetictheory\vcpkg\installed\x64-windows\debug\lib` and `C:\work\kinetictheory\vcpkg\installed\x64-windows\lib`
     - Clean up temporary files: `rm msmpi.def`* 
 * 32-bit support
   * Start a MSYS64/MinGW32 shell
