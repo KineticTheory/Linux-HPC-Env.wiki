@@ -62,3 +62,10 @@
     icacls WindowsApps /t /grant ${USER}:F
     ```
   * Create a shortcut to WindowsTerminal.exe (`c:\Program Files\WindowsApps\Microsoft.WindowsTerminal*\WindowsTerminal.exe`)
+
+### Edge Chromium
+
+https://www.ghacks.net/2020/01/15/10-tips-to-get-started-with-the-new-chromium-based-microsoft-edge-browser/
+
+* [Chrome Extensions](https://chrome.google.com/webstore/category/extensions)
+* [Edge Extensions](https://microsoftedge.microsoft.com/addons/category/Edge-Extensions?hl=en-US)
