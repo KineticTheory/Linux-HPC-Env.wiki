@@ -58,7 +58,7 @@
   * Install location is `c:\Program Files\WindowsApps`.  Might need to fix permissions for this directory.
     ```console
     cd c:\Program Files
-    takeown WindowsApps /r /d y
+    takeown /F WindowsApps /R /D y
     icacls WindowsApps /t /grant ${USER}:F
     ```
   * Create a shortcut to WindowsTerminal.exe (`c:\Program Files\WindowsApps\Microsoft.WindowsTerminal*\WindowsTerminal.exe`)
