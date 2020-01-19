@@ -23,6 +23,7 @@ vcpkg --triplet x64-windows install openblas
 vcpkg --triplet x64-windows install msmpi
 vcpkg --triplet x64-windows install parmetis
 vcpkg --triplet x64-windows install random123
+vcpkg --triplet x64-windows install eospac
 ```
 
 * Optionally, you can also try installing `boost[mpi]`, `cuda`, `hdf5`, `hypre`, `intel-mkl`, and `qt5`.
