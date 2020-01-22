@@ -69,3 +69,7 @@ https://www.ghacks.net/2020/01/15/10-tips-to-get-started-with-the-new-chromium-b
 
 * [Chrome Extensions](https://chrome.google.com/webstore/category/extensions)
 * [Edge Extensions](https://microsoftedge.microsoft.com/addons/category/Edge-Extensions?hl=en-US)
+
+### dnGrep
+
+* https://www.ghacks.net/2020/01/22/dngrep-is-an-open-source-tool-that-can-search-for-text-inside-documents/
