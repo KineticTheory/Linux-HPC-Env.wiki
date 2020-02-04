@@ -52,3 +52,11 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
 
 [[/images/vs2019-cmake-setup.png|Sample cmake settings dialog]]
 
+## Useful Extensions
+
+Recommended extensions for Visual Studio (Use the VS menu -> extensions -> manage)
+
+* "ClangFormat" (allows quick inline formatting updates that meet the Draco style requirements)
+* "Editor Guidelines by Paul Harrington" (visual column 80 indicator)
+* Visual Studio Spell Checker
+* Rewrap (meta-q paragraph fill like Emacs?)
