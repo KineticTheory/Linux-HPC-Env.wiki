@@ -54,13 +54,14 @@
   * `choco feature enable -n useFipsCompliantChecksums`
 * Install `microsoft-windows-terminal` via choco
   * Open Powershell in Admin mode
-  * `choco install microsoft-windows-terminal`
+  * `choco install microsoft-windows-terminal` (or `choco upgrade microsoft-windows-terminal`)
   * Install location is `c:\Program Files\WindowsApps`.  Might need to fix permissions for this directory.
     ```console
     cd c:\Program Files
     takeown /F WindowsApps /R /D y
     icacls WindowsApps /t /grant ${USER}:F
     ```
+    * I have had some trouble setting permissions for the whole `WindowsApps` folder so you might need to restrict the above command to `C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_*`
   * Create a shortcut to WindowsTerminal.exe (`c:\Program Files\WindowsApps\Microsoft.WindowsTerminal*\WindowsTerminal.exe`)
 
 ### Edge Chromium
