@@ -1,3 +1,7 @@
+### Reference
+
+* [Get WSL2 working on Windows 10](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
+
 ### Enabling WLS on enterprise installs of Windows 10.
 
 * You must have Administrator access (R-account)
