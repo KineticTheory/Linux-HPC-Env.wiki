@@ -1,5 +1,10 @@
 ### Reference
 
+* [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/wsl2-install)
+* [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10#install-your-linux-distribution-of-choice)
+
+Previously
+
 * [Get WSL2 working on Windows 10](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
 
 ### Enabling WLS on enterprise installs of Windows 10.
