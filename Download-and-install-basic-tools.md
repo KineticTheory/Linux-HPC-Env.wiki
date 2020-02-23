@@ -8,11 +8,6 @@
   - Update the installation: `pacman -Syuu` (repeat as needed)
   - Update the package database: `pacman -Sy pacman`
     - Then run `pacman -Syuu` again.
-  - For MinGW32 (32-bit/i686)
-    - Install gcc: `pacman -S mingw-w64-i686-gcc`
-    - Install gfortran: `pacman -S mingw-w64-i686-gcc-fortran`
-    - Install make: `pacman -S mingw32/mingw-w64-i686-make` --> `mingw32-make.exe`
-    - Install gendef:  `pacman -S mingw-w64-i686-tools`
   - For MinGW64 (64-bit/x86_64)
     - Install gcc: `pacman -S mingw-w64-x86_64-gcc`
     - Install gfortran: `pacman -S mingw64/mingw-w64-x86_64-gcc-fortran`
@@ -37,43 +32,37 @@
 * Download and install [Visual Studio 2019 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)  
   * I installed the following workloads:
     * Python development
-    * Game development with C++
     * Linux development with C++
   * I requested the following extra features (individual components menu):
     * MSBuild
     * Python 3 64-bit (3.7.5)
-    * C++ AddressSanitizer (Experiemental)
-    * C++ profiling tools
     * GitHub Extension for Visual Studio
-    * Individual components -> Clang/C2
   * These extra options provide the following tools:
     * `c:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_64\python.exe`
-    * `c:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_86\python.exe`
     * `c:\Program Files (x86)\Microsoft Visual Studio\2017\Preview\VC\Tools\Llvm\bin\clang-format.exe`
 * Recommended extensions for Visual Studio
   * "ClangFormat" (allows quick inline formatting updates that meet the Draco style requirements), and 
   * "Editor Guidelines by Paul Harrington" (visual column 80 indicator)
   * Visual Studio Spell Checker
   * GitHub Extension for Visual Studio
-  * Evaluating: Rewrap (meta-q paragraph fill like Emacs?)
-  * Evaluating: "IncludeToolbox" - https://marketplace.visualstudio.com/items?itemName=Wumpf.IncludeToolbox
+  * Rewrap (meta-q paragraph fill like Emacs?)
 * You may need to install python modules or upgrade pip.  This worked for me:
   * Open an "elevated" (Admin permissions) "x64 Native Tools Command Prompt for VS 2017" 
   * `python -m pip install --upgrade pip[--proxy http://myproxy.domain.gov:8080]`
   * I had issues with UTF-8, but followed [these instructions provide by eryksun (comment section)](https://stackoverflow.com/questions/35510743/error-while-upgrading-pip-unicodedecodeerror-utf-8-codec-cant-decode-byte) to fix it.
-  * With the above upgraded, you can use `pip` to install packages or you can use the VS 2017 interface to add 'python environments.  See https://docs.microsoft.com/en-us/visualstudio/python/managing-python-environments-in-visual-studio?view=vs-2017#selecting-and-installing-python-interpreters.
+  * With the above upgraded, you can use `pip` to install packages or you can use the VS 2019 interface to add 'python environments.  See https://docs.microsoft.com/en-us/visualstudio/python/managing-python-environments-in-visual-studio?view=vs-2017#selecting-and-installing-python-interpreters.
 
 ## Git
 
 * Just use the one that ships with VS2019, or
-* Install [TortoiseGit](https://tortoisegit.org/)
+* Install [TortoiseGit](https://tortoisegit.org/), or
 * Install [Git for Windows](https://gitforwindows.org/)
   * Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant
 
 ## CMake
 
 * Use the version that ships with VS2019, or
-* Install [CMake 3.11+](https://cmake.org/download)
+* Install [CMake 3.16+](https://cmake.org/download)
   * You can tell VS2019 to use this installed (newer?) version of cmake.
 
 ## MPI
