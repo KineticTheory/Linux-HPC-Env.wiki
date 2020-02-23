@@ -44,9 +44,9 @@ Extra customization for git for Windows.
 
 
 * Since many of my projects use `clang-format` as a pre-commit hook for git, I needed to ensure that the application could be found from the Bash command shell.
-  * Append `%HOMEPATH%\%HOMEPATH%\.bash_profile` (e.g.: `c:\Users\username\.bash_profile`)
-    `export PATH=$PATH:"/c/Program Files (x86)/Microsoft Visual Studio/2017/Community/Common7/IDE/VC/vcpackages"`
-* Also change the default behavior of `gitk` by modifying  `%HOMEPATH%\%HOMEPATH%\.bash_profile`
+  * Append `%HOMEDRIVE%\%HOMEPATH%\.bash_profile` (e.g.: `c:\Users\username\.bash_profile`)
+    `export PATH=$PATH:"/c/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/Llvm/bin"`
+* Also change the default behavior of `gitk` by modifying  `%HOMEDRIVE%\%HOMEPATH%\.bash_profile`
   * `alias gitk='gitk --all'`
 
 ### Settings for using Emacs with Git
