@@ -7,10 +7,10 @@
 
 ### New Win10 PC setup notes
 
-* [[Installing WLS]] (Windows Linux Subsystem - bash!)
 * [[Git for Windows]]
 * [[Windows 10 Tweaks]]
 * [[Custom Software Settings]]
+* [[Installing WLS]] (Windows Linux Subsystem - bash!)
 
 ### Setting up Visual Studio and tools on Windows to support Draco development
 
