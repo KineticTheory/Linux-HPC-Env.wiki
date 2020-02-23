@@ -6,12 +6,30 @@ Extra customization for git for Windows.
 
 ```
 [user]
-  name = "First Last Name"
-  email = moniker@domain.net
-[svn]
-        rmdir = true
+	name = Kelly (KT) Thompson
+	email = kgt@lanl.gov
 [color]
-        ui = auto
+	ui = auto
+[core]
+    autocrlf = input
+	editor = \"C:\\Program Files\\Notepad++\\notepad++.exe\" -multiInst -notabbar -nosession -noPlugin
+[diff]
+        tool = meld
+[difftool]
+        prompt = false
+[difftool "meld"]
+        cmd = meld "$LOCAL" "$REMOTE"
+[merge]
+        tool = winmerge[mergetool]
+	prompt = false
+[mergetool "meld"]
+        cmd = meld "$LOCAL" "$MERGED" "$REMOTE" --outpupt "$MERGED"
+[mergetool "winmerge"]
+	cmd = \"C:\\Program Files (x86)\\WinMerge\\WinMergeU.exe\" -e -u -dl \"Base\" -dr \"Mine\" \"$LOCAL\" \"$REMOTE\" \"$MERGED\"
+[fetch]
+	prune = true
+[pull]
+	rebase = true
 ```
 
 * Also, see the official documentation: [Git Configuration](https://www.git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
