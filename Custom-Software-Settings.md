@@ -29,7 +29,7 @@
 ### Microsoft Word
 
 * Keyboard shortcut to paste as unformatted text.
-  * Start Word -> Alt-F, t -> select Customize Ribbon -> Customize Keyboard Shortcuts
+  * Start Word -> Alt-F, t, c -> select Customize Ribbon -> Customize Keyboard Shortcuts
   * All Commands -> PasteTextOnly -> Assign new key: Ctrl+Shift+V.
 
 ### MikTex
