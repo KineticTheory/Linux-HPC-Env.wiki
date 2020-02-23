@@ -6,6 +6,7 @@
     * display - 100% size, max monitor resolution
     * Remote Desktop - turn on.
   * For Developers - turn on "developer mode"
+    * Might need to be logged in as an Admin to make this change.
   * Run SEP and add exclusions for 
      * source code build directories
      * temp locations (`%TEMP%`, `%TMP%`, `%LOCALAPPDATA%/temp`)
