@@ -52,13 +52,6 @@
   * I had issues with UTF-8, but followed [these instructions provide by eryksun (comment section)](https://stackoverflow.com/questions/35510743/error-while-upgrading-pip-unicodedecodeerror-utf-8-codec-cant-decode-byte) to fix it.
   * With the above upgraded, you can use `pip` to install packages or you can use the VS 2019 interface to add 'python environments.  See https://docs.microsoft.com/en-us/visualstudio/python/managing-python-environments-in-visual-studio?view=vs-2017#selecting-and-installing-python-interpreters.
 
-## Git
-
-* Just use the one that ships with VS2019, or
-* Install [TortoiseGit](https://tortoisegit.org/), or
-* Install [Git for Windows](https://gitforwindows.org/)
-  * Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant
-
 ## CMake
 
 * Use the version that ships with VS2019, or
