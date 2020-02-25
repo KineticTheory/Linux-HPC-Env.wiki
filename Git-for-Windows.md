@@ -33,34 +33,7 @@ Extra customization for git for Windows.
 ```
 
 * Also, see the official documentation: [Git Configuration](https://www.git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
-
-## Settings for Git on Windows
-
-* Use Notepad++ as the git editor
-
-```
-[core]
-        autocrlf = input
-	editor = \"C:\\Program Files\\Notepad++\\notepad++.exe\" -multiInst -notabbar -nosession -noPlugin
-```
-
 * [Allow git to work with Meld for merges and diffs](https://stackoverflow.com/questions/34119866/setting-up-and-using-meld-as-your-git-difftool-and-mergetool#34119867)
-  * Append `~/.gitconfig` with the following configuration:
-
-```
-[diff]
-        tool = meld
-[difftool]
-        prompt = false
-[difftool "meld"]
-        cmd = meld "$LOCAL" "$REMOTE"
-[merge]
-        tool = meld
-[mergetool "meld"]
-        cmd = meld "$LOCAL" "$MERGED" "$REMOTE" --outpupt "$MERGED"
-``` 
-
-
 * Since many of my projects use `clang-format` as a pre-commit hook for git, I needed to ensure that the application could be found from the Bash command shell.
   * Append `%HOMEDRIVE%\%HOMEPATH%\.bash_profile` (e.g.: `c:\Users\username\.bash_profile`)
     `export PATH=$PATH:"/c/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/Llvm/bin"`
