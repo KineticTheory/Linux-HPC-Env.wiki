@@ -1,5 +1,7 @@
 ### General Settings
 
+* Just use the one that ships with VS2019 (or [install Git for Windows](https://gitforwindows.org/) )
+
 Extra customization for git for Windows.
 
 * Basic _global_ configuration (`~/.gitconfig` or `c:\Users\<moniker>\.gitconfig`)
@@ -39,6 +41,7 @@ Extra customization for git for Windows.
     `export PATH=$PATH:"/c/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/Llvm/bin"`
 * Also change the default behavior of `gitk` by modifying  `%HOMEDRIVE%\%HOMEPATH%\.bash_profile`
   * `alias gitk='gitk --all'`
+  * Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant
 
 ### Settings for using Emacs with Git
 
