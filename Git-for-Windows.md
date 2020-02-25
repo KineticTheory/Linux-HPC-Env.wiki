@@ -41,7 +41,16 @@ Extra customization for git for Windows.
     `export PATH=$PATH:"/c/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/Llvm/bin"`
 * Also change the default behavior of `gitk` by modifying  `%HOMEDRIVE%\%HOMEPATH%\.bash_profile`
   * `alias gitk='gitk --all'`
-  * Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant
+* Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant 
+  * Basically add this to your `.bash_profile` in the the 'Git Bash Shell'    
+```bash
+# ssh-pageant allows use of the PuTTY authentication agent (Pageant)
+SSH_PAGEANT="$(command -v ssh-pageant)"
+if [ -x "$SSH_PAGEANT" ]; then
+   eval $("$SSH_PAGEANT" -qra "${SSH_AUTH_SOCK:-${TEMP:-/tmp}/.ssh-pageant-$USERNAME}")
+fi
+unset SSH_PAGEANT
+```
 
 ### Settings for using Emacs with Git
 
