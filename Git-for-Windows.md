@@ -72,3 +72,7 @@ unset SSH_PAGEANT
   (ediff-merge-files-with-ancestor \\\"$LOCAL\\\" \\\"$REMOTE\\\"\
                                    \\\"$BASE\\\" nil \\\"$MERGED\\\"))\"
 ```
+
+***
+
+Next: [[Windows 10 Tweaks]]
