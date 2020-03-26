@@ -24,7 +24,7 @@
   * Options -> Trust Center -> Settings -> Uncheck "don't download pictures..."    
 * Misc fixes
   * Options -> Mail -> Spelling -> Ignore words/AutoCorrect fixes.
-  * Options -> Mail -> Stationery -> unispace font for plain text messages
+  * Options -> Mail -> Stationery -> uni-space font for plain text messages
 
 ### Microsoft Word
 
