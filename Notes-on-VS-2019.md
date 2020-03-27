@@ -62,3 +62,9 @@ Recommended extensions for Visual Studio (Use the VS menu -> extensions -> manag
 * "Editor Guidelines by Paul Harrington" (visual column 80 indicator)
 * Visual Studio Spell Checker
 * Rewrap (meta-q paragraph fill like Emacs?)
+
+## Useful Settings
+
+* [IntelliSense Code Linter for C++](https://devblogs.microsoft.com/cppblog/intellisense-code-linter-for-cpp/)
+* [Clang-tidy](https://devblogs.microsoft.com/cppblog/code-analysis-with-clang-tidy-in-visual-studio/)
+* [Doxygen and XML Doc Comment support](https://devblogs.microsoft.com/cppblog/doxygen-and-xml-doc-comment-support/)
