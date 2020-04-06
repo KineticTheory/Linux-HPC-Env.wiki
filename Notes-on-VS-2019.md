@@ -1,4 +1,4 @@
-For 2020, I will attempt to setup a Visual Studio 2019 developer environment for [Draco](https://github.com/lanl/Draco].  I will keep my notes here.
+For 2020, I will attempt to setup a Visual Studio 2019 developer environment for [Draco](https://github.com/lanl/Draco).  I will keep my notes here.
 
 ## Install VS2019
 
