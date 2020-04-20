@@ -16,6 +16,13 @@ git checkout random123-new-port
 bootstrap-vcpkg.bat
 ```
 
+* Environment
+  * If you need to use a proxy server...
+```
+set HTTPS_PROXY=http://proxy.server.com:port/
+set HTTP_PROXY=http://proxy.server.com:port/
+```
+
 * Install TPLs needed by Draco
 ```
 cd /d c:\work\vcpkg
