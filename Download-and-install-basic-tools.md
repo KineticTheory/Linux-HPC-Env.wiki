@@ -51,6 +51,8 @@
   * `python -m pip install --upgrade pip[--proxy http://myproxy.domain.gov:8080]`
   * I had issues with UTF-8, but followed [these instructions provide by eryksun (comment section)](https://stackoverflow.com/questions/35510743/error-while-upgrading-pip-unicodedecodeerror-utf-8-codec-cant-decode-byte) to fix it.
   * With the above upgraded, you can use `pip` to install packages or you can use the VS 2019 interface to add 'python environments.  See https://docs.microsoft.com/en-us/visualstudio/python/managing-python-environments-in-visual-studio?view=vs-2017#selecting-and-installing-python-interpreters.
+* Hacks
+  * CMake's GNUtoMS script seems to set the DEBUG level too high for `vcvarsall.bat`.  I needed to edit this batch file and prepend it with `@set VSCMD_DEBUG=0`.  This might actually be a CMake bug.  Consider editing `Platform\GnutoMS_lib.bat.in`.
 
 ## CMake
 
