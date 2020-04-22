@@ -8,7 +8,7 @@
   * Edit `C:\Program Files (x86)\Microsoft SDKs\MPI\Include\mpif.h`
   * Needed for MS MPI version < 10:
     - Replace `INT_PTR_KIND()` with `8`.
-  * Needed for MS MPI version >= 10:
+  * Needed for MS MPI version >= 10 (this may be fixed in the latest version of 10.0):
     - Comment out these two lines:
 ```fortran
 !kt       INTEGER MPI_ADDRESS_KIND
