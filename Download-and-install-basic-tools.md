@@ -55,12 +55,12 @@
 ## CMake
 
 * Use the version that ships with VS2019, or
-* Install [CMake 3.16+](https://cmake.org/download)
+* Install [CMake 3.17+](https://cmake.org/download)
   * You can tell VS2019 to use this installed (newer?) version of cmake.
 
 ## MPI
 
-* Download and install [Microsoft MPI](https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx)
+* Download and install [Microsoft MPI](https://www.microsoft.com/en-us/download/details.aspx?id=57467)
 * There are two installers required: (1) the end-user runtime and (2) the SDK.
 
 ## Python
