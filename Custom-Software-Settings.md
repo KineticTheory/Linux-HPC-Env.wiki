@@ -1,10 +1,10 @@
 ### Notepad++
 
 * Make Notepad++ the default text editor
-  * Open Notepad++ as an Administrator, Settings->File associations->set em.
+  * Open Notepad++ as an Administrator, Settings->Preferences->File Association->set em.
   * Close.
 * Register the need for using proxyout.lanl.gov:
-  * `cd /d c:\Program Fils\Notepad++\updater`
+  * `cd /d c:\Program Files\Notepad++\updater`
   * `gup -options`
   * `proxy server: 192.12.184.19` (ip obtained by running 'tracert proxyout.lanl.gov')
   * `port: 8080`
