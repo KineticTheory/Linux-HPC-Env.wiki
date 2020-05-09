@@ -21,7 +21,7 @@ Previously
 + You will be asked to create a user account (moniker, password)
 * Details for **WLS version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
 
-### Basic WLS configuration for corporate firewalls
+### Basic WLS configuration for corporate environments (firewalls, blocked windows store)
 
 * To allow `apt get` to function correctly you will need to teach it about any proxy settings used at your site. 
  I needed to create `/etc/apt/apt.conf` (`sudo vi /etc/apt/apt.conf`) with the following content:
@@ -30,6 +30,12 @@ Previously
       Acquire::https::Proxy "http://proxyout.lanl.gov:8080/";
 ```
   * Use appropriate proxy information for you site.
+* If permissions on `C:\Program Files\WindowsApps` are blocking you, try these two commands from an elevated permissions command prompt:
+```
+takeown /F "c:\Program Files\WindowsApps" /R /D Y
+icalcs     "c:\Program Files\WindowsApps" /q /c /t /reset
+```
+
 
 ### Installing basic developer software
 
