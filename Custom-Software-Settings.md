@@ -1,3 +1,8 @@
+### WinGet
+
+* https://www.howtogeek.com/674470/how-to-use-windows-10s-package-manager-winget/
+* `winget install notepad++ vlc putty`
+
 ### Notepad++
 
 * Make Notepad++ the default text editor
