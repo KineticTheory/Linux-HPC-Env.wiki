@@ -12,13 +12,19 @@ Previously
 * You must have Administrator access (R-account)
 * Open a Power Shell _as Administrator_
   * Windows key, begin typing `power`, right-click on _Power Shell_ and select _Run As Administrator_
-* In the elevated _Power Shell_ run this command:
+* In the elevated _Power Shell_ [run these commands](https://docs.microsoft.com/en-us/windows/wsl/install-win10):
   * `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+  * `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
 * Restart the PC.
-* Open the _elevated Power Shell_ again and attempt to run `lxrun /install`
-  * If the above command fails (often it will for locked down enterprise systems), then use a Web Browser to manually download the _bash_ installer from https://docs.microsoft.com/en-us/windows/wsl/install-manual#installing-your-distro
+* [Download a Distro](https://docs.microsoft.com/en-us/windows/wsl/install-manual#installing-your-distro) and install it.  
+  * Open a Power Shell _as Administrator_ (R-account)
+  ```
+  cd /d c:\temp
+  curl.exe -L -o ubuntu-1608.appx https://aka.ms/wsl-ubuntu-1804
+  Add-AppxPackage ubuntu-1608.appx
+  ```   
+  * You will be asked to create a user account (moniker, password)
 * Try to start a bash shell by running the 'bash' command.
-+ You will be asked to create a user account (moniker, password)
 * Details for **WLS version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
 
 ### Basic WLS configuration for corporate environments (firewalls, blocked windows store)
