@@ -53,8 +53,7 @@ sudo apt-get dist-upgrade
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get autoremove    
-sudo apt-get install -y gnome-terminal meld emacs xterm
-sudo apt install ubuntu-desktop
+sudo apt-get install -y gnome-terminal meld emacs xterm ubuntu-desktop
 sudo apt-get install -y build-essential gcc gfortran git pkg-config python unzip
 sudo apt-get install -y keychain autoconf autopoint
 ```
