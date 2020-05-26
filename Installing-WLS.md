@@ -20,8 +20,8 @@ Previously
   * Open a Power Shell _as Administrator_ (R-account)
   ```
   cd /d c:\temp
-  curl.exe -L -o ubuntu-1608.appx https://aka.ms/wsl-ubuntu-1804
-  Add-AppxPackage ubuntu-1608.appx
+  curl.exe -L -o ubuntu-1804.appx https://aka.ms/wsl-ubuntu-1804
+  Add-AppxPackage ubuntu-1804.appx
   ```   
   * You will be asked to create a user account (moniker, password)
 * Try to start a bash shell by running the 'bash' command.
