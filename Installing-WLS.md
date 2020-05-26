@@ -24,7 +24,7 @@ Previously
   Add-AppxPackage ubuntu-1804.appx
   ```   
   * You will be asked to create a user account (moniker, password)
-* Try to start a bash shell by running the 'bash' command.
+* Run "Ubuntu" from the Start menu.  This may take a few minutes the first time it is started.
 * Details for **WLS version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
 
 ### Basic WLS configuration for corporate environments (firewalls, blocked windows store)
