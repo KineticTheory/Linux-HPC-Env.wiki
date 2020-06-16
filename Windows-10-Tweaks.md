@@ -47,6 +47,8 @@
   * `Computer\HKEY_USERS\.DEFAULT\Control Panel\Keyboard\InitialKeyboardIndicators=2`
 * [Clean up context menu](https://www.howtogeek.com/howto/windows-vista/how-to-clean-up-your-messy-windows-context-menu/)
 * [Install LLVM](https://releases.llvm.org/download.html) - or maybe just use the one that ships with VS2019.
+* [Prevent msn.com tab in new browser window](https://superuser.com/questions/277923/how-does-windows-know-whether-it-has-internet-access-or-if-a-wi-fi-connection-re)
+  * Set `KEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\NlaSvc\Parameters\Internet\EnableActiveProbing` to `0`.
 
 ***
 
