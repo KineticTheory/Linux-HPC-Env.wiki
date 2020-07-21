@@ -105,10 +105,10 @@
 
 * Download `appxbundle` from https://github.com/microsoft/winget-cli/releases
 * Open a powershell terminal
-** `cd %USERPROFILE%\downloads`
-** `Add-AppxPackage .\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.appxbundle`
-** `winget search terminal`
-** `winget install "Windows Terminal Preview"`
+  * `cd %USERPROFILE%\downloads`
+  * `Add-AppxPackage .\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.appxbundle`
+  * `winget search terminal`
+  * `winget install "Windows Terminal Preview"`
 
 ## Links
 * [Up - Main Wiki](https://github.com/KineticTheory/Linux-HPC-Env/wiki)
