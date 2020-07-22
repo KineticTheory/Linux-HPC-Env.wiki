@@ -10,6 +10,12 @@ cacls <file> /g win\$USER:f
 cacls <dir> /t /g win\$USER:f
 ```
 
+* Reset to original permissions
+
+```
+icacls "c:\Program Files\WindowsApps\Microsoft.WindowsTerminal* /q /c /t /reset
+```
+
 ## Permissions/Rights
 
 * Use [ntrights](http://ss64.com/nt/ntrights.html)
