@@ -7,6 +7,7 @@
 ```
 takeown /F e:\ /R /D Y
 cacls <file> /g win\$USER:f
+cacls <dir> /t /g win\$USER:f
 ```
 
 ## Permissions/Rights
