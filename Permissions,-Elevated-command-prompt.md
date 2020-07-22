@@ -6,8 +6,8 @@
 
 ```
 takeown /F e:\ /R /D Y
-cacls <file> /g win\$USER:f
-cacls <dir> /t /g win\$USER:f
+cacls <file> /g win\%USERNAME%:f
+cacls <dir> /t /g win\%USERNAME%:f
 ```
 
 * Reset to original permissions
