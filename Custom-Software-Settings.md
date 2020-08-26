@@ -40,6 +40,10 @@
 ### MikTex
 
 * Download from https://miktex.org/download
+* Fix proxy settings:
+  * MikTeX Console -> Updates -> "Change..."
+  * "Connection Settings..." button
+  * Set proxy servers settings.
 * Settings -> Change -> set proxy server.
   * Perform update
   * Start TeXworks
