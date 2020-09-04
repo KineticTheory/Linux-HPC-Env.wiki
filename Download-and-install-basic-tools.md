@@ -110,6 +110,11 @@
   * `winget search terminal`
   * `winget install "Windows Terminal Preview"`
 
+## WindowsTerminal
+
+* Use WinGet.
+* Be sure to be logged in as admin user when installing or updating.  If WinApps permissions get corrupted, see [these instructions](https://superuser.com/questions/1288014/reset-default-acls-for-c-program-files-windowsapps).
+
 ## Links
 * [Up - Main Wiki](https://github.com/KineticTheory/Linux-HPC-Env/wiki)
 * Next - [[Setup Win32 development environment]]
