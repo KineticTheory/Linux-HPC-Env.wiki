@@ -47,4 +47,4 @@ ntrights +r SeRestorePrivilege -u win\107638
 ## UAC - User Access Controls
 
 * http://www.sevenforums.com/tutorials/206089-user-account-control-uac-change-prompt-behavior-standard-users.html
-
+* https://superuser.com/questions/1288014/reset-default-acls-for-c-program-files-windowsapps
