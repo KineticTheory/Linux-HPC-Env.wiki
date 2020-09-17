@@ -56,9 +56,11 @@ sudo apt-get upgrade
 sudo apt-get autoremove    
 sudo apt-get install -y gnome-terminal meld emacs xterm ubuntu-desktop
 sudo apt-get install -y build-essential gcc gfortran git pkg-config python unzip libtool
-sudo apt-get install -y keychain autoconf autopoint
+sudo apt-get install -y keychain autoconf autopoint 
+# needed for gobject-introspection
+sudo apt-get install -y python-dev
 # needed for cairo (x11)
-sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev libcairo2-dev
+sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev libcairo2-dev 
 ```
 
 ### More software setup for firewalled installations
