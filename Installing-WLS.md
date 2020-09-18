@@ -64,6 +64,8 @@ sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xi
 sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev liblzma-dev libtiff-dev libtiffxx5 gnutls-dev gnutls-bin
 ```
 
+* Fix broken install of _meld_: `sudo apt-get install --reinstall meld gnome-icon-theme`
+
 ### More software setup for firewalled installations
 
 * [Fix proxy issue for Git](https://coderwall.com/p/sitezg/force-git-to-clone-with-https-instead-of-git-urls)
