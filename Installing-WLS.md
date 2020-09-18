@@ -61,6 +61,7 @@ sudo apt-get install -y keychain autoconf autopoint
 sudo apt-get install -y python-dev
 # needed for cairo (x11)
 sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev libcairo2-dev 
+sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev liblzma-dev libtiff-dev libtiffxx5 gnutls-dev gnutls-bin
 ```
 
 ### More software setup for firewalled installations
