@@ -27,6 +27,17 @@ Previously
     * A new window will open with the text `Installing, this may take a few minutes...`
     * You will be asked to create a user account (moniker, password)
 * Details for **WLS version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
+* Add Ubuntu to WindowsTerminal
+  * In the ubuntu windows, obtain the guid by running `uuidgen`
+  * WindowsTerminal -> Settings -> Add a new profile to the list (example below).
+    ```json
+        {
+            "guid": "{07b52e3e-de2c-5db4-bd2d-ba144ed6c273}",
+            "hidden": false,
+            "name": "Ubuntu-20.04",
+            "source": "Windows.Terminal.Wsl"
+        }
+    ```
 
 ### Basic WLS configuration for corporate environments (firewalls, blocked windows store)
 
