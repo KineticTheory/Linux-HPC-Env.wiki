@@ -57,22 +57,55 @@
         
 ### Windows Terminal
 
-* Install Chocolatey
-  * Open Powershell in Admin mode
-  * `Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
-  * `choco feature enable -n useFipsCompliantChecksums`
-* Install `microsoft-windows-terminal` via choco
-  * Open Powershell in Admin mode
-  * `choco install microsoft-windows-terminal` (or `choco upgrade microsoft-windows-terminal`)
-  * Install location is `c:\Program Files\WindowsApps`.  Might need to fix permissions for this directory.
-    ```console
-    cd c:\Program Files
-    takeown /F WindowsApps /R /D y
-    icacls WindowsApps /t /grant ${USER}:F
-    ```
-    * I have had some trouble setting permissions for the whole `WindowsApps` folder so you might need to restrict the above command to `C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_*`
-  * Create a shortcut to WindowsTerminal.exe (`c:\Program Files\WindowsApps\Microsoft.WindowsTerminal*\WindowsTerminal.exe`)
-
+* Install via WinGet or WindowsStore
+* Settings:
+  ```
+    "profiles":
+    {
+      "defaults": {
+        // Put settings here that you want to apply to all profiles.
+        "fontSize": 9
+      },
+      "list": [
+        {
+          // Make changes here to the powershell.exe profile.
+          "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+          "name": "Windows PowerShell",
+          "commandline": "powershell.exe",
+          "hidden": false
+        },
+        {
+          // Make changes here to the cmd.exe profile.
+          "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+          "name": "Command Prompt",
+          "commandline": "cmd.exe",
+          "hidden": false
+        },
+        {
+            "guid": "{07b52e3e-de2c-5db4-bd2d-ba144ed6c273}",
+            "hidden": false,
+            "name": "Ubuntu-20.04",
+            "source": "Windows.Terminal.Wsl"
+        }
+      ]
+    },
+  ```
+* Archived:
+  * Install Chocolatey
+    * Open Powershell in Admin mode
+    * `Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
+    * `choco feature enable -n useFipsCompliantChecksums`
+  * Install `microsoft-windows-terminal` via choco
+    * Open Powershell in Admin mode
+    * `choco install microsoft-windows-terminal` (or `choco upgrade microsoft-windows-terminal`)
+    * Install location is `c:\Program Files\WindowsApps`.  Might need to fix permissions for this directory.
+      ```console
+      cd c:\Program Files
+      takeown /F WindowsApps /R /D y
+      icacls WindowsApps /t /grant ${USER}:F
+      ```
+      * I have had some trouble setting permissions for the whole `WindowsApps` folder so you might need to restrict the above command to `C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_*`
+    * Create a shortcut to WindowsTerminal.exe (`c:\Program Files\WindowsApps\Microsoft.WindowsTerminal*\WindowsTerminal.exe`)
 ### Edge Chromium
 
 https://www.ghacks.net/2020/01/15/10-tips-to-get-started-with-the-new-chromium-based-microsoft-edge-browser/
