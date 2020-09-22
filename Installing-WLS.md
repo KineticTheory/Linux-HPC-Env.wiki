@@ -26,7 +26,9 @@ Previously
   * Press the Windows key to open the menu.  A new icon for Ubuntu should be at the top of the list.  Select this item. 
     * A new window will open with the text `Installing, this may take a few minutes...`
     * You will be asked to create a user account (moniker, password)
-* Details for **WLS version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
+* Details for **WSL version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
+  * From powershell or cmd, run `wsl -l -v` to see available distributions and versions.
+  * To convert to wsl2: `wsl --set-version "Ubuntu-20.04" 2` (takes a few mintues).
 * Add Ubuntu to WindowsTerminal
   * In the ubuntu windows, obtain the guid by running `uuidgen`
   * WindowsTerminal -> Settings -> Add a new profile to the list (example below).
