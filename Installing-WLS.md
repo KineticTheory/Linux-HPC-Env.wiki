@@ -108,6 +108,7 @@ spack install parmetis
 ### More Settings
 
 * To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
+  * `"C:\Program Files\VcXsrv\vcxsrv.exe" -multiwindow -ac`
 * WLS version 1
   * In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
 * WLS version 2
