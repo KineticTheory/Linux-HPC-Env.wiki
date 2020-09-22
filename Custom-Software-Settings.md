@@ -57,6 +57,7 @@
         
 ### Windows Terminal
 
+* https://docs.microsoft.com/en-us/windows/terminal/
 * Install via [WinGet](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Custom-Software-Settings/_edit#winget) or WindowsStore
   ```
   winget install -e Microsoft.WindowsTerminal
