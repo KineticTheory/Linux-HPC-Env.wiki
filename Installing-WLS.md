@@ -20,8 +20,7 @@ Previously
 * [Download a Distro](https://docs.microsoft.com/en-us/windows/wsl/install-manual#installing-your-distro) and install it.  
   * Open a Power Shell _as Administrator_ (R-account)
   ```
-  cd /d c:\temp
-  curl.exe -L -o ubuntu-1804.appx https://aka.ms/wsl-ubuntu-1804
+  cd $env:USERPROFILE\Downloads
   Add-AppxPackage ubuntu-1804.appx
   ```   
   * You will be asked to create a user account (moniker, password)
