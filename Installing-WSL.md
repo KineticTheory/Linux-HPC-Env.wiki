@@ -38,6 +38,11 @@ Previously
             "source": "Windows.Terminal.Wsl"
         }
     ```
+* Set the new wsl instance as the default.
+  ```
+  wsl.exe -l
+  wsl.exe -s Ubuntu-20.04
+  ```
 
 ### Basic WLS configuration for corporate environments (firewalls, blocked windows store)
 
