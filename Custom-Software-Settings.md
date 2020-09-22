@@ -57,7 +57,12 @@
         
 ### Windows Terminal
 
-* Install via WinGet or WindowsStore
+* Install via [WinGet](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Custom-Software-Settings/_edit#winget) or WindowsStore
+  ```
+  winget install -e Microsoft.WindowsTerminal
+  or
+  Add-AppxPackage windowsterminal.appx
+  ```
 * Settings:
   ```
     "profiles":
