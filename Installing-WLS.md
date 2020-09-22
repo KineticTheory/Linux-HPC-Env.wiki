@@ -22,9 +22,10 @@ Previously
   ```
   cd $env:USERPROFILE\Downloads
   Add-AppxPackage ubuntu-1804.appx
-  ```   
-  * You will be asked to create a user account (moniker, password)
-* Run "Ubuntu" from the Start menu.  This may take a few minutes the first time it is started.
+  ```
+  * Press the Windows key to open the menu.  A new icon for Ubuntu should be at the top of the list.  Select this item. 
+    * A new window will open with the text `Installing, this may take a few minutes...`
+    * You will be asked to create a user account (moniker, password)
 * Details for **WLS version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
 
 ### Basic WLS configuration for corporate environments (firewalls, blocked windows store)
