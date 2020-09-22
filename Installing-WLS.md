@@ -109,16 +109,7 @@ spack install parmetis
 
 * To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
   * `"C:\Program Files\VcXsrv\vcxsrv.exe" -multiwindow -ac`
-* WLS version 1
-  * In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
-* WLS version 2
-  * [WLS2 runs in a VM](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
-    * `sudo apt-get install -y openssh-server`
-    * `service ssh start`
-    * `cat /etc/resolv.conf | grep nameserver`
-    * Edit `/etc/ssh/sshd_config`, set port to 222.
-    * Use putty to ssh to the above IP address and port (forward X11).
-  * Maybe other settings too.  See https://github.com/microsoft/WSL/issues/4106#issuecomment-536616452
+  * Alternatively: https://x410.dev/
 
 ### More useful information
 
