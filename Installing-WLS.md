@@ -101,7 +101,7 @@ spack compilers
 Create ~/.spack/modules.yaml from https://github.com/KineticTheory/spack_tools/blob/master/etc_spack/modules.yaml
 Create ~/.spack/packages.yaml to point to already installed tools (autoconf, automake, bzip2, gettext, git, m4, perl, tar).
 spack install lmod cmake numdiff ack htop gsl random123 openblas
-spack install openmpi parmetis libquo caliper eospac@6.4.0
+spack install openmpi parmetis libquo caliper eospac@6.4.0 lcov
 spack install llvm
 ```
 
