@@ -121,6 +121,16 @@ spack install parmetis
   * Start sshd: `sudo service ssh start`
   * Get the IP address of the WSL2 instance: `ifconfig`
   * Use Putty to connect to the IP address on port 222 with X11 forwarding.
+* Issues
+  * `libGL error: failed to load driver: swrast`
+     ```console
+     $ sudo ldconfig -p | grep -i gl.so
+        libwayland-egl.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libwayland-egl.so.1
+        libcogl.so.20 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcogl.so.20
+        libGL.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libGL.so.1
+        libEGL.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libEGL.so.1    
+     $ sudo mv /lib/x86_64-linux-gnu/libGL.so.1 /lib/x86_64-linux-gnu/libGL.so.1.bak
+     ```
 
 ### More useful information
 
@@ -128,8 +138,7 @@ spack install parmetis
 * [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 * [Manually download Windows Subsystem for Linux distro packages](https://docs.microsoft.com/en-us/windows/wsl/install-manual)
 * [Windows 10 Is Getting a Built-in Linux Kernel](https://www.howtogeek.com/413564/windows-10-is-getting-a-built-in-linux-kernel/)
-* https://utf9k.net/blog/emacs-wsl2-install/
-* 
+* https://utf9k.net/blog/emacs-wsl2-install/ 
 
 
 ***
