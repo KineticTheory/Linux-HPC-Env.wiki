@@ -105,11 +105,22 @@ spack install openmpi
 spack install parmetis
 ```
 
-### More Settings
+# X11 support
 
+* There are some issues with X11 right now.
 * To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
+  * Alternatively: https://x410.dev/ (commercial software)
+* Option 1: Disable X11 access controls.
+  * When running VcXsrv, disable access controls with `-ac` 
   * `"C:\Program Files\VcXsrv\vcxsrv.exe" -multiwindow -ac`
-  * Alternatively: https://x410.dev/
+  * `export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0`
+  * `export LIBGL_ALWAYS_INDIRECT=1`
+  * X11 will just work, but you may get flagged by security scanners.
+* Option 2: Run sshd in the WSL2 and connect via Putty.
+  * Setup sshd: `sudo vi /etc/ssh/sshd_config` and set `Port 222`
+  * Start sshd: `sudo service ssh start`
+  * Get the IP address of the WSL2 instance: `ifconfig`
+  * Use Putty to connect to the IP address on port 222 with X11 forwarding.
 
 ### More useful information
 
