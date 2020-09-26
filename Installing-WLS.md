@@ -73,7 +73,7 @@ sudo apt-get dist-upgrade
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get autoremove    
-sudo apt-get install -y gnome-terminal meld emacs xterm net-tools
+sudo apt-get install -y gnome-terminal meld emacs-lucid xterm net-tools
 # sudo apt-get install -y ubuntu-desktop
 sudo apt-get install -y build-essential gcc gfortran git pkg-config python python-dev unzip libtool
 sudo apt-get install -y keychain autoconf autopoint 
