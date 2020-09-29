@@ -68,3 +68,14 @@ Recommended extensions for Visual Studio (Use the VS menu -> extensions -> manag
 * [IntelliSense Code Linter for C++](https://devblogs.microsoft.com/cppblog/intellisense-code-linter-for-cpp/)
 * [Clang-tidy](https://devblogs.microsoft.com/cppblog/code-analysis-with-clang-tidy-in-visual-studio/)
 * [Doxygen and XML Doc Comment support](https://devblogs.microsoft.com/cppblog/doxygen-and-xml-doc-comment-support/)
+* Add VS2019 command prompt to [[WindowsTerminal]].
+```json
+        {
+          "guid": "{1748ecca-abdd-4aa4-bcc4-9fca0d045be5}",
+          "hidden": false,
+          "name": "Visual Studio 2019 x64 Native Tools",
+          "commandline": "cmd.exe /k C:/PROGRA~2/MIB055~1/2019/Preview/VC/AUXILI~1/Build/vcvars64.bat",
+          "startingDirectory": "c:/work",
+          "icon": "ms-appx:///ProfileIcons/{0caa0dad-35be-5f56-a8ff-afceeeaa6101}.png"
+        }
+```
