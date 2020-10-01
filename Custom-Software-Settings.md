@@ -96,22 +96,17 @@
       ]
     },
   ```
-* Archived:
-  * Install Chocolatey
-    * Open Powershell in Admin mode
-    * `Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
-    * `choco feature enable -n useFipsCompliantChecksums`
-  * Install `microsoft-windows-terminal` via choco
-    * Open Powershell in Admin mode
-    * `choco install microsoft-windows-terminal` (or `choco upgrade microsoft-windows-terminal`)
-    * Install location is `c:\Program Files\WindowsApps`.  Might need to fix permissions for this directory.
-      ```console
-      cd c:\Program Files
-      takeown /F WindowsApps /R /D y
-      icacls WindowsApps /t /grant ${USER}:F
-      ```
-      * I have had some trouble setting permissions for the whole `WindowsApps` folder so you might need to restrict the above command to `C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_*`
-    * Create a shortcut to WindowsTerminal.exe (`c:\Program Files\WindowsApps\Microsoft.WindowsTerminal*\WindowsTerminal.exe`)
+* Add configuration for 'git bash'
+```
+      {
+        "guid": "{a3da8d92-2f3f-4e36-9714-98876b6cb480}",
+        "name": "Git Bash",
+        "commandline": "\"%PROGRAMFILES%\\Git\\usr\\bin\\bash.exe\" -i -l",
+        "icon": "%PROGRAMFILES%\\Git\\mingw64\\share\\git\\git-for-windows.ico",
+        "startingDirectory": "%USERPROFILE%"
+      }
+```
+
 ### Edge Chromium
 
 https://www.ghacks.net/2020/01/15/10-tips-to-get-started-with-the-new-chromium-based-microsoft-edge-browser/
