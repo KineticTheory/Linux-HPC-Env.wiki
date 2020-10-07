@@ -88,10 +88,11 @@
           "hidden": false
         },
         {
-            "guid": "{07b52e3e-de2c-5db4-bd2d-ba144ed6c273}",
-            "hidden": false,
-            "name": "Ubuntu-20.04",
-            "source": "Windows.Terminal.Wsl"
+          "guid": "{07b52e3e-de2c-5db4-bd2d-ba144ed6c273}",
+          "hidden": false,
+          "name": "Ubuntu-20.04 Focal",
+          "source": "Windows.Terminal.Wsl",
+          "startingDirectory": "//wsl$/Ubuntu-20.04/home/kellyt/"
         }
       ]
     },
