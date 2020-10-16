@@ -72,6 +72,7 @@ sudo apt-get update
 sudo apt-get dist-upgrade
 sudo apt-get update
 sudo apt-get upgrade
+sudo apt-get remove "emacs*"
 sudo apt-get autoremove    
 sudo apt-get install -y gnome-terminal meld emacs-lucid xterm net-tools
 # sudo apt-get install -y ubuntu-desktop
