@@ -77,7 +77,7 @@ sudo apt-get autoremove
 sudo apt-get install -y gnome-terminal meld emacs-lucid xterm net-tools
 # sudo apt-get install -y ubuntu-desktop
 sudo apt-get install -y build-essential gcc gfortran git pkg-config python python-dev unzip libtool
-sudo apt-get install -y keychain autoconf autopoint 
+sudo apt-get install -y keychain autoconf autopoint texlive-full
 # needed for cairo (x11)
 sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev 
 sudo apt-get install -y libxcb-xkb-dev libcairo2-dev librsvg2-dev librsvg2-bin
