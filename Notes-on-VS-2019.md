@@ -8,7 +8,7 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
   * git
   * cmake
 * Hacks:
-  * I had an issue where `VsDevCmd.bat` was printing a lot of Debug info to the screen and this caused VS to report failed builds.  To fix this, I edited `C:\Program Files (x86)\Microsoft Visual Studio\2019\Preview\Common7\Tools\VsDevCmd.bat`and added `@set "VSCMD_DEBUG=0"` as the first line in the script.
+  * I had an issue where `VsDevCmd.bat` was printing a lot of Debug info to the screen and this caused VS to report failed builds.  To fix this, I edited `C:\Program Files (x86)\Microsoft Visual Studio\2019\Preview\Common7\Tools\VsDevCmd.bat` and added `@set "VSCMD_DEBUG=0"` as the first line in the script.
 
 ## Configure VS2019 to interact with github
 
