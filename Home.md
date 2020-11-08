@@ -12,6 +12,7 @@
 * [[Windows 10 Tweaks]]
 * [[Custom Software Settings]]
 * [[Installing WLS]] (Windows Linux Subsystem - bash!)
+* [[Installing Store Apps when Store is Disabled]]
 
 ### Setting up Visual Studio and tools on Windows to support Draco development
 
