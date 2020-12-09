@@ -32,7 +32,7 @@
      * File Explorer -> File -> General tab -> Open to "This PC" (and check items under "Privacy")
    * Set a custom startup folder
      * https://www.howtogeek.com/howto/17415/set-the-windows-explorer-startup-folder-in-windows-7/
-
+  * Theropod's [Hidden Windows Features](https://www.theropods.co.uk/hidden-windows-10-features) is a great for restoring sanity to File Explorer and Control Panel.
 ### Default the 'login' screen to use the PIV credentials diaglog
 
 * Ensure that `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\dontdisplaylastusername` is set to 0.
