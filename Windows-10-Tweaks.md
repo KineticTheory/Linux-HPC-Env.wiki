@@ -33,6 +33,9 @@
    * Set a custom startup folder
      * https://www.howtogeek.com/howto/17415/set-the-windows-explorer-startup-folder-in-windows-7/
   * Theropod's [Hidden Windows Features](https://www.theropods.co.uk/hidden-windows-10-features) is a great for restoring sanity to File Explorer and Control Panel.
+  * [Enable Long File Names](https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters)
+    * `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem\LongPathsEnabled = 1`
+
 ### Default the 'login' screen to use the PIV credentials diaglog
 
 * Ensure that `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\dontdisplaylastusername` is set to 0.
