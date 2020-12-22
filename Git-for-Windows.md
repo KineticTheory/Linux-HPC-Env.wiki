@@ -13,8 +13,8 @@ Extra customization for git for Windows.
 [color]
 	ui = auto
 [core]
-    autocrlf = input
-	editor = \"C:\\Program Files\\Notepad++\\notepad++.exe\" -multiInst -notabbar -nosession -noPlugin
+        autocrlf = input
+        editor = \"C:\\Program Files\\Notepad++\\notepad++.exe\" -multiInst -notabbar -nosession -noPlugin
 [diff]
         tool = meld
 [difftool]
@@ -32,6 +32,12 @@ Extra customization for git for Windows.
 	prune = true
 [pull]
 	rebase = true
+[ssh]
+	variant = putty
+[credential]
+	helper = manager
+[http]
+	proxy = http://proxyout.lanl.gov:8080
 ```
 
 * Also, see the official documentation: [Git Configuration](https://www.git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
