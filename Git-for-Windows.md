@@ -22,7 +22,8 @@ Extra customization for git for Windows.
 [difftool "meld"]
         cmd = meld "$LOCAL" "$REMOTE"
 [merge]
-        tool = winmerge[mergetool]
+        tool = winmerge
+[mergetool]
 	prompt = false
 [mergetool "meld"]
         cmd = meld "$LOCAL" "$MERGED" "$REMOTE" --outpupt "$MERGED"
