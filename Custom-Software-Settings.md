@@ -119,6 +119,11 @@ https://www.ghacks.net/2020/01/15/10-tips-to-get-started-with-the-new-chromium-b
 
 * https://www.ghacks.net/2020/01/22/dngrep-is-an-open-source-tool-that-can-search-for-text-inside-documents/
 
+### gnome-terminal
+
+* When launching `gnome-terminal`, it might be necessary to use `dbus-launch`:
+** `/usr/bin/dbus-launch /usr/bin/gnome-terminal --geometry 120x60 --wait`.
+
 ***
 
 Previous: [[Windows 10 Tweaks]], Next: [[Installing WLS]]
