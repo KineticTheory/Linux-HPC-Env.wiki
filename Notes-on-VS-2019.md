@@ -11,6 +11,7 @@ For 2020, I will attempt to setup a Visual Studio 2019 developer environment for
   * I had an issue where `VsDevCmd.bat` was printing a lot of Debug info to the screen and this caused VS to report failed builds.  To fix this, I edited  these 2 files and added `@set "VSCMD_DEBUG=0"` as the first line in the scripts.
     * `C:\Program Files (x86)\Microsoft Visual Studio\2019\Preview\Common7\Tools\VsDevCmd.bat`
     * `C:\Program Files (x86)\Microsoft Visual Studio\2019\Preview\VC\Auxiliary\Build\vcvarsall.bat`
+  * Disable telemetry. [link](https://gist.githubusercontent.com/zeffy/f0fe4be391a2f1a4246d0482bbf57c1a/raw/5f52e0175f9f7749a9569dceed65d7af4ed46026/VS16NoTelem.bat)
 
 ## Configure VS2019 to interact with github
 
