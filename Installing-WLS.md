@@ -133,6 +133,15 @@ spack install llvm
      $ sudo mv /lib/x86_64-linux-gnu/libGL.so.1 /lib/x86_64-linux-gnu/libGL.so.1.bak
      ```
 
+### Issues/Maintenance
+
+* If wls fails to start, try
+  * From Admin powershell: `restart-service vmms`
+  * https://github.com/microsoft/WSL/issues/5401
+
+* Update Linux kernel
+  * You can also use `wsl.exe --update` to update the Linux kernel to the latest version, `wsl.exe --update --status` to view your current Linux kernel version and when it was last updated, and `wsl.exe --update --rollback` to roll back to an older version of the Linux kernel.
+
 ### More useful information
 
 * [Initializing a newly installed distro](https://docs.microsoft.com/en-us/windows/wsl/initialize-distro)
