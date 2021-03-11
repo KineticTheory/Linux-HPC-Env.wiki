@@ -106,7 +106,7 @@ spack install openmpi parmetis libquo caliper eospac@6.4.0 lcov
 spack install llvm
 ```
 
-# X11 support
+### X11 support
 
 * There are some issues with X11 right now.
 * To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
