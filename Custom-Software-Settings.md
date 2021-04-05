@@ -1,35 +1,15 @@
-### WinGet
-
-* https://www.howtogeek.com/674470/how-to-use-windows-10s-package-manager-winget/
-* `winget install notepad++ vlc putty`
-
-### Notepad++
-
-* Make Notepad++ the default text editor
-  * Open Notepad++ as an Administrator, Settings->Preferences->File Association->set em.
-  * Close.
-* Register the need for using proxyout.lanl.gov:
-  * `cd /d c:\Program Files\Notepad++\updater`
-  * `gup -options`
-  * `proxy server: 192.12.184.19` (ip obtained by running 'tracert proxyout.lanl.gov')
-  * `port: 8080`
-
-### PuTTY/Pageant
-
-* Create a shortcut to putty key loaded with pageant.
-  * `C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\SSH Agent.lnk "C:\Program Files\PuTTY\pageant.exe" C:\Users\107638\Documents\ssh\id_rsa.ppk`
-
 ### Auto Hot Key
 
 * Create shortcuts to Autohotkey macros to C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\
 
-### Outlook
-  
-* Fix "red x for pictures"
-  * Options -> Trust Center -> Settings -> Uncheck "don't download pictures..."    
-* Misc fixes
-  * Options -> Mail -> Spelling -> Ignore words/AutoCorrect fixes.
-  * Options -> Mail -> Stationery -> uni-space font for plain text messages
+### dnGrep
+
+* https://www.ghacks.net/2020/01/22/dngrep-is-an-open-source-tool-that-can-search-for-text-inside-documents/
+
+### gnome-terminal (FastX3)
+
+* When launching `gnome-terminal`, it might be necessary to use `dbus-launch`:
+** `/usr/bin/dbus-launch /usr/bin/gnome-terminal --geometry 132x60 --wait`.
 
 ### Microsoft Word
 
@@ -54,7 +34,31 @@
   * `TEXINPUTS=C:\work\imcdoc.git\sty;c:\work\draco\environment\latex`
   * `BSTINPUTS=C:\work\imcdoc.git\bib;C:\work\draco\environment\bibtex`
   * (needed to run cmd and then run miktex-texworks.exe from cmd prompt?)
-        
+
+### Notepad++
+
+* Make Notepad++ the default text editor
+  * Open Notepad++ as an Administrator, Settings->Preferences->File Association->set em.
+  * Close.
+* Register the need for using proxyout.lanl.gov:
+  * `cd /d c:\Program Files\Notepad++\updater`
+  * `gup -options`
+  * `proxy server: 192.12.184.19` (ip obtained by running 'tracert proxyout.lanl.gov')
+  * `port: 8080`
+
+### Outlook
+  
+* Fix "red x for pictures"
+  * Options -> Trust Center -> Settings -> Uncheck "don't download pictures..."    
+* Misc fixes
+  * Options -> Mail -> Spelling -> Ignore words/AutoCorrect fixes.
+  * Options -> Mail -> Stationery -> uni-space font for plain text messages
+
+### PuTTY/Pageant
+
+* Create a shortcut to putty key loaded with pageant.
+  * `C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\SSH Agent.lnk "C:\Program Files\PuTTY\pageant.exe" C:\Users\107638\Documents\ssh\id_rsa.ppk`
+
 ### Windows Terminal
 
 * https://docs.microsoft.com/en-us/windows/terminal/
@@ -108,21 +112,11 @@
       }
 ```
 
-### Edge Chromium
+### WinGet
 
-https://www.ghacks.net/2020/01/15/10-tips-to-get-started-with-the-new-chromium-based-microsoft-edge-browser/
+* https://www.howtogeek.com/674470/how-to-use-windows-10s-package-manager-winget/
+* `winget install notepad++ vlc putty`
 
-* [Chrome Extensions](https://chrome.google.com/webstore/category/extensions)
-* [Edge Extensions](https://microsoftedge.microsoft.com/addons/category/Edge-Extensions?hl=en-US)
-
-### dnGrep
-
-* https://www.ghacks.net/2020/01/22/dngrep-is-an-open-source-tool-that-can-search-for-text-inside-documents/
-
-### gnome-terminal
-
-* When launching `gnome-terminal`, it might be necessary to use `dbus-launch`:
-** `/usr/bin/dbus-launch /usr/bin/gnome-terminal --geometry 120x60 --wait`.
 
 ***
 
