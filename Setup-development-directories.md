@@ -16,6 +16,7 @@ mkdir work
 cd work
 ```
 
+* Create an environment variable so that `work_dir=c:\work`.  This will be used by Visual Studio to keep temp files out of other directories.
 * Checkout Draco to this location 
   * You can use TortoiseGit, Git for Windows, or Git-bash-here.
   * This assums that you have forked the [Draco repository](https://github.com/lanl/Draco)
