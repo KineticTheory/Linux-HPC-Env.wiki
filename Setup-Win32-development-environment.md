@@ -5,6 +5,7 @@
 * MS MPI works out of the box for Visual Studio projects.  However, Draco will use the CMakeAddFortranSubdirectory feature to generate Makefile+gfortran CMake external projects to support Fortran components.  These Fortran components must link against a compatible MPI library.  These instructions explain how to create a `libmpi.a` library from MS MPI's dll library that can be used in MinGW.
 
 * Patch MS MPI's Fortran Header (may or may not be needed).
+  * Consider pulling the version of this file from https://github.com/microsoft/Microsoft-MPI/pull/44.
   * Edit `C:\Program Files (x86)\Microsoft SDKs\MPI\Include\mpif.h`
   * Needed for MS MPI version < 10:
     - Replace `INT_PTR_KIND()` with `8`.
