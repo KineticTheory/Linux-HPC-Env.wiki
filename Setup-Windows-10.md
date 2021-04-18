@@ -14,3 +14,21 @@
 # Next set of customization
 
 * do these: [[Windows-10-Tweaks]]
+* Download, install and run PatchMyPC
+  * MP3Tag
+  * VLC
+  * 7-zip
+  * AutoHotKey
+  * Everything
+  * WinMerge
+  * MKVToolNix
+  * Discord
+  * CMake
+  * Git
+  * Notepad++
+  * PuTTY
+  * Irfanview
+  * Paint.NET
+  * GOG
+  * Steam
+  * 
