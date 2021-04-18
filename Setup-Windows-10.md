@@ -7,6 +7,7 @@
     * Authenticator
     * PopupOff
     * DuckDuckGo privacy essentials - sets search to Duck Duck Go.
+    * PrintFriendly and PDF
   * Settings
     * Review privacy settings
 * Run Windows update and repeat until all up to date.
@@ -31,4 +32,8 @@
   * Paint.NET
   * GOG
   * Steam
-  * 
+* Other installs
+  * [Plex Media Server](https://www.plex.tv/media-server-downloads/)
+  * [SpiderOak Backup](https://spideroak.com/opendownload/)
+* Microsoft Store
+  * Navigate to MyLibrary and install missing applications.
