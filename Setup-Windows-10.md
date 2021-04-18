@@ -9,3 +9,4 @@
     * DuckDuckGo privacy essentials - sets search to Duck Duck Go.
   * Settings
     * Review privacy settings
+* Run Windows update and repeat until all up to date.
