@@ -8,6 +8,7 @@
 
 ### New Win10 PC setup notes
 
+* [[Setup Windows 10]]
 * [[Git for Windows]]
 * [[Windows 10 Tweaks]]
 * [[Custom Software Settings]]
