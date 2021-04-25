@@ -125,13 +125,13 @@ spack install parmetis caliper libquo
   * From `.bashrc`: 
     * `export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0`
     * `export LIBGL_ALWAYS_INDIRECT=1`  
-  * or [WLS2 runs in a VM](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
-    * `sudo apt-get install -y openssh-server`
-    * `service ssh start`
-    * `cat /etc/resolv.conf | grep nameserver`
-    * Edit `/etc/ssh/sshd_config`, set port to 222.
-    * Use putty to ssh to the above IP address and port (forward X11).
-  * Maybe other settings too.  See https://github.com/microsoft/WSL/issues/4106#issuecomment-536616452
+* or [WLS2 runs in a VM](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
+  * `sudo apt-get install -y openssh-server`
+  * `service ssh start`
+  * `cat /etc/resolv.conf | grep nameserver`
+  * Edit `/etc/ssh/sshd_config`, set port to 222.
+  * Use putty to ssh to the above IP address and port (forward X11).
+* Maybe other settings too.  See https://github.com/microsoft/WSL/issues/4106#issuecomment-536616452
 
 ### More useful information
 
