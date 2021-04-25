@@ -119,7 +119,13 @@ spack install parmetis caliper libquo
 * WLS version 1
   * In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
 * WLS version 2
-  * [WLS2 runs in a VM](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
+  * Punch a hole in the firewall for X11 and set the `DISPLAY` variable correctly.
+    * Ref: https://stackoverflow.com/questions/61110603/how-to-set-up-working-x11-forwarding-on-wsl2
+  * From an elevated Powershell: `Set-NetFirewallProfile -DisabledInterfaceAliases 'vEthernet (WSL)'`
+  * From `.bashrc`: 
+    * `export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0`
+    * `export LIBGL_ALWAYS_INDIRECT=1`  
+  * or [WLS2 runs in a VM](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
     * `sudo apt-get install -y openssh-server`
     * `service ssh start`
     * `cat /etc/resolv.conf | grep nameserver`
