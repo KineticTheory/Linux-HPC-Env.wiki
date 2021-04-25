@@ -108,7 +108,7 @@ export PATH=$PATH:~/spack/bin
 spack compilers
 # Create ~/.spack/modules.yaml from https://github.com/KineticTheory/spack_tools/blob/master/etc_spack/modules.yaml
 # Create ~/.spack/packages.yaml to provide default settings for some packages
-spack install lmod cmake numdiff ack htop gsl random123 openblas
+spack install lmod cmake numdiff ack htop gsl random123 openblas eospac lcov mscgen doxygen
 spack install openmpi
 spack install parmetis caliper libquo
 ```
