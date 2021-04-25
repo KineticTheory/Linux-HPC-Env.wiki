@@ -97,6 +97,7 @@ sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev 
 git clone git@github.com:spack/spack/ && cd spack
 source share/spack/setup-env.sh 
 spack compiler add
+# Tell spack about packages that are already installed.  Creates ~/.spack/packages.yaml
 spack external find
 spack solve zlib
 ```
@@ -105,11 +106,11 @@ spack solve zlib
 export SPACK_ROOT=~/spack/
 export PATH=$PATH:~/spack/bin
 spack compilers
-Create ~/.spack/modules.yaml from https://github.com/KineticTheory/spack_tools/blob/master/etc_spack/modules.yaml
-Create ~/.spack/packages.yaml to point to already installed tools (autoconf, automake, bzip2, gettext, git, m4, perl, tar).
+# Create ~/.spack/modules.yaml from https://github.com/KineticTheory/spack_tools/blob/master/etc_spack/modules.yaml
+# Create ~/.spack/packages.yaml to provide default settings for some packages
 spack install lmod cmake numdiff ack htop gsl random123 openblas
 spack install openmpi
-spack install parmetis
+spack install parmetis caliper libquo
 ```
 
 ### More Settings
