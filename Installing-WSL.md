@@ -92,8 +92,16 @@ sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev 
 ### Using spack to install packages needed for Draco development
 
 * [setup ssh-keys](https://help.github.com/en/articles/connecting-to-github-with-ssh)
+* First time setup
 ```
-git clone git@github.com:spack/spack/ && cd spack/
+git clone git@github.com:spack/spack/ && cd spack
+source share/spack/setup-env.sh 
+spack compiler add
+spack external find
+spack solve zlib
+```
+* Build normal dev tools
+```
 export SPACK_ROOT=~/spack/
 export PATH=$PATH:~/spack/bin
 spack compilers
