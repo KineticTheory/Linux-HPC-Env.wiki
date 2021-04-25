@@ -135,6 +135,7 @@ spack install parmetis caliper libquo
 
 ### More useful information
 
+* Free up memory consumed by vmmem by running `wsl --shutdown`
 * [Initializing a newly installed distro](https://docs.microsoft.com/en-us/windows/wsl/initialize-distro)
 * [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 * [Manually download Windows Subsystem for Linux distro packages](https://docs.microsoft.com/en-us/windows/wsl/install-manual)
