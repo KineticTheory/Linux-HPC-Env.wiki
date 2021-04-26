@@ -26,7 +26,6 @@
   * Utilities
     * AutoHotKey
     * Everything
-    * Simple System Tweaker
     * WinMerge
   * Media Tools
     * MKVToolNix
