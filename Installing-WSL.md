@@ -57,8 +57,15 @@ icalcs     "c:\Program Files\WindowsApps" /q /c /t /reset
 ### Installing basic developer software
 
 * Basic fetch and install commands
-
+  * If `apt` can't access the internet, try 
 ```
+sudo mv /etc/resolv.conf /etc/resolv.conf.bak
+sudo echo "nameserver 8.8.8.8" > /etc/resolv.conf
+<run apt commands>
+sudo rm /etc/resolv.conf && sudo mv /etc/resolv.conf.bak /etc/resolv.conf
+```
+  * [Ref](https://github.com/microsoft/WSL/issues/5420#issuecomment-646479747)
+
 sudo apt-get update
 sudo apt-get dist-upgrade
 sudo apt-get update
