@@ -127,14 +127,6 @@ cat /etc/resolv.conf | grep nameserver
 ```
   * Edit `/etc/ssh/sshd_config`, set port to 222.
   * Use putty to ssh to the above IP address and port (forward X11).
-* [Fix DNS and resolv.config](https://github.com/microsoft/WSL/issues/5420#issuecomment-646479747)
-```
-sudo rm /etc/resolv.conf
-sudo bash -c 'echo "nameserver 8.8.8.8" > /etc/resolv.conf'
-sudo bash -c 'echo "[network]" > /etc/wsl.conf'
-sudo bash -c 'echo "generateResolvConf = false" >> /etc/wsl.conf'
-sudo chattr +i /etc/resolv.conf
-```
 * Maybe other settings too.  See https://github.com/microsoft/WSL/issues/4106#issuecomment-536616452
 
 ### More useful information
