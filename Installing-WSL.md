@@ -138,6 +138,11 @@ cat /etc/resolv.conf | grep nameserver
   * Use putty to ssh to the above IP address and port (forward X11).
 * Maybe other settings too.  See https://github.com/microsoft/WSL/issues/4106#issuecomment-536616452
 
+### FAQ
+
+* Error: `Logon failure: the user has not been granted the requested logon type at this computer`
+* Fixed by: `gpupdate /force`
+
 ### More useful information
 
 * Free up memory consumed by vmmem by running `wsl --shutdown`
