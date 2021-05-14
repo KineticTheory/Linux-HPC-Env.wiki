@@ -119,9 +119,21 @@ spack install parmetis caliper libquo
 ### More Settings
 
 * To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
-* WLS version 1
+  * Rather than disabling access control on VcXSrv, you should use the `.Xauthority` file to share keys between your X11 clients and the VcXSrv X11 server. [Reference](https://stackoverflow.com/questions/66768148/how-to-setup-vcxsrv-for-use-with-wsl2)
+  * After following the directions below to setup the `DISPLAY` variable, work in WSL bash shell to generate a new `.Xauthority` file and copy it to your Windows 10 profile directory.
+    * `sudo apt install -y xauth coreutils gawk gnome-terminal`
+    * `rm ~/.Xauthority && touch ~/.Xauthority`
+    * `magiccookie=$(echo '{some-pass-phrase}'|tr -d '\n\r'|md5sum|gawk '{print $1}')`
+    * `xauth add $DISPLAY . $magiccookie`
+    * `cp ~/.Xauthority /mnt/c/Users/{WindowsUserName}/.`
+  * Run the X11 server: `C:\Program Files\VcXsrv\vcxsrv.exe -multiwindow -clipboard -wgl -auth "c:\users\107638\.Xauthority"`
+* WSL version 1
   * In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
-* WLS version 2
+  * Special access controls are not needed, just run vanilla VcXsrv.
+* WSL version 2
+  * Setup xauth to control X11 access
+    * Ensure basic tools are available in WSL2: `sudo apt install -y xauth coreutils gawk gnome-terminal `
+    * Remove and re-create `~/.Xauthority`
   * Punch a hole in the firewall for X11 and set the `DISPLAY` variable correctly.
     * Ref: https://stackoverflow.com/questions/61110603/how-to-set-up-working-x11-forwarding-on-wsl2
   * From an elevated Powershell: `Set-NetFirewallProfile -DisabledInterfaceAliases 'vEthernet (WSL)'`
