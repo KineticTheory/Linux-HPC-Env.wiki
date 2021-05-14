@@ -126,7 +126,7 @@ spack install parmetis caliper libquo
     * `magiccookie=$(echo '{some-pass-phrase}'|tr -d '\n\r'|md5sum|gawk '{print $1}')`
     * `xauth add $DISPLAY . $magiccookie`
     * `cp ~/.Xauthority /mnt/c/Users/{WindowsUserName}/.`
-  * Run the X11 server: `C:\Program Files\VcXsrv\vcxsrv.exe -multiwindow -clipboard -wgl -auth "c:\users\107638\.Xauthority"`
+  * Run the X11 server: `C:\Program Files\VcXsrv\vcxsrv.exe -multiwindow -clipboard -wgl -auth "c:\users\{WindowsUserName}\.Xauthority"`
 * WSL version 1
   * In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
   * Special access controls are not needed, just run vanilla VcXsrv.
