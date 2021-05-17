@@ -100,6 +100,14 @@ Recommended extensions for Visual Studio (Use the VS menu -> extensions -> manag
 * Visual Studio Spell Checker
 * Rewrap (meta-q paragraph fill like Emacs?)
 
+## Updating python modules
+
+* You may need to install python modules or upgrade pip.  This worked for me:
+  * Open an "elevated" (Admin permissions) "x64 Native Tools Command Prompt for VS 2017" 
+  * `python -m pip install --upgrade pip[--proxy http://myproxy.domain.gov:8080]`
+  * I had issues with UTF-8, but followed [these instructions provide by eryksun (comment section)](https://stackoverflow.com/questions/35510743/error-while-upgrading-pip-unicodedecodeerror-utf-8-codec-cant-decode-byte) to fix it.
+  * With the above upgraded, you can use `pip` to install packages or you can use the VS 2019 interface to add 'python environments.  See https://docs.microsoft.com/en-us/visualstudio/python/managing-python-environments-in-visual-studio?view=vs-2017#selecting-and-installing-python-interpreters.
+
 ## Useful Settings
 
 * [IntelliSense Code Linter for C++](https://devblogs.microsoft.com/cppblog/intellisense-code-linter-for-cpp/)
