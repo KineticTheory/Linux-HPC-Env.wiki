@@ -26,40 +26,6 @@
   * Edit `c:/msys2/etc/pacman.conf` and uncomment line 19 (wget)
   * Close and restart the MSYS2 shell.
 
-## Visual Studio
-
-* These instructions assume that you will use Visual Studio to provide the C and C++ compilers.
-* Download and install [Visual Studio 2019 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)  
-  * I installed the following workloads:
-    * Python development
-    * Linux development with C++
-  * I requested the following extra features (individual components menu):
-    * MSBuild
-    * Python 3 64-bit (3.7.5)
-    * GitHub Extension for Visual Studio
-  * These extra options provide the following tools:
-    * `c:\Program Files (x86)\Microsoft Visual Studio\Shared\Python36_64\python.exe`
-    * `c:\Program Files (x86)\Microsoft Visual Studio\2017\Preview\VC\Tools\Llvm\bin\clang-format.exe`
-* Recommended extensions for Visual Studio
-  * "ClangFormat" (allows quick inline formatting updates that meet the Draco style requirements), and 
-  * "Editor Guidelines by Paul Harrington" (visual column 80 indicator)
-  * Visual Studio Spell Checker
-  * GitHub Extension for Visual Studio
-  * Rewrap (meta-q paragraph fill like Emacs?)
-* You may need to install python modules or upgrade pip.  This worked for me:
-  * Open an "elevated" (Admin permissions) "x64 Native Tools Command Prompt for VS 2017" 
-  * `python -m pip install --upgrade pip[--proxy http://myproxy.domain.gov:8080]`
-  * I had issues with UTF-8, but followed [these instructions provide by eryksun (comment section)](https://stackoverflow.com/questions/35510743/error-while-upgrading-pip-unicodedecodeerror-utf-8-codec-cant-decode-byte) to fix it.
-  * With the above upgraded, you can use `pip` to install packages or you can use the VS 2019 interface to add 'python environments.  See https://docs.microsoft.com/en-us/visualstudio/python/managing-python-environments-in-visual-studio?view=vs-2017#selecting-and-installing-python-interpreters.
-* Hacks
-  * CMake's GNUtoMS script seems to set the DEBUG level too high for `vcvarsall.bat`.  I needed to edit this batch file and prepend it with `@set VSCMD_DEBUG=0`.  This might actually be a CMake bug.  Consider editing `Platform\GnutoMS_lib.bat.in`.
-
-## CMake
-
-* Use the version that ships with VS2019, or
-* Install [CMake 3.17+](https://cmake.org/download)
-  * You can tell VS2019 to use this installed (newer?) version of cmake.
-
 ## MPI
 
 * Download and install [Microsoft MPI](https://www.microsoft.com/en-us/download/details.aspx?id=57467)
