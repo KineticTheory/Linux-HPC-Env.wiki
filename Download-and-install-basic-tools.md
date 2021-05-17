@@ -31,6 +31,7 @@
 
 * Download and install [Microsoft MPI](https://www.microsoft.com/en-us/download/details.aspx?id=57467)
 * There are two installers required: (1) the end-user runtime and (2) the SDK.
+* See https://github.com/KineticTheory/Linux-HPC-Env/wiki/Setup-Win32-development-environment for specialized installation instructions.
 
 # Optional tools
 
