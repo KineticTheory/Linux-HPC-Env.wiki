@@ -31,10 +31,6 @@
 * Download and install [Microsoft MPI](https://www.microsoft.com/en-us/download/details.aspx?id=57467)
 * There are two installers required: (1) the end-user runtime and (2) the SDK.
 
-## Python
-
-* Use Python-3 as provided by the Visual Studio environment.
-
 # Optional tools
 
 * Use the following additional tools.  These are not required by Draco, but might be useful.
