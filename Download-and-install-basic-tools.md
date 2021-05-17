@@ -25,6 +25,7 @@
     * `http_proxy=http://myproxy.domain.com:8080/`
   * Edit `c:/msys2/etc/pacman.conf` and uncomment line 19 (wget)
   * Close and restart the MSYS2 shell.
+* Add `c:\msys64\mingw64\bin` to `PATH` so that CMake and Visual Studio can find `gfortran.exe`.
 
 ## MPI
 
