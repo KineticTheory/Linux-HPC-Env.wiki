@@ -52,18 +52,12 @@ if "%VSCMD_DEBUG%" GEQ "1" (
 
   * Disable telemetry via `win/msvc2019-notelem.bat`. [link](https://gist.githubusercontent.com/zeffy/f0fe4be391a2f1a4246d0482bbf57c1a/raw/5f52e0175f9f7749a9569dceed65d7af4ed46026/VS16NoTelem.bat)
 
-## Configure VS2019 to interact with github
-
-* We can out choose an *out-of-tree build*, be setting a build root and an install location as described [below.](Notes-on-VS-2019#workflow)
-* [Work with forked github repositories and upstream repositories](https://doc.fireflymigration.com/working-with-github-fork-in-visual-studio.html).
-
 ## Install TPLs
 
 * [[TPL installs via vcpkg]]
 * Random123 is available as a vcpkg at [KT's fork of vcpkg](https://github.com/kinetictheory/vcpkg).
 * Some tools should be installed via Windows.
   * [Git](download-and-install-basic-tools#git)
-  * [CMake](download-and-install-basic-tools#cmake)
   * For Autodoc: [Doxygen](download-and-install-basic-tools#doxygen) (also [Graphviz](download-and-install-basic-tools#doxygen) and [mscgen](download-and-install-basic-tools#doxygen))
   * [Numdiff](Install-TPLs-needed-by-Draco#numdiff)
   * gfortran via [MSYS2](download-and-install-basic-tools#msys2-shell)
@@ -75,6 +69,7 @@ if "%VSCMD_DEBUG%" GEQ "1" (
 
 ## Workflow
 
+* Modify the user environment so that we define the environment variable `work_dir`.  
 * Start VS 2019
 * (Checkout code)
 * "Open Folder" at git checkout location
