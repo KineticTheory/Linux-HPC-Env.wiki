@@ -14,6 +14,7 @@
 * [[Custom Software Settings]]
 * [[Installing WSL]] (Windows Linux Subsystem - bash!)
 * [[Installing Store Apps when Store is Disabled]]
+* [[Using python/pip with a proxy]]
 
 ### Setting up Visual Studio and tools on Windows to support Draco development
 
