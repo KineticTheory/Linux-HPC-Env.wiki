@@ -1,0 +1,1 @@
+* Example: `> python.exe -m pip install --proxy http://proxyout.lanl.gov:8080 --user pipenv`
