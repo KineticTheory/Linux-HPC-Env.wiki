@@ -154,6 +154,7 @@ cat /etc/resolv.conf | grep nameserver
 
 * Error: `Logon failure: the user has not been granted the requested logon type at this computer`
 * Fixed by: `gpupdate /force`
+  * While the above has always fixed the problem for me, another user reports that this command can help: `Restart-Services vmcompute`
 
 ### More useful information
 
