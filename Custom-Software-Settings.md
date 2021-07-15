@@ -112,12 +112,6 @@
       }
 ```
 
-### WinGet
-
-* https://www.howtogeek.com/674470/how-to-use-windows-10s-package-manager-winget/
-* `winget install notepad++ vlc putty`
-
-
 ***
 
 Previous: [[Windows 10 Tweaks]], Next: [[Installing WLS]]
