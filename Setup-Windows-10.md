@@ -15,7 +15,7 @@
 # Next set of customization
 
 * do these: [[Windows-10-Tweaks]]
-* Install [winget](https://github.com/microsoft/winget-cli) and install
+* Install [winget](https://github.com/microsoft/winget-cli) and use it to install these tools:
   * Browsers
     * Mozilla Firefox ESR
   * Multimedia
@@ -36,7 +36,9 @@
     * Discord
   * Developer
     * CMake
+    * Doxygen
     * Git
+    * Meld
     * Notepad++
     * PuTTY
     * Windows Terminal
@@ -46,6 +48,13 @@
   * Gaming
     * GOG
     * Steam
+  * Special install instructions for winget:
+    * Download `appxbundle` from https://github.com/microsoft/winget-cli/releases
+    * Open a powershell terminal
+      * `cd %USERPROFILE%\downloads`
+      * `Add-AppxPackage .\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.appxbundle`
+      * `winget search terminal`
+      * `winget install "Windows Terminal Preview"`
 * If something didn't install correctly, try using [PatchMyPC](https://patchmypc.com/home-updater#download)
 * Other installs
   * [Plex Media Server](https://www.plex.tv/media-server-downloads/)
