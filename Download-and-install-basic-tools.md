@@ -36,7 +36,7 @@
 # Optional tools
 
 * Use the following additional tools.  These are not required by Draco, but might be useful.
-* A list of tools that can be installed by `winget` are shown at Setup Windows 10]]
+* A list of tools that can be installed by `winget` are shown at [[Setup Windows 10]]
 
 ## Qt
 
