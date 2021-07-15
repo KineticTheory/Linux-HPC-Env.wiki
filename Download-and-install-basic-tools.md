@@ -65,15 +65,6 @@
 * Ghostscript - https://ghostscript.com/download/gsdnld.html
   * ensure `gswin32c.exe` is found in `%PATH%`
 
-## WinGet
-
-* Download `appxbundle` from https://github.com/microsoft/winget-cli/releases
-* Open a powershell terminal
-  * `cd %USERPROFILE%\downloads`
-  * `Add-AppxPackage .\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.appxbundle`
-  * `winget search terminal`
-  * `winget install "Windows Terminal Preview"`
-
 ## WindowsTerminal
 
 * Use WinGet.
