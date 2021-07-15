@@ -7,7 +7,8 @@
 
 ## Upgrades
 
-* `> python.exe -m pip install --proxy http://proxyout.lanl.gov:8080 --user upgrade pip`
+* `> python.exe -m pip install --proxy http://proxyout.lanl.gov:8080 --user --upgrade pip`
+* `> python.exe -m pip install -user fprettify cmake-format flake8`
 
 ## redmine-gitlab-migrator
 
