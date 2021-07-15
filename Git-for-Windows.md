@@ -45,7 +45,7 @@ Extra customization for git for Windows.
 * [Allow git to work with Meld for merges and diffs](https://stackoverflow.com/questions/34119866/setting-up-and-using-meld-as-your-git-difftool-and-mergetool#34119867)
 * Since many of my projects use `clang-format` as a pre-commit hook for git, I needed to ensure that the application could be found from the Bash command shell.
   * Append `%HOMEDRIVE%\%HOMEPATH%\.bash_profile` (e.g.: `c:\Users\username\.bash_profile`)
-    `export PATH=$PATH:"/c/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/Llvm/bin"`
+    `export PATH=$PATH:/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/2019/Community/VC/Tools/Llvm/bin"`
 * Also change the default behavior of `gitk` by modifying  `%HOMEDRIVE%\%HOMEPATH%\.bash_profile`
   * `alias gitk='gitk --all'`
 * Follow these instructions to allow git use Pageant keys: https://github.com/git-for-windows/git/wiki/OpenSSH-Integration-with-Pageant 
