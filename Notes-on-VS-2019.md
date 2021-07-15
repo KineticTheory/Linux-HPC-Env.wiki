@@ -61,7 +61,7 @@ if "%VSCMD_DEBUG%" GEQ "1" (
   * For Autodoc: [Doxygen](download-and-install-basic-tools#doxygen) (also [Graphviz](download-and-install-basic-tools#doxygen) and [mscgen](download-and-install-basic-tools#doxygen))
   * [Numdiff](Install-TPLs-needed-by-Draco#numdiff)
   * gfortran via [MSYS2](download-and-install-basic-tools#msys2-shell)
-  * [Meld](download-and-install-basic-tools#meld)
+  * [Meld](Setup-Windows-10)
   * [Qt](download-and-install-basic-tools#qt)
   * For Git, CMake, Doxygen, gfortran numdiff, meld and qt, ensure these binaries are available via `%PATH%`.
 
