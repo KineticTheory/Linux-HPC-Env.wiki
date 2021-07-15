@@ -36,11 +36,7 @@
 # Optional tools
 
 * Use the following additional tools.  These are not required by Draco, but might be useful.
-
-## Meld
-
-* File and/or directory side-by-side comparisons
-* http://meldmerge.org/
+* A list of tools that can be installed by `winget` are shown at Setup Windows 10]]
 
 ## Qt
 
@@ -50,8 +46,7 @@
 
 ## Doxygen
 
-* Most source files use Doxygen formatting for comments.
-* https://sourceforge.net/projects/doxygen/files/snapshots/doxygen-1.8-svn/windows/
+* Install via `winget`, but may also want these extensions:
 * MSCGEN - https://mcternan.me.uk/mscgen/
 * Graphviz - https://graphviz.gitlab.io/download/
 * Dia - http://dia-installer.de/
@@ -64,11 +59,6 @@
   * ensure `latex.exe` is found in `%PATH%`
 * Ghostscript - https://ghostscript.com/download/gsdnld.html
   * ensure `gswin32c.exe` is found in `%PATH%`
-
-## WindowsTerminal
-
-* Use WinGet.
-* Be sure to be logged in as admin user when installing or updating.  If WinApps permissions get corrupted, see [these instructions](https://superuser.com/questions/1288014/reset-default-acls-for-c-program-files-windowsapps).
 
 ## Links
 * [Up - Main Wiki](https://github.com/KineticTheory/Linux-HPC-Env/wiki)
