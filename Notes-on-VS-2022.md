@@ -22,7 +22,7 @@ if "%VSCMD_DEBUG%" GEQ "1" (
 )
 ```
 
-    * `C:\Program Files\Microsoft Visual Studio\2022\Preview\Common7\Tools\VsDevCmd.bat`
+   * `C:\Program Files\Microsoft Visual Studio\2022\Preview\Common7\Tools\VsDevCmd.bat`
 
 ```diff
 +@set VSCMD_SKIP_SENDTELEMETRY=0
