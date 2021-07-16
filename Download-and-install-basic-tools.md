@@ -13,10 +13,10 @@
   - Update the package database: `pacman -Sy pacman`
     - Then run `pacman -Syuu` again.
   - For MinGW64 (64-bit/x86_64)
-    - Install gcc: `pacman -S mingw-w64-x86_64-gcc`
-    - Install gfortran: `pacman -S mingw64/mingw-w64-x86_64-gcc-fortran`
-    - Install make: `pacman -S mingw64/mingw-w64-x86_64-make` --> `mingw64-make.exe`
-    - Install gendef:  `pacman -S mingw-w64-x86_64-tools`
+    - Install gcc: `pacman -Sy mingw-w64-x86_64-gcc`
+    - Install gfortran: `pacman -Sy mingw64/mingw-w64-x86_64-gcc-fortran`
+    - Install make: `pacman -Sy mingw64/mingw-w64-x86_64-make` --> `mingw64-make.exe`
+    - Install gendef:  `pacman -Sy mingw-w64-x86_64-tools`
   - Example of searching for other packages: `pacman -Ss fortran` ==> mingw-w64-i686-gcc-fortran   
     - List all packages: `pacman -S -l`
 * If you require a proxy server to access the internet, you may need the following additional settings in MSYS2. You might need to do this before the above `pacman` commands will work properly.
