@@ -64,3 +64,7 @@
     * Bible by Olive Tree
     * HDHomeRun
     * HP Smart
+
+# Privacy
+
+* [Disable Web Search in Start Menu](https://www.bennetrichter.de/en/tutorials/windows-10-disable-web-search/)
