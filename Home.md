@@ -5,6 +5,7 @@
 * [[getopt]] - parse command line options
 * [[run with new group credentials]] - use `sg` (switch group)
 * [[bash info]]
+* [[Emacs]]
 
 ### New Win10 PC setup notes
 
