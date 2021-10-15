@@ -53,6 +53,14 @@
 * [Prevent msn.com tab in new browser window](https://superuser.com/questions/277923/how-does-windows-know-whether-it-has-internet-access-or-if-a-wi-fi-connection-re)
   * Set `KEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\NlaSvc\Parameters\Internet\EnableActiveProbing` to `0`.
 
+### Fonts
+
+* Install CascadiaCodePL.ttf to Windows
+  * https://github.com/microsoft/cascadia-code/releases/tag/v2106.17
+  * Use the *Fonts* Control Panel to uninstall existing CascadiaCode fonts
+  * Use the *Fonts* Control Panel to install the new `CascadiaCodePL.ttf` font.
+  * Use Windows Terminal Settings to select the new font.
+
 ***
 
 Previous: [[Git for Windows]], Next: [[Custom Software Settings]]
