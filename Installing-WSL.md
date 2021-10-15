@@ -2,7 +2,7 @@
 
 * [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
-### Enabling WLS on enterprise installs of Windows 10.
+### Enabling WSL on enterprise installs of Windows 10.
 
 * You must have Administrator access (R-account)
 * Open a Power Shell _as Administrator_
@@ -20,7 +20,7 @@
   * Press the Windows key to open the menu.  A new icon for Ubuntu should be at the top of the list.  Select this item. 
     * A new window will open with the text `Installing, this may take a few minutes...`
     * You will be asked to create a user account (moniker, password)
-* Details for **WLS version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
+* Details for **WSL version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
 * Add Ubuntu to WindowsTerminal
   * In the ubuntu windows, obtain the guid by running `uuidgen`
   * WindowsTerminal -> Settings -> Add a new profile to the list (example below).
@@ -38,7 +38,7 @@
   wsl.exe -s Ubuntu-20.04
   ```
 
-### Basic WLS configuration for corporate environments (firewalls, blocked windows store)
+### Basic WSL configuration for corporate environments (firewalls, blocked windows store)
 
 * To allow `apt get` to function correctly you will need to teach it about any proxy settings used at your site. 
  I needed to create `/etc/apt/apt.conf` (`sudo vi /etc/apt/apt.conf`) with the following content:
@@ -128,7 +128,7 @@ spack install parmetis caliper libquo
     * `cp ~/.Xauthority /mnt/c/Users/{WindowsUserName}/.`
   * Run the X11 server: `C:\Program Files\VcXsrv\vcxsrv.exe -multiwindow -clipboard -wgl -auth "c:\users\{WindowsUserName}\.Xauthority"`
 * WSL version 1
-  * In the WLS shell (or in .bash_profile) `export DISPLAY=:0`
+  * In the WSL shell (or in .bash_profile) `export DISPLAY=:0`
   * Special access controls are not needed, just run vanilla VcXsrv.
 * WSL version 2
   * Setup xauth to control X11 access
@@ -140,7 +140,7 @@ spack install parmetis caliper libquo
   * From `.bashrc`: 
     * `export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0`
     * `export LIBGL_ALWAYS_INDIRECT=1`  
-* or [WLS2 runs in a VM](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
+* or [WSL2 runs in a VM](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
 ```
 sudo apt-get install -y openssh-server
 service ssh start
