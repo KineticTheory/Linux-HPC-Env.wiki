@@ -175,6 +175,7 @@ cat /etc/resolv.conf | grep nameserver
   * Copy `CascadiaCodePL.ttf` to `$HOME/.fonts` and then run `fc-cache -f -v`
   * Use Gnome-Terminal settings to select the new font.
 * Powerline prompt.
+  * https://www.hanselman.com/blog/how-to-make-a-pretty-prompt-in-windows-terminal-with-powerline-nerd-fonts-cascadia-code-wsl-and-ohmyposh
 
 ***
 
