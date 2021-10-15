@@ -164,6 +164,18 @@ cat /etc/resolv.conf | grep nameserver
 * [Manually download Windows Subsystem for Linux distro packages](https://docs.microsoft.com/en-us/windows/wsl/install-manual)
 * [Windows 10 Is Getting a Built-in Linux Kernel](https://www.howtogeek.com/413564/windows-10-is-getting-a-built-in-linux-kernel/)
 
+## Fonts and prompts
+
+* Install CascadiaCodePL.ttf to Windows
+  * https://github.com/microsoft/cascadia-code/releases/tag/v2106.17
+  * Use the *Fonts* Control Panel to uninstall existing CascadiaCode fonts
+  * Use the *Fonts* Control Panel to install the new `CascadiaCodePL.ttf` font.
+  * Use Windows Terminal Settings to select the new font.
+* Install CascadiaCodePL.ttf to Linux
+  * Copy `CascadiaCodePL.ttf` to `$HOME/.fonts` and then run `fc-cache -f -v`
+  * Use Gnome-Terminal settings to select the new font.
+* Powerline prompt.
+
 ***
 
 Previous: [[Custom Software Settings]]
