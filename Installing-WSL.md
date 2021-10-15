@@ -166,16 +166,23 @@ cat /etc/resolv.conf | grep nameserver
 
 ## Fonts and prompts
 
-* Install CascadiaCodePL.ttf to Windows
-  * https://github.com/microsoft/cascadia-code/releases/tag/v2106.17
-  * Use the *Fonts* Control Panel to uninstall existing CascadiaCode fonts
-  * Use the *Fonts* Control Panel to install the new `CascadiaCodePL.ttf` font.
-  * Use Windows Terminal Settings to select the new font.
 * Install CascadiaCodePL.ttf to Linux
   * Copy `CascadiaCodePL.ttf` to `$HOME/.fonts` and then run `fc-cache -f -v`
   * Use Gnome-Terminal settings to select the new font.
-* Powerline prompt.
-  * https://www.hanselman.com/blog/how-to-make-a-pretty-prompt-in-windows-terminal-with-powerline-nerd-fonts-cascadia-code-wsl-and-ohmyposh
+* Powerline prompt
+  * Install go: `sudo apt install golang-go`
+  * Install powerline-go: `go get -u github.com/justjanne/powerline-go` (might need to set proxy first).
+  * Add this to `.bashrc`
+```bash
+GOPATH=$HOME/go
+function _update_ps1() {
+    PS1="$($GOPATH/bin/powerline-go -error $?)"
+}
+if [ "$TERM" != "linux" ] && [ -f "$GOPATH/bin/powerline-go" ]; then
+    PROMPT_COMMAND="_update_ps1; $PROMPT_COMMAND"
+fi
+```
+  * Ref: [details](https://www.hanselman.com/blog/how-to-make-a-pretty-prompt-in-windows-terminal-with-powerline-nerd-fonts-cascadia-code-wsl-and-ohmyposh)
 
 ***
 
