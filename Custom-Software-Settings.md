@@ -63,8 +63,9 @@
   * `"C:\Program Files\PuTTY\pageant.exe" -ignoreexpiredcerts -trustedcertsonly -savecertlist "C:\Users\107638\Documents\ssh\id_rsa.ppk"`
   * After running pageant for the first time, you may need to press the "Add CAPI Cert" button.
 
+[[images/pageant-example.jpg]]
 
-
+[[images/pageant-options.jpg]]
 
 ### Windows Terminal
 
