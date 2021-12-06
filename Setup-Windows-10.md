@@ -40,7 +40,7 @@
     * Git
     * Meld
     * Notepad++
-    * PuTTY
+    * PuTTY (if you want to use a PIV reader with putty, use [putty-cac](https://github.com/NoMoreFood/putty-cac) instead.
     * Windows Terminal
   * Graphics
     * Irfanview
