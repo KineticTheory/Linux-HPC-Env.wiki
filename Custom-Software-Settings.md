@@ -57,7 +57,10 @@
 ### PuTTY/Pageant
 
 * Create a shortcut to putty key loaded with pageant.
-  * `C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\SSH Agent.lnk "C:\Program Files\PuTTY\pageant.exe" C:\Users\107638\Documents\ssh\id_rsa.ppk`
+  * `C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\SSH Agent.lnk` 
+  * `"C:\Program Files\PuTTY\pageant.exe" C:\Users\107638\Documents\ssh\id_rsa.ppk`
+* If using [putty-cac](https://github.com/NoMoreFood/putty-cac) to support PIV readers, use this launch command instead:
+  * `"C:\Program Files\PuTTY\pageant.exe" -ignoreexpiredcerts -trustedcertsonly -savecertlist "C:\Users\107638\Documents\ssh\id_rsa.ppk"`
 
 ### Windows Terminal
 
