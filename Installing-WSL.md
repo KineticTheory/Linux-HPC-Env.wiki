@@ -191,6 +191,28 @@ fi
 ```
   * Ref: [details](https://www.hanselman.com/blog/how-to-make-a-pretty-prompt-in-windows-terminal-with-powerline-nerd-fonts-cascadia-code-wsl-and-ohmyposh) and [github site](https://github.com/justjanne/powerline-go?WT.mc_id=-blog-scottha)
 
+## Forward Pageant credentials to WSL2
+
+* For this to work correctly, you will need to setup Pageant from putty-cac so that your ssh-keys and your PIV certificates are held and served up by pageant.
+* You will need [a helper tool](https://github.com/BlackReloaded/wsl2-ssh-pageant) to can import ssh information from Pageant to WSL2's ssh-agent. 
+* In your WSL2 session: 
+  * `mkdir $HOME/bin && cd $_ && wget https://github.com/BlackReloaded/wsl2-ssh-pageant/releases/download/v1.3.0/wsl2-ssh-pageant.exe && chmod +x *.exe`
+  * `sudo apt-get install socat iproute2`
+* Instead of running ssh-agent or keychain, add the following script-let to `.bash_profile` to import your credentials:
+```bash
+export SSH_AUTH_SOCK="$HOME/.ssh/agent.sock"
+if ! [[ $(ss -a | grep -q "$SSH_AUTH_SOCK") ]]; then
+  rm -f "$SSH_AUTH_SOCK"
+  if [[ -x "$HOME/bin/wsl2-ssh-pageant.exe" ]]; then
+    (setsid nohup socat UNIX-LISTEN:"$SSH_AUTH_SOCK,fork" \
+            EXEC:"$HOME/bin/wsl2-ssh-pageant.exe" >/dev/null 2>&1 &)
+  else
+    echo >&2 "WARNING: $wsl2_ssh_pageant_bin is not executable or not found."
+  fi
+fi
+```
+
+
 ***
 
 Previous: [[Custom Software Settings]]
