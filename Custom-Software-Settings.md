@@ -61,6 +61,10 @@
   * `"C:\Program Files\PuTTY\pageant.exe" C:\Users\107638\Documents\ssh\id_rsa.ppk`
 * If using [putty-cac](https://github.com/NoMoreFood/putty-cac) to support PIV readers, use this launch command instead:
   * `"C:\Program Files\PuTTY\pageant.exe" -ignoreexpiredcerts -trustedcertsonly -savecertlist "C:\Users\107638\Documents\ssh\id_rsa.ppk"`
+  * After running pageant for the first time, you may need to press the "Add CAPI Cert" button.
+
+
+
 
 ### Windows Terminal
 
