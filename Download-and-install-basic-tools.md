@@ -7,7 +7,7 @@
   - `wnget install msys2`
   - Fix entry for Windows Terminal:
     - Command line: `C:\msys64\msys2_shell.cmd -mingw64 -defterm -no-start`
-    - Icon: `C:\msys64\mingw64.ico`
+    - Icon: `C:\msys64\msys2.ico`
   - After installing, run the msys2 shell  
   - Update the installation: `pacman -Syuu` (repeat as needed)
   - Update the package database: `pacman -Sy pacman`
