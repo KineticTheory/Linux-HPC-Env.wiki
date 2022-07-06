@@ -52,10 +52,11 @@
 ## Doxygen
 
 * Install via `winget`, but may also want these extensions:
-* MSCGEN - https://mcternan.me.uk/mscgen/
-* Graphviz - https://graphviz.gitlab.io/download/
-* Dia - http://dia-installer.de/
-* Might need LaTeX to create inline HTML equations (see below)
+  * `winget install doxygen`
+  * `winget install graphviz` ([graphviz](https://graphviz.gitlab.io/download/))
+  * [MSCGEN](https://mcternan.me.uk/mscgen/)
+  * [Dia](http://dia-installer.de/) `winget install dia -s winget`
+  * Might need LaTeX to create inline HTML equations (see below)
 
 ## LaTeX
 
