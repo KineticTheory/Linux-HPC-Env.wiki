@@ -21,9 +21,10 @@
     - List all packages: `pacman -S -l`
 * If you require a proxy server to access the internet, you may need the following additional settings in MSYS2. You might need to do this before the above `pacman` commands will work properly.
   * Edit `~/.bash_profile` and add appropriate values for
-    * `HTTPS_PROXY="http://myproxy.domain.com:8080/"`
+    * `HTTPS_PROXY="https://myproxy.domain.com:8080/"`
     * `HTTP_PROXY="http://myproxy.domain.com:8080/"`
     * `http_proxy="http://myproxy.domain.com:8080/"`
+    * `https_proxy="https://myproxy.domain.com:8080/"`
   * Edit `~/.wgetrc` and add these two lines
     * `use_proxy=yes`
     * `http_proxy=http://myproxy.domain.com:8080/`
