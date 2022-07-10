@@ -32,6 +32,10 @@
   * Close and restart the MSYS2 shell.
 * Add `c:\msys64\mingw64\bin` to `PATH` so that CMake and Visual Studio can find `gfortran.exe`.
 
+## Visual Studio
+
+* See [Notes on VS 2022](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Notes-on-VS-2022)
+
 ## MPI
 
 * Download and install [Microsoft MPI](https://www.microsoft.com/en-us/download/details.aspx?id=57467)
