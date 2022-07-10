@@ -1,6 +1,10 @@
 # Install VS2022
 
-* Download and install the [Community Edition.](https://visualstudio.microsoft.com/vs/preview/vs2022/#download-preview)
+* Download and install the [Community Edition.](https://visualstudio.microsoft.com/vs/preview/vs2022/#download-preview). Select the following components:
+  * C++ Workload
+  * Git for windows
+  * C++ Clang Compiler for Windows
+  * Python 3 64-bit
 
 * A Visual Studio install provides 
   * python3 
