@@ -53,4 +53,3 @@ if "%VSCMD_DEBUG%" GEQ "1" (
 )
 ```
 
-  * Disable telemetry via `win/msvc2019-notelem.bat`. [link](https://gist.githubusercontent.com/zeffy/f0fe4be391a2f1a4246d0482bbf57c1a/raw/5f52e0175f9f7749a9569dceed65d7af4ed46026/VS16NoTelem.bat)
