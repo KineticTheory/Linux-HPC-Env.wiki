@@ -12,7 +12,7 @@
   * cmake
 * Hacks:
   * I had an issue where `VsDevCmd.bat` was printing a lot of Debug info to the screen and this caused VS to report failed builds.  To fix this, I edited these two files 
-    * `C:\Program Files\Microsoft Visual Studio\2022\Preview\VC\Auxiliary\Build\vcvarsall.bat`
+    * `C:\Program Files\Microsoft Visual Studio\2022\[Preview|Community]\VC\Auxiliary\Build\vcvarsall.bat`
 
 ```diff
 @REM Parse command line arguments.  This implementation does not care about
@@ -26,7 +26,7 @@ if "%VSCMD_DEBUG%" GEQ "1" (
 )
 ```
 
-   * `C:\Program Files\Microsoft Visual Studio\2022\Preview\Common7\Tools\VsDevCmd.bat`
+   * `C:\Program Files\Microsoft Visual Studio\2022\[Preview|Community]\Common7\Tools\VsDevCmd.bat`
 
 ```diff
 +@set VSCMD_SKIP_SENDTELEMETRY=0
