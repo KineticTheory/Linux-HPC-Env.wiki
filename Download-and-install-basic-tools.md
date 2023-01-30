@@ -4,7 +4,7 @@
 
 * Linux shell and gfortran.  These tools are needed to build the Fortran portions of Draco. 
 * Install [msys2](http://www.msys2.org/) and some GNU build tools.
-  - `wnget install msys2`
+  - `winget install msys2`
   - Fix entry for Windows Terminal:
     - Command line: `C:\msys64\msys2_shell.cmd -mingw64 -defterm -no-start`
     - Icon: `C:\msys64\msys2.ico`
