@@ -78,7 +78,7 @@ sudo apt-get install -y gnome-terminal meld emacs-lucid xterm net-tools
 sudo apt-get install -y build-essential gcc gfortran git pkg-config python python-dev unzip libtool mesa-common-dev
 sudo apt-get install -y keychain autoconf autopoint 
 # newer versions of spack may require these tools to bootstrap itself
-sudo apt-get install -y libssl-dev cmake binson python3 python3-distutils libpython3-dev
+sudo apt-get install -y libssl-dev cmake bison python3 python3-distutils libpython3-dev
 # needed for cairo (x11)
 sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev 
 sudo apt-get install -y libxcb-xkb-dev libcairo2-dev librsvg2-dev librsvg2-bin
