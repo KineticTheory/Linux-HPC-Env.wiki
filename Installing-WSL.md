@@ -73,9 +73,8 @@ sudo apt-get dist-upgrade
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get autoremove    
-sudo apt-get install -y gnome-terminal meld emacs-lucid xterm net-tools
-# sudo apt-get install -y ubuntu-desktop
-sudo apt-get install -y build-essential gcc gfortran git pkg-config python python-dev unzip libtool mesa-common-dev
+sudo apt-get install -y net-tools git pkg-config python
+sudo apt-get install -y build-essential gcc gfortran  python-dev unzip libtool mesa-common-dev
 sudo apt-get install -y keychain autoconf autopoint 
 # newer versions of spack may require these tools to bootstrap itself
 sudo apt-get install -y libssl-dev cmake bison python3 python3-distutils libpython3-dev
