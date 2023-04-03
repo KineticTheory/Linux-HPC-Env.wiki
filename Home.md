@@ -24,7 +24,6 @@
 * [[Setup development directories]]
 * [[Install TPLs needed by Draco]] (or alternatively [[TPL installs via vcpkg]])
 * [[Notes on mixing VS and MinGW]]
-* [[Notes on VS 2019]]
 * [[Notes on VS 2022]]
 
 ### Notes on using Docker
