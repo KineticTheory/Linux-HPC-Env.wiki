@@ -2,42 +2,6 @@
 
 * [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
-### Enabling WSL on enterprise installs of Windows 10.
-
-* You must have Administrator access (R-account)
-* Open a Power Shell _as Administrator_
-  * Windows key, begin typing `power`, right-click on _Power Shell_ and select _Run As Administrator_
-* In the elevated _Power Shell_ [run these commands](https://docs.microsoft.com/en-us/windows/wsl/install-win10):
-  * `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
-  * `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
-* Restart the PC.
-* [Download a Distro](https://docs.microsoft.com/en-us/windows/wsl/install-manual#installing-your-distro) and install it.  
-  * Open a Power Shell _as Administrator_ (R-account)
-  ```
-  cd $env:USERPROFILE\Downloads
-  Add-AppxPackage ubuntu-1804.appx
-  ```
-  * Press the Windows key to open the menu.  A new icon for Ubuntu should be at the top of the list.  Select this item. 
-    * A new window will open with the text `Installing, this may take a few minutes...`
-    * You will be asked to create a user account (moniker, password)
-* Details for **WSL version 2** are at https://docs.microsoft.com/en-us/windows/wsl/wsl2-install
-* Add Ubuntu to WindowsTerminal
-  * In the ubuntu windows, obtain the guid by running `uuidgen`
-  * WindowsTerminal -> Settings -> Add a new profile to the list (example below).
-    ```json
-        {
-            "guid": "{07b52e3e-de2c-5db4-bd2d-ba144ed6c273}",
-            "hidden": false,
-            "name": "Ubuntu-20.04",
-            "source": "Windows.Terminal.Wsl"
-        }
-    ```
-* Set the new wsl instance as the default.
-  ```
-  wsl.exe -l
-  wsl.exe -s Ubuntu-20.04
-  ```
-
 ### Basic WSL configuration for corporate environments (firewalls, blocked windows store)
 
 * To allow `apt get` to function correctly you will need to teach it about any proxy settings used at your site. 
