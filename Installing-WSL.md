@@ -79,40 +79,6 @@ spack install openmpi
 spack install parmetis caliper libquo
 ```
 
-### More Settings
-
-* To enable X11 support, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) on Windows 10 and run it.
-  * Rather than disabling access control on VcXSrv, you should use the `.Xauthority` file to share keys between your X11 clients and the VcXSrv X11 server. [Reference](https://stackoverflow.com/questions/66768148/how-to-setup-vcxsrv-for-use-with-wsl2)
-  * After following the directions below to setup the `DISPLAY` variable, work in WSL bash shell to generate a new `.Xauthority` file and copy it to your Windows 10 profile directory.
-    * `sudo apt install -y xauth coreutils gawk gnome-terminal`
-    * `rm ~/.Xauthority && touch ~/.Xauthority`
-    * `magiccookie=$(echo '{some-pass-phrase}'|tr -d '\n\r'|md5sum|gawk '{print $1}')`
-    * `xauth add $DISPLAY . $magiccookie`
-    * `cp ~/.Xauthority /mnt/c/Users/{WindowsUserName}/.`
-  * Run the X11 server: `C:\Program Files\VcXsrv\vcxsrv.exe -multiwindow -clipboard -wgl -auth "c:\users\{WindowsUserName}\.Xauthority"`
-* WSL version 1
-  * In the WSL shell (or in .bash_profile) `export DISPLAY=:0`
-  * Special access controls are not needed, just run vanilla VcXsrv.
-* WSL version 2
-  * Setup xauth to control X11 access
-    * Ensure basic tools are available in WSL2: `sudo apt install -y xauth coreutils gawk gnome-terminal `
-    * Remove and re-create `~/.Xauthority`
-  * Punch a hole in the firewall for X11 and set the `DISPLAY` variable correctly.
-    * Ref: https://stackoverflow.com/questions/61110603/how-to-set-up-working-x11-forwarding-on-wsl2
-  * From an elevated Powershell: `Set-NetFirewallProfile -DisabledInterfaceAliases 'vEthernet (WSL)'`
-  * From `.bashrc`: 
-    * `export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0`
-    * `export LIBGL_ALWAYS_INDIRECT=1`  
-* or [WSL2 runs in a VM](https://medium.com/swlh/get-wsl2-working-on-windows-10-2ee84ef8ed43)
-```
-sudo apt-get install -y openssh-server
-service ssh start
-cat /etc/resolv.conf | grep nameserver
-```
-  * Edit `/etc/ssh/sshd_config`, set port to 222.
-  * Use putty to ssh to the above IP address and port (forward X11).
-* Maybe other settings too.  See https://github.com/microsoft/WSL/issues/4106#issuecomment-536616452
-
 ### FAQ
 
 * Error: `Logon failure: the user has not been granted the requested logon type at this computer`
