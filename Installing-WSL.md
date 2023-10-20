@@ -2,6 +2,10 @@
 
 * [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
+```
+PS1> wsl --install Ubuntu-22.04
+```
+
 ### Basic WSL configuration for corporate environments (firewalls, blocked windows store)
 
 * To allow `apt get` to function correctly you will need to teach it about any proxy settings used at your site. 
