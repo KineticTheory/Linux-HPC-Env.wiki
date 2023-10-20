@@ -41,11 +41,13 @@ sudo apt-get dist-upgrade
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get autoremove    
-sudo apt-get install -y net-tools git pkg-config python
-sudo apt-get install -y build-essential gcc gfortran  python-dev unzip libtool mesa-common-dev
+sudo apt-get install -y net-tools git pkg-config
+# python is pre-installed with ubuntu-22
+# sudo apt-get install -y python3 python-dev
+sudo apt-get install -y build-essential gcc gfortran unzip libtool mesa-common-dev
 sudo apt-get install -y keychain autoconf autopoint 
 # newer versions of spack may require these tools to bootstrap itself
-sudo apt-get install -y libssl-dev cmake bison python3 python3-distutils libpython3-dev
+sudo apt-get install -y libssl-dev cmake bison python3-distutils libpython3-dev
 # needed for cairo (x11)
 sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev 
 sudo apt-get install -y libxcb-xkb-dev libcairo2-dev librsvg2-dev librsvg2-bin
