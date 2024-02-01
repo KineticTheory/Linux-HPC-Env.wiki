@@ -27,7 +27,7 @@ set HTTP_PROXY=http://proxy.server.com:port/
 ```
 cd /d c:\work\vcpkg
 vcpkg --triplet x64-windows install metis # might need to edit metis.h to avoid redefinition of CPP macros.
-vcpkg --triplet x64-windows install gsl openblas msmpi parmetis random123 eospac
+vcpkg --triplet x64-windows install gsl openblas msmpi parmetis random123 eospac boost-filesystem
 ```
 
 * Optionally, you can also try installing `boost[mpi]`, `cuda`, `hdf5`, `hypre`, `intel-mkl`, and `qt5`.
