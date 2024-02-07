@@ -89,8 +89,9 @@ Processors = 2
 ```
 
 * Firewall blocking dns/networking
-  * https://knowledge.broadcom.com/external/article/221329/endpoint-protection-firewall-blocks-netw.html
-  * https://learn.microsoft.com/en-us/windows/wsl/networking
+  * SEP might be blocking the NAT communication. https://knowledge.broadcom.com/external/article/221329/endpoint-protection-firewall-blocks-netw.html.  Diagnose SEP issues by stopping SEP: `C:\Program Files\Symantec\Symantec Endpoint Protection\14.3.9681.7000.105\Bin64\Smc.exe -stop`.
+  * WSL2 features (2024) that should help https://learn.microsoft.com/en-us/windows/wsl/networking
+  * I have had success in fixing NAT/firewall issues by using the [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit).
 * Free up memory in windows when WSL uses too much:
   * `wsl --shutdown`
 
