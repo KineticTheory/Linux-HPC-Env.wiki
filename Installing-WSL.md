@@ -15,12 +15,6 @@ PS1> wsl --install Ubuntu-22.04
       Acquire::https::Proxy "http://proxyout.lanl.gov:8080/";
 ```
   * Use appropriate proxy information for you site.
-* If permissions on `C:\Program Files\WindowsApps` are blocking you, try these two commands from an elevated permissions command prompt:
-```
-takeown /F "c:\Program Files\WindowsApps" /R /D Y
-icalcs     "c:\Program Files\WindowsApps" /q /c /t /reset
-```
-
 
 ### Installing basic developer software
 
@@ -71,15 +65,9 @@ source share/spack/setup-env.sh
 spack compiler add
 # Tell spack about packages that are already installed.  Creates ~/.spack/packages.yaml
 spack external find
-spack solve zlib
 ```
 * Build normal dev tools
 ```
-export SPACK_ROOT=~/spack/
-export PATH=$PATH:~/spack/bin
-spack compilers
-# Create ~/.spack/modules.yaml from https://github.com/KineticTheory/spack_tools/blob/master/etc_spack/modules.yaml
-# Create ~/.spack/packages.yaml to provide default settings for some packages
 spack install lmod cmake numdiff ack htop gsl random123 openblas eospac lcov mscgen doxygen
 spack install openmpi
 spack install parmetis caliper libquo
@@ -90,8 +78,9 @@ spack install parmetis caliper libquo
 * Error: `Logon failure: the user has not been granted the requested logon type at this computer`
 * Fixed by: `gpupdate /force`
   * While the above has always fixed the problem for me, another user reports that this command can help: `Restart-Services vmcompute`
-* Limit memory used by WSL
-  * Create `%USERPROFILE%/.wslconfig` with the content: 
+* Configure WSL2 properties by creating `%USERPROFILE%/.wslconfig`:
+  * [Advanced properties](https://learn.microsoft.com/en-us/windows/wsl/wsl-config#configuration-settings-for-wslconfig). Maybe try settings for networking and dns?
+  * Example:
 ```
 [wsl2]
 Memory = 4GB
@@ -104,7 +93,6 @@ Processors = 2
 * [Initializing a newly installed distro](https://docs.microsoft.com/en-us/windows/wsl/initialize-distro)
 * [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 * [Manually download Windows Subsystem for Linux distro packages](https://docs.microsoft.com/en-us/windows/wsl/install-manual)
-* [Windows 10 Is Getting a Built-in Linux Kernel](https://www.howtogeek.com/413564/windows-10-is-getting-a-built-in-linux-kernel/)
 
 ## Fonts and prompts
 
