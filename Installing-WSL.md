@@ -93,6 +93,7 @@ Processors = 2
 * [Initializing a newly installed distro](https://docs.microsoft.com/en-us/windows/wsl/initialize-distro)
 * [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 * [Manually download Windows Subsystem for Linux distro packages](https://docs.microsoft.com/en-us/windows/wsl/install-manual)
+* https://learn.microsoft.com/en-us/windows/wsl/networking
 
 ## Fonts and prompts
 
