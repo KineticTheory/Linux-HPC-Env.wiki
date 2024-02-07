@@ -76,7 +76,7 @@ spack install parmetis caliper libquo
 ### FAQ
 
 * Error: `Logon failure: the user has not been granted the requested logon type at this computer`
-* Fixed by: `gpupdate /force`
+  * Fixed by: `gpupdate /force`
   * While the above has always fixed the problem for me, another user reports that this command can help: `Restart-Services vmcompute`
 * Configure WSL2 properties by creating `%USERPROFILE%/.wslconfig`:
   * [Advanced properties](https://learn.microsoft.com/en-us/windows/wsl/wsl-config#configuration-settings-for-wslconfig). Maybe try settings for networking and dns?
@@ -86,14 +86,11 @@ spack install parmetis caliper libquo
 Memory = 4GB
 Processors = 2
 ```
-
-### More useful information
-
-* Free up memory consumed by vmmem by running `wsl --shutdown`
-* [Initializing a newly installed distro](https://docs.microsoft.com/en-us/windows/wsl/initialize-distro)
-* [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
-* [Manually download Windows Subsystem for Linux distro packages](https://docs.microsoft.com/en-us/windows/wsl/install-manual)
-* https://learn.microsoft.com/en-us/windows/wsl/networking
+* Firewall blocking dns/networking
+  * https://knowledge.broadcom.com/external/article/221329/endpoint-protection-firewall-blocks-netw.html
+  * https://learn.microsoft.com/en-us/windows/wsl/networking
+* Free up memory in windows when WSL uses too much:
+  * `wsl --shutdown`
 
 ## Fonts and prompts
 
