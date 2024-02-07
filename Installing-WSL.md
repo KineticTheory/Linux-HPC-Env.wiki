@@ -81,11 +81,13 @@ spack install parmetis caliper libquo
 * Configure WSL2 properties by creating `%USERPROFILE%/.wslconfig`:
   * [Advanced properties](https://learn.microsoft.com/en-us/windows/wsl/wsl-config#configuration-settings-for-wslconfig). Maybe try settings for networking and dns?
   * Example:
+
 ```
 [wsl2]
 Memory = 4GB
 Processors = 2
 ```
+
 * Firewall blocking dns/networking
   * https://knowledge.broadcom.com/external/article/221329/endpoint-protection-firewall-blocks-netw.html
   * https://learn.microsoft.com/en-us/windows/wsl/networking
