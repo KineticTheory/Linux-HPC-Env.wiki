@@ -39,7 +39,7 @@ sudo apt-get install -y net-tools git pkg-config
 # python is pre-installed with ubuntu-22
 # sudo apt-get install -y python3 python-dev
 sudo apt-get install -y build-essential gcc gfortran unzip libtool mesa-common-dev
-sudo apt-get install -y keychain autoconf autopoint 
+sudo apt-get install -y keychain autoconf autopoint finger
 # newer versions of spack may require these tools to bootstrap itself
 sudo apt-get install -y libssl-dev cmake bison python3-distutils libpython3-dev
 # needed for cairo (x11)
