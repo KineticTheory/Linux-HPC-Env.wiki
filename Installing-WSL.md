@@ -104,7 +104,7 @@ Processors = 2
   * Use Gnome-Terminal settings to select the new font.
 * Powerline prompt
   * Install go: `sudo apt install golang-go`
-  * Install powerline-go: `go get -u github.com/justjanne/powerline-go` (might need to set proxy first).
+  * Install powerline-go: `go install github.com/justjanne/powerline-go@latest` (might need to set proxy first).
   * Add this to `.bashrc`
 ```bash
 GOPATH=$HOME/go
