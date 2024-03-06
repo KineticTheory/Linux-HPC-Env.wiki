@@ -46,6 +46,7 @@ sudo apt-get install -y libssl-dev cmake bison python3-distutils libpython3-dev
 sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev 
 sudo apt-get install -y libxcb-xkb-dev libcairo2-dev librsvg2-dev librsvg2-bin
 sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev liblzma-dev libtiff-dev libtiffxx5 gnutls-dev gnutls-bin
+sudo apt-get install -y gitk emacs-nox
 ```
 
 * Fix broken install of _meld_: `sudo apt-get install --reinstall meld gnome-icon-theme`
