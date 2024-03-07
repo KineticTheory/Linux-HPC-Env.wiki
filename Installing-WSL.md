@@ -18,15 +18,6 @@ PS1> wsl --install Ubuntu-22.04
 
 ### Installing basic developer software
 
-* Basic fetch and install commands
-  * If `apt` can't access the internet, try the following. [Ref](https://github.com/microsoft/WSL/issues/5420#issuecomment-646479747)
-```
-sudo mv /etc/resolv.conf /etc/resolv.conf.bak
-sudo echo "nameserver 8.8.8.8" > /etc/resolv.conf
-<run apt commands>
-sudo rm /etc/resolv.conf && sudo mv /etc/resolv.conf.bak /etc/resolv.conf
-```
-
 * Normal update process
 
 ```
@@ -46,8 +37,8 @@ sudo apt-get install -y libssl-dev cmake bison python3-distutils libpython3-dev
 sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev 
 sudo apt-get install -y libxcb-xkb-dev libcairo2-dev librsvg2-dev librsvg2-bin
 sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev liblzma-dev libtiff-dev libtiffxx5 gnutls-dev gnutls-bin
-sudo apt-get install -y gitk emacs-nox
-sudo apt-get install -y golang-go
+# Convenience tools that KT uses.
+sudo apt-get install -y gitk emacs-nox golang-go meld
 ```
 
 * Fix broken install of _meld_: `sudo apt-get install --reinstall meld gnome-icon-theme`
