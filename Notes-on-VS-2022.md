@@ -1,15 +1,5 @@
 # Install VS2022
 
-* Download and install the [Community Edition](https://visualstudio.microsoft.com/vs/preview/vs2022/#download-preview). Select the following components:
-  * C++ Workload
-  * Git for windows
-  * C++ Clang Compiler for Windows
-  * Python 3 64-bit
-
-* A Visual Studio install provides 
-  * python3 
-  * git
-  * cmake
 * Hacks:
   * I had an issue where `VsDevCmd.bat` was printing a lot of Debug info to the screen and this caused VS to report failed builds.  To fix this, I edited these two files 
     * `C:\Program Files\Microsoft Visual Studio\2022\[Preview|Community|Professional]\VC\Auxiliary\Build\vcvarsall.bat`
