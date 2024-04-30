@@ -18,7 +18,7 @@ PS1> wsl --install --web-download Ubuntu-22.04
 
 ### Fixing issues
 
-*Windows Explorer Integration*
+**Windows Explorer Integration**
 
 After starting a wsl session, you should be able to open `\\wsl$` in the windows file explorer. If this doesn't work try the solution provided at https://github.com/microsoft/WSL/issues/4027
 
@@ -67,7 +67,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\p9rdr
 ```
 </details>
 
-*No network from WSL session*
+**No network from WSL session**
 
 There are many things that can cause this problem.  The most robust work-around right now is using the [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit).
 
