@@ -67,6 +67,10 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\p9rdr
 ```
 </details>
 
+*No network from WSL session*
+
+There are many things that can cause this problem.  The most robust work-around right now is using the [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit).
+
 ### Installing basic developer software
 
 <details>
