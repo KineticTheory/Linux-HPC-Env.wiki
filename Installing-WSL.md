@@ -20,10 +20,10 @@ PS1> wsl --install --web-download Ubuntu-22.04
 
 *Windows Explorer Integration*
 
-* After starting a wsl session, you should be able to open `\\wsl$` in the windows file explorer. If this doesn't work try the solution provided at https://github.com/microsoft/WSL/issues/4027
+After starting a wsl session, you should be able to open `\\wsl$` in the windows file explorer. If this doesn't work try the solution provided at https://github.com/microsoft/WSL/issues/4027
 
 <details>
-<summary>Instructions to fix regitry</summary>
+<summary>Instructions to fix registry</summary>
 
 ```
 D:\> cmd /c ver
@@ -69,7 +69,8 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\p9rdr
 
 ### Installing basic developer software
 
-* Normal update process
+<details>
+<summary>Update instance with apt-get</summary>
 
 ```
 sudo apt-get update
@@ -91,8 +92,8 @@ sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev 
 # Convenience tools that KT uses.
 sudo apt-get install -y gitk emacs-nox golang-go meld
 ```
-
 * Fix broken install of _meld_: `sudo apt-get install --reinstall meld gnome-icon-theme`
+</details>
 
 ### More software setup for firewalled installations
 
