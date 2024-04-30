@@ -11,7 +11,7 @@ PS1> wsl --install --web-download Ubuntu-22.04
 
 **General help pages**
 
-* https://learn.microsoft.com/en-us/windows/wsl/troubleshooting#wsl-has-no-network-connectivity-once-connected-to-a-vpn
+* https://learn.microsoft.com/en-us/windows/wsl/troubleshooting
 * https://learn.microsoft.com/en-us/windows/wsl/wsl-config
 
 <details>
