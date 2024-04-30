@@ -6,24 +6,29 @@
 PS1> wsl --install --web-download Ubuntu-22.04
 ```
 
-### Basic WSL configuration for corporate environments (firewalls, blocked windows store)
 
-* To allow `apt get` to function correctly you will need to teach it about any proxy settings used at your site. 
- I needed to create `/etc/apt/apt.conf` (`sudo vi /etc/apt/apt.conf`) with the following content:
+### Fixing issues
+
+**General help pages**
+
+https://learn.microsoft.com/en-us/windows/wsl/troubleshooting#wsl-has-no-network-connectivity-once-connected-to-a-vpn
+
+<details>
+<summary>Set proxy for apt-get</summary>
+
+To allow `apt get` to function correctly you will need to teach it about any proxy settings used at your site. 
+I needed to create `/etc/apt/apt.conf` (`sudo vi /etc/apt/apt.conf`) with the following content:
 ```
       Acquire::http::Proxy "http://proxyout.lanl.gov:8080/";
       Acquire::https::Proxy "http://proxyout.lanl.gov:8080/";
 ```
-  * Use appropriate proxy information for you site.
-
-### Fixing issues
-
-**Windows Explorer Integration**
-
-After starting a wsl session, you should be able to open `\\wsl$` in the windows file explorer. If this doesn't work try the solution provided at https://github.com/microsoft/WSL/issues/4027
+Use appropriate proxy information for you site.
+</details>
 
 <details>
-<summary>Instructions to fix registry</summary>
+<summary>Windows Explorer Integration</summary>
+
+After starting a wsl session, you should be able to open `\\wsl$` in the windows file explorer. If this doesn't work try the solution provided at https://github.com/microsoft/WSL/issues/4027
 
 ```
 D:\> cmd /c ver
@@ -67,9 +72,11 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\p9rdr
 ```
 </details>
 
-**No network from WSL session**
+<details>
+<summary>No network access from WSL session</summary>
 
 There are many things that can cause this problem.  The most robust work-around right now is using the [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit).
+</details>
 
 ### Installing basic developer software
 
