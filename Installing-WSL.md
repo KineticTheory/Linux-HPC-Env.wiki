@@ -221,7 +221,7 @@ $ wsl --import Ubuntu-24.04 F:\WSL2-images\Ubuntu-24.04\ F:\WSL2-backups\Ubuntu-
 
 ```
 $ cd %userprofile%\AppData\Local\Microsoft\WindowsApps
-$ ubuntu config --default-user <username>
+$ ubuntu2404.exe config --default-user <username>
 ```
 
 ***
