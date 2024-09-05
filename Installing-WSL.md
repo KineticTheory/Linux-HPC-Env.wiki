@@ -193,6 +193,36 @@ if ! [[ $(ss -a | grep -q "$SSH_AUTH_SOCK") ]]; then
 fi
 ```
 
+## Move WSL2 virtual disk to another location
+
+* Find the name of the WSL image: 
+
+```
+$ wsl --list`
+`Ubuntu-24.04`
+```
+
+* Export the image to a backup location:
+
+```
+$ mkdir f:\WSL2-backups
+$ wsl --export Ubuntu-24.04 F:\WSL2-backups\Ubuntu-24.04.tar
+```
+
+* Unregister the same distribution to remove it from the C: drive: `wsl --unregister Ubuntu-24.04`
+* Import the distribution from the backup location:
+
+```
+$ mkdir F:\WSL2-images
+$ wsl --import Ubuntu-24.04 F:\WSL2-images\ F:\WSL2-backups\Ubuntu-24.04.tar
+```
+
+* By default Ubuntu will use root as the default user, to switch back to previous user go to the Ubuntu App Folder run command to set default user
+
+```
+$ cd %userprofile%\AppData\Local\Microsoft\WindowsApps
+$ ubuntu config --default-user <username>
+```
 
 ***
 
