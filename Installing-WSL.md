@@ -214,7 +214,7 @@ $ wsl --export Ubuntu-24.04 F:\WSL2-backups\Ubuntu-24.04.tar
 
 ```
 $ mkdir F:\WSL2-images
-$ wsl --import Ubuntu-24.04 F:\WSL2-images\ F:\WSL2-backups\Ubuntu-24.04.tar
+$ wsl --import Ubuntu-24.04 F:\WSL2-images\Ubuntu-24.04\ F:\WSL2-backups\Ubuntu-24.04.tar
 ```
 
 * By default Ubuntu will use root as the default user, to switch back to previous user go to the Ubuntu App Folder run command to set default user
