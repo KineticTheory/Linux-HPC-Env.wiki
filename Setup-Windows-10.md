@@ -1,15 +1,6 @@
 # First login
 
-* Update Microsoft Edge to newest version 
-  * install extensions
-    * Ad Block Plus
-    * 1Password
-    * PopupOff
-    * DuckDuckGo privacy essentials - sets search to Duck Duck Go.
-    * PrintFriendly and PDF
-  * Settings
-    * Review privacy settings
-* Run Windows update and repeat until all up to date.
+* Run windows update and reboot.
 
 # Next set of customization
 
