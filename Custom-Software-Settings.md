@@ -1,22 +1,3 @@
-### Auto Hot Key
-
-* Create shortcuts to Autohotkey macros to C:\Users\107638\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\
-
-### dnGrep
-
-* https://www.ghacks.net/2020/01/22/dngrep-is-an-open-source-tool-that-can-search-for-text-inside-documents/
-
-### gnome-terminal (FastX3)
-
-* When launching `gnome-terminal`, it might be necessary to use `dbus-launch`:
-** `/usr/bin/dbus-launch /usr/bin/gnome-terminal --geometry 132x60 --wait`.
-
-### Microsoft Word
-
-* Keyboard shortcut to paste as unformatted text.
-  * Start Word -> Alt-F, t, c -> select Customize Ribbon -> Customize Keyboard Shortcuts
-  * All Commands -> PasteTextOnly -> Assign new key: Ctrl+Shift+V.
-
 ### MikTex
 
 * Download from https://miktex.org/download
