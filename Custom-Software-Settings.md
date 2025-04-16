@@ -16,17 +16,6 @@
   * `BSTINPUTS=C:\work\imcdoc.git\bib;C:\work\draco\environment\bibtex`
   * (needed to run cmd and then run miktex-texworks.exe from cmd prompt?)
 
-### Notepad++
-
-* Make Notepad++ the default text editor
-  * Open Notepad++ as an Administrator, Settings->Preferences->File Association->set em.
-  * Close.
-* Register the need for using proxyout.lanl.gov:
-  * `cd /d c:\Program Files\Notepad++\updater`
-  * `gup -options`
-  * `proxy server: 192.12.184.19` (ip obtained by running 'tracert proxyout.lanl.gov')
-  * `port: 8080`
-
 ### Outlook
   
 * Fix "red x for pictures"
@@ -47,26 +36,6 @@
 [[images/pageant-example.jpg]]
 
 [[images/pageant-options.jpg]]
-
-### Windows Terminal
-
-* https://docs.microsoft.com/en-us/windows/terminal/
-* Install via [WinGet](https://github.com/KineticTheory/Linux-HPC-Env/wiki/Custom-Software-Settings/_edit#winget) or WindowsStore
-  ```
-  winget install -e Microsoft.WindowsTerminal
-  or
-  Add-AppxPackage windowsterminal.appx
-  ```
-* Add configuration for 'git bash'
-```
-      {
-        "guid": "{a3da8d92-2f3f-4e36-9714-98876b6cb480}",
-        "name": "Git Bash",
-        "commandline": "\"%PROGRAMFILES%\\Git\\usr\\bin\\bash.exe\" -i -l",
-        "icon": "%PROGRAMFILES%\\Git\\mingw64\\share\\git\\git-for-windows.ico",
-        "startingDirectory": "%USERPROFILE%"
-      }
-```
 
 ***
 
