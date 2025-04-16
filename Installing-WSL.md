@@ -2,76 +2,12 @@
 
 * [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
-```
-PS1> wsl --install --web-download Ubuntu-22.04
-```
-
-
 ### Fixing issues
 
 **General help pages**
 
 * https://learn.microsoft.com/en-us/windows/wsl/troubleshooting
 * https://learn.microsoft.com/en-us/windows/wsl/wsl-config
-
-<details>
-<summary>Set proxy for apt-get</summary>
-
-To allow `apt get` to function correctly you will need to teach it about any proxy settings used at your site. 
-I needed to create `/etc/apt/apt.conf` (`sudo vi /etc/apt/apt.conf`) with the following content:
-```
-      Acquire::http::Proxy "http://proxyout.lanl.gov:8080/";
-      Acquire::https::Proxy "http://proxyout.lanl.gov:8080/";
-```
-Use appropriate proxy information for you site.
-</details>
-
-<details>
-<summary>Windows Explorer Integration</summary>
-
-After starting a wsl session, you should be able to open `\\wsl$` in the windows file explorer. If this doesn't work try the solution provided at https://github.com/microsoft/WSL/issues/4027
-
-```
-D:\> cmd /c ver
-Microsoft Windows [Version 10.0.18362.145]
-
-D:\> cmd /c dir %windir%\System32\p9np.dll
- Directory of C:\WINDOWS\System32
-06.02.2019  12:18 AM           101 688 p9np.dll
-               1 File(s)        101 688 bytes
-
-D:\> reg query HKLM\SYSTEM\CurrentControlSet\Control\NetworkProvider /s
-HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\NetworkProvider\HwOrder
-    ProviderOrder    REG_SZ    P9NP,RDPNP,LanmanWorkstation,webclient
-HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\NetworkProvider\Order
-    ProviderOrder    REG_SZ    P9NP,RDPNP,LanmanWorkstation,webclient
-HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\NetworkProvider\ProviderOrder
-    LanmanWorkstation    REG_DWORD    0x7d0
-    RDPNP    REG_DWORD    0x3e8
-    webclient    REG_DWORD    0xbb8
-    P9NP    REG_DWORD    0x1f4
-
-D:\> reg query HKLM\SYSTEM\CurrentControlSet\Services\p9np /s
-HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\p9np
-    Description    REG_EXPAND_SZ    @%systemroot%\system32\p9np.dll,-101
-    DisplayName    REG_EXPAND_SZ    @%systemroot%\system32\p9np.dll,-100
-HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\p9np\NetworkProvider
-    DeviceName    REG_SZ    \Device\P9Rdr
-    DisplayName    REG_EXPAND_SZ    @%systemroot%\system32\p9np.dll,-100
-    Name    REG_SZ    Plan 9 Network Provider
-    ProviderPath    REG_EXPAND_SZ    %SystemRoot%\System32\p9np.dll
-	
-D:\> reg query HKLM\SYSTEM\CurrentControlSet\Services\p9rdr /s
-HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\p9rdr
-    DependOnService    REG_MULTI_SZ    RDBSS
-    Description    REG_SZ    @%SystemRoot%\System32\drivers\p9rdr.sys,-101
-    DisplayName    REG_SZ    @%SystemRoot%\System32\drivers\p9rdr.sys,-100
-    ErrorControl    REG_DWORD    0x1
-    ImagePath    REG_EXPAND_SZ    System32\drivers\p9rdr.sys
-    Start    REG_DWORD    0x3
-    Type    REG_DWORD    0x1
-```
-</details>
 
 <details>
 <summary>No network access from WSL session</summary>
@@ -103,11 +39,13 @@ sudo apt-get install -y libxcb-xkb-dev libcairo2-dev librsvg2-dev librsvg2-bin
 sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev liblzma-dev libtiff-dev libtiffxx5 gnutls-dev gnutls-bin
 # Convenience tools that KT uses.
 sudo apt-get install -y gitk emacs-nox golang-go meld
+# spack support
+sudo apt-get install -y bzip2 ca-certificates g++ gcc gfortran git gzip lsb-release patch python3 tar unzip xz-utils zstd
 ```
 * Fix broken install of _meld_: `sudo apt-get install --reinstall meld gnome-icon-theme`
 </details>
 
-### More software setup for firewalled installations
+### More software setup for fire walled installations
 
 * [Fix proxy issue for Git](https://coderwall.com/p/sitezg/force-git-to-clone-with-https-instead-of-git-urls)
   * `git config --global url."https://".insteadOf git://`
