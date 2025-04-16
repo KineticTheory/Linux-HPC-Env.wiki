@@ -7,14 +7,10 @@
     * Remote Desktop - turn on.
   * For Developers - turn on "developer mode"
     * Might need to be logged in as an Admin to make this change.
-  * Run SEP and add exclusions for 
-     * source code build directories
-     * temp locations (`%TEMP%`, `%TMP%`, `%LOCALAPPDATA%/temp`)
 
 ### File Explorer
 
 * Make file explorer more useful
-  * Pin the tool bar to the top of the File Explorer window.
   * Set default options
     * View->options->View; change the following
      * Show full path in title bar
@@ -36,7 +32,7 @@
   * [Enable Long File Names](https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters)
     * `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem\LongPathsEnabled = 1`
 
-### Default the 'login' screen to use the PIV credentials diaglog
+### Default the 'login' screen to use the PIV credentials dialog
 
 * Ensure that `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\dontdisplaylastusername` is set to 0.
 * In this directory, delete these keys (if they exist)
@@ -45,13 +41,10 @@
 
 ### Misc
 
-* [Disable Aero Shake](https://techstuffer.com/disable-aero-shake-in-windows-10/)
 * Enable numlock on sign-in screen
   * `Computer\HKEY_USERS\.DEFAULT\Control Panel\Keyboard\InitialKeyboardIndicators=2`
 * [Clean up context menu](https://www.howtogeek.com/howto/windows-vista/how-to-clean-up-your-messy-windows-context-menu/)
 * [Install LLVM](https://releases.llvm.org/download.html) - or maybe just use the one that ships with VS2019.
-* [Prevent msn.com tab in new browser window](https://superuser.com/questions/277923/how-does-windows-know-whether-it-has-internet-access-or-if-a-wi-fi-connection-re)
-  * Set `KEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\NlaSvc\Parameters\Internet\EnableActiveProbing` to `0`.
 
 ### Fonts
 
