@@ -5,18 +5,8 @@
 # Next set of customization
 
 * do these: [[Windows-10-Tweaks]]
-* Install [winget](https://github.com/microsoft/winget-cli) and use it to install these tools:
-  * Browsers
-    * Mozilla Firefox ESR
-  * Developer
-    * Windows Terminal
-  * Special install instructions for winget:
-    * Download `appxbundle` from https://github.com/microsoft/winget-cli/releases
-    * Open a powershell terminal
-      * `cd %USERPROFILE%\downloads`
-      * `Add-AppxPackage .\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.appxbundle`
-      * `winget search terminal`
-      * `winget install "Windows Terminal Preview"`
+* For Windows 11, `winget` should be available:
+  * Update known packages with `winget upgrade`
 
 # Privacy
 
