@@ -11,7 +11,7 @@
   * 7-zip, Everything, Git, LockHunter, SumatraPDF, VLC, doxygen, everthingtoolbar, Oh My Posh,
   * Openssh, meld, cmake, usbipd-win, graphviz, evoluent mouse, 1password, spotify, LM Studio, 
   * Winscp, Msys2, Qt, Microsoft Visual Studio Code, Python, Ubuntu 24.0.4, Windows Terminal
-  * Irfanview, Logictec Camera Settings, Process Explorer, WinDirStat, autoruns
+  * Irfanview, Logitech Camera Settings, Process Explorer, WinDirStat, autoruns
 
 # Updates
 
