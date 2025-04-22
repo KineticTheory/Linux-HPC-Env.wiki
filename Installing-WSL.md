@@ -1,3 +1,13 @@
+## For Windows 11
+
+### Installation
+
+* WSL2 should be provided with Windows 11.  No need to install it.
+* Update with `wsl --update`
+* Install a new distro: `wsl -o --all`, then `wsl install [Distro]`
+
+## For Windows 10
+
 ### Reference
 
 * [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
