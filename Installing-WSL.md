@@ -6,25 +6,6 @@
 * Update with `wsl --update`
 * Install a new distro: `wsl -o --all`, then `wsl install [Distro]`
 
-## For Windows 10
-
-### Reference
-
-* [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
-
-### Fixing issues
-
-**General help pages**
-
-* https://learn.microsoft.com/en-us/windows/wsl/troubleshooting
-* https://learn.microsoft.com/en-us/windows/wsl/wsl-config
-
-<details>
-<summary>No network access from WSL session</summary>
-
-There are many things that can cause this problem.  The most robust work-around right now is using the [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit).
-</details>
-
 ### Installing basic developer software
 
 <details>
@@ -53,6 +34,27 @@ sudo apt-get install -y gitk emacs-nox golang-go meld
 sudo apt-get install -y bzip2 ca-certificates g++ gcc gfortran git gzip lsb-release patch python3 tar unzip xz-utils zstd
 ```
 * Fix broken install of _meld_: `sudo apt-get install --reinstall meld gnome-icon-theme`
+</details>
+
+
+
+## For Windows 10
+
+### Reference
+
+* [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+
+### Fixing issues
+
+**General help pages**
+
+* https://learn.microsoft.com/en-us/windows/wsl/troubleshooting
+* https://learn.microsoft.com/en-us/windows/wsl/wsl-config
+
+<details>
+<summary>No network access from WSL session</summary>
+
+There are many things that can cause this problem.  The most robust work-around right now is using the [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit).
 </details>
 
 ### More software setup for fire walled installations
