@@ -7,13 +7,18 @@
 * [[bash info]]
 * [[Emacs]]
 
+### New Windows 11 PC setup notes
+
+* [[First steps to setup Windows 11]]
+* [[Windows 11 Tweaks]]
+* [[Custom Software Settings]]
+* [[Installing WSL]]
+
 ### New Win10 PC setup notes
 
 * [[Setup Windows 10]]
 * [[Git for Windows]]
 * [[Windows 10 Tweaks]]
-* [[Custom Software Settings]]
-* [[Installing WSL]] (Windows Linux Subsystem - bash!)
 * [[Installing Store Apps when Store is Disabled]]
 * [[Using python/pip with a proxy]]
 
@@ -36,7 +41,7 @@
 * [[Control Panel, services]]
 * [[Registry Hacks]]
 
-### CMake
+### Developer Tools and Notes
 
 * [CMake Cookbook](https://github.com/dev-cafe/cmake-cookbook/tree/master/chapter-01)
 
