@@ -30,6 +30,8 @@ sudo apt-get install -y libxcb-xkb-dev libcairo2-dev librsvg2-dev librsvg2-bin
 sudo apt-get install -y libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev liblzma-dev libtiff-dev libtiffxx5 gnutls-dev gnutls-bin
 # Convenience tools that KT uses.
 sudo apt-get install -y gitk emacs-nox golang-go meld
+# Latex and autodoc support
+sudo apt install graphviz libgd-dev texlive-latex-extra texlive-extra-utils
 # spack support
 sudo apt-get install -y bzip2 ca-certificates g++ gcc gfortran git gzip lsb-release patch python3 tar unzip xz-utils zstd
 ```
