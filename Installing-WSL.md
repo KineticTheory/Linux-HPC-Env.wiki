@@ -21,7 +21,7 @@ sudo apt-get install -y net-tools git pkg-config
 sudo apt-get install -y build-essential gcc gfortran unzip libtool mesa-common-dev
 sudo apt-get install -y keychain autoconf autopoint finger
 # newer versions of spack may require these tools to bootstrap itself
-sudo apt-get install -y libssl-dev cmake bison libpython3-dev
+sudo apt-get install -y libssl-dev cmake bison libpython3-dev libcurl4-openssl-dev
 # needed for cairo (x11)
 sudo apt-get install -y libx11-dev libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev 
 sudo apt-get install -y libxcb-xkb-dev libcairo2-dev librsvg2-dev librsvg2-bin
