@@ -57,6 +57,14 @@ sudo apt-get install -y bzip2 ca-certificates g++ gcc gfortran git gzip lsb-rele
 There are many things that can cause this problem.  The most robust work-around right now is using the [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit).
 </details>
 
+<details>
+<summary>Curl fails to access https via zscalar</summary
+This is usually caused because the ZScalar root certificate is missing.  To fix the problem follow these instructions:
+* Export the ZScalar Root certificate from the web browser that is know to be working.
+* `sudo cp ZscalerRootCA.crt /usr/local/share/ca-certificates/zscaler.crt`
+* ` sudo update-ca-certificates`
+</details.
+
 ### More software setup for fire walled installations
 
 * [Fix proxy issue for Git](https://coderwall.com/p/sitezg/force-git-to-clone-with-https-instead-of-git-urls)
